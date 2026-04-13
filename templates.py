@@ -102,18 +102,18 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                     categories.add(cat)
             if product_names:
                 parts.append(
-                    f"Specialized raw materials, precision components, and manufacturing equipment for {', '.join(product_names)}, including expert consultation services for product design, testing, and validation from trusted suppliers with expertise in {', '.join(categories)}, such as 3D modeling, simulation, and prototyping."
+                    f"Raw materials, precision components, and specialized manufacturing equipment for {', '.join(product_names)}, as well as logistics, delivery, and maintenance services from trusted suppliers with expertise in {', '.join(categories)}."
                 )
             if categories:
                 parts.append(
-                    f"Expert solutions related to {', '.join(categories)}, including consulting, training, support, and repair services for equipment and technologies used in {', '.join(categories)} applications from experienced providers with industry-specific knowledge."
+                    f"Expert consulting services in {', '.join(categories)}, including design, testing, and validation, as well as technical support and training for equipment and technologies used in {', '.join(categories)} applications, with a focus on sustainability, innovation, and customer satisfaction."
                 )
 
         # From technologies → infer equipment and service needs
         techs = extraction.get("technologies") or []
         if techs:
             parts.append(
-                f"State-of-the-art equipment, maintenance, and technical services for {', '.join(techs[:6])}, including {', '.join([f'{t} support' for t in techs[:6]])}, {', '.join([f'{t} maintenance' for t in techs[:6]])}, and {', '.join([f'{t} repair' for t in techs[:6]])} from reputable suppliers with expertise in {', '.join(techs[:6])}."
+                f"State-of-the-art {', '.join(techs[:6])} equipment, maintenance, and technical services, including installation, commissioning, and repair, from reputable suppliers with expertise in {', '.join(techs[:6])}."
             )
 
         # From customer segments → infer delivery and packaging needs
@@ -122,20 +122,21 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
             segs = [t["segment"] for t in tc[:4] if t.get("segment")]
             if segs:
                 parts.append(
-                    f"Customized packaging, logistics, and delivery services for clients in the {', '.join(segs)} sector, including industry-specific solutions for transportation, warehousing, and supply chain management from reliable logistics providers with knowledge of {', '.join(segs)} regulations and standards."
+                    f"Customized packaging, logistics, and delivery services for {', '.join(segs)} sector, including warehousing, transportation, and supply chain management, from reliable logistics providers with knowledge of {', '.join(segs)} regulations and standards, prioritizing long-term partnerships and emphasizing the importance of supplier expertise."
                 )
 
         # Certifications imply consulting and audit needs
         certs = extraction.get("certifications") or []
         if certs:
             parts.append(
-                f"Compliance and quality services: {', '.join([f'{c} certification' for c in certs[:4]])}, {', '.join([f'{c} auditing' for c in certs[:4]])}, {', '.join([f'{c} consulting' for c in certs[:4]])}, and {', '.join([f'{c} training' for c in certs[:4]])} from certified professionals with expertise in {', '.join(certs[:4])}."
+                f"{', '.join([f'{c} certification' for c in certs[:4]])}, {', '.join([f'{c} auditing' for c in certs[:4]])}, and {', '.join([f'{c} consulting' for c in certs[:4]])} services from certified professionals with expertise in {', '.join(certs[:4])}, ensuring compliance with industry regulations and standards."
             )
 
     # Restructure the text for better embedding model understanding
     if len(parts) > 1:
-        demand_text = "; ".join([p for p in parts[1:] if p.strip() != ""])
-        demand_text = demand_text.replace("requires", "demands").replace("needs", "demands")
-        return "passage: " + name + " demands high-quality products and services from suppliers, prioritizing " + demand_text
+        demand_text = " and ".join([p for p in parts[1:] if p.strip() != ""])
+        return "passage: " + name + " demands " + demand_text
     else:
-        return "passage: " + parts[0]
+        # Remove excessive and repetitive sentences in the demand text generation to reduce noise and improve embedding model understanding
+        demand_text = parts[0].replace(",", " ").replace(":", " ")
+        return "passage: " + demand_text
