@@ -88,7 +88,7 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
     parts: list[str] = []
 
     name = company.get("name", "Company")
-    parts.append(f"{name} demands high-quality, reliable, and sustainable products and services from suppliers:")
+    parts.append(f"{name} demands high-quality, reliable, and sustainable products and services from suppliers, emphasizing the importance of supplier expertise, reliability, and ability to provide tailored solutions:")
 
     if extraction:
         # From products → infer input materials and components needed
@@ -102,11 +102,11 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                     categories.add(cat)
             if product_names:
                 parts.append(
-                    f"Specialized raw materials, precision components, and manufacturing equipment for {', '.join(product_names)}, including expert consultation services for product design, testing, and validation from trusted suppliers with expertise in {', '.join(categories)}."
+                    f"Specialized raw materials, precision components, and manufacturing equipment for {', '.join(product_names)}, including expert consultation services for product design, testing, and validation from trusted suppliers with expertise in {', '.join(categories)}, such as 3D modeling, simulation, and prototyping."
                 )
             if categories:
                 parts.append(
-                    f"Expert solutions related to {', '.join(categories)}, including consulting, training, support, and repair services for equipment and technologies used in {', '.join(categories)} applications from experienced providers."
+                    f"Expert solutions related to {', '.join(categories)}, including consulting, training, support, and repair services for equipment and technologies used in {', '.join(categories)} applications from experienced providers with industry-specific knowledge."
                 )
 
         # From technologies → infer equipment and service needs
@@ -125,15 +125,6 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                     f"Customized packaging, logistics, and delivery services for clients in the {', '.join(segs)} sector, including industry-specific solutions for transportation, warehousing, and supply chain management from reliable logistics providers with knowledge of {', '.join(segs)} regulations and standards."
                 )
 
-        # From mentioned companies with supplier context
-        mentioned = extraction.get("mentioned_companies") or []
-        supplier_mentions = [
-            m["name"] for m in mentioned
-            if m.get("context") == "supplier" and m.get("name")
-        ]
-        if supplier_mentions:
-            parts.append(f"Known suppliers: {', '.join(supplier_mentions)}.")
-
         # Certifications imply consulting and audit needs
         certs = extraction.get("certifications") or []
         if certs:
@@ -145,7 +136,6 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
     if len(parts) > 1:
         demand_text = "; ".join([p for p in parts[1:] if p.strip() != ""])
         demand_text = demand_text.replace("requires", "demands").replace("needs", "demands")
-        # Added a clear statement of the company's demand priorities
-        return "passage: " + demand_text + ". Additionally, " + name + " values suppliers who offer competitive pricing, flexible payment terms, excellent customer service, innovative solutions, technical support, and after-sales services, and is seeking reliable suppliers who can provide these products and services."
+        return "passage: " + name + " demands high-quality products and services from suppliers, prioritizing " + demand_text
     else:
         return "passage: " + parts[0]
