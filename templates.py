@@ -88,7 +88,7 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
     parts: list[str] = []
 
     name = company.get("name", "Company")
-    parts.append(f"{name} needs suppliers for:")
+    parts.append(f"{name} needs the following products and services from suppliers:")
 
     if extraction:
         # From products → infer input materials and components needed
@@ -102,8 +102,12 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                     categories.add(cat)
             if product_names:
                 parts.append(
-                    f"Raw materials, components, and inputs for manufacturing: "
+                    f"Raw materials and components for manufacturing, such as: "
                     f"{', '.join(product_names)}."
+                )
+            if categories:
+                parts.append(
+                    f"Products and services related to: {', '.join(categories)}."
                 )
 
         # From technologies → infer equipment and service needs
@@ -141,10 +145,13 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                 f"certification, auditing, consulting."
             )
 
-    # Fallback
-    if len(parts) <= 1:
-        purpose = company.get("purpose", "")
-        if purpose and len(purpose) > 20:
-            parts.append(f"Procurement for: {purpose[:300]}")
-
-    return " ".join(parts)
+    # Restructure the text for better embedding model understanding
+    if len(parts) > 1:
+        supply_parts = [part for part in parts if "supplies" in part or "capabilities" in part]
+        demand_parts = [part for part in parts if "needs" in part or "procurement" in part]
+        if supply_parts and demand_parts:
+            return "passage: " + " ".join(supply_parts) + " The company also " + " ".join(demand_parts)
+        else:
+            return "passage: " + " ".join(parts)
+    else:
+        return "passage: " + " ".join(parts)
