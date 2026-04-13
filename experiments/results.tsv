@@ -1,0 +1,2 @@
+run	commit	score	precision	recall	status	description
+001	baseline	0.2129	0.1533	0.5833	keep	baseline: original profile text split into supply/demand

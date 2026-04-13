@@ -1,0 +1,38 @@
+# ── Environment & Secrets ──
+.env
+.env.*
+!.env.example
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ── Data (large files) ──
+data/
+
+# ── Experiments (large JSON logs) ──
+experiments/runs/
+
+# ── Internal files (not for GitHub) ──
+CLAUDE.md
+substack/
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+*.code-workspace
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── Ruff / Linting ──
+.ruff_cache/

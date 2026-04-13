@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b2b-text-gen"
+version = "0.1.0"
+description = "Optimize embedding text generation for B2B supply chain matching"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "crawl4ai>=0.4",
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+    "sentence-transformers>=3.0",
+    "numpy>=1.26",
+    "ranx>=0.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["b2b_text_gen*"]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.4",
+]
