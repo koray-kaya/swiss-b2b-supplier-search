@@ -22,58 +22,60 @@ def generate_supply_text(company: dict, extraction: dict | None) -> str:
     """
     parts: list[str] = []
 
-    legal = company.get("legal_form") or "company"
-    city = company.get("address_city") or "Switzerland"
-    canton = company.get("address_canton") or ""
-    location = f"{city}, Canton {canton}" if canton else city
-    parts.append(f"{company['name']} is a {legal} based in {location}.")
-
-    purpose = company.get("purpose")
-    if purpose and len(purpose) > 20:
-        short = (
-            purpose[:300].rsplit(" ", 1)[0] + "…"
-            if len(purpose) > 300
-            else purpose
-        )
-        parts.append(f"Purpose: {short}")
+    name = company.get("name", "Company")
 
     if extraction:
+        # Lead with products — this is the core supply signal
         ps = extraction.get("products_services") or []
         if ps:
-            items = [p["name"] for p in ps[:8] if p.get("name")]
+            items = []
+            for p in ps[:10]:
+                pname = p.get("name", "")
+                pdesc = p.get("description", "")
+                if pname and pdesc:
+                    items.append(f"{pname}: {pdesc}")
+                elif pname:
+                    items.append(pname)
             if items:
-                parts.append(f"Products and services: {', '.join(items)}.")
+                parts.append(f"{name} supplies: {'; '.join(items)}.")
 
+        # Customer segments show who they serve
         tc = extraction.get("target_customers") or []
         if tc:
-            segs = [t["segment"] for t in tc[:5] if t.get("segment")]
+            segs = []
+            for t in tc[:6]:
+                seg = t.get("segment", "")
+                desc = t.get("description", "")
+                if seg and desc:
+                    segs.append(f"{seg} ({desc})")
+                elif seg:
+                    segs.append(seg)
             if segs:
-                parts.append(f"Serves: {', '.join(segs)}.")
+                parts.append(f"Serves: {'; '.join(segs)}.")
 
+        # Technologies show capabilities
         techs = extraction.get("technologies") or []
         if techs:
-            parts.append(f"Technologies: {', '.join(techs[:6])}.")
+            parts.append(f"Capabilities: {', '.join(techs[:8])}.")
 
+        # Certifications show standards compliance
         certs = extraction.get("certifications") or []
         if certs:
-            parts.append(f"Certifications: {', '.join(certs[:4])}.")
+            parts.append(f"Standards: {', '.join(certs[:5])}.")
 
-        kw = extraction.get("keywords") or []
-        if kw:
-            existing = " ".join(parts).lower()
-            unique = [k for k in kw[:15] if k.lower() not in existing]
-            if unique[:8]:
-                parts.append(f"Keywords: {', '.join(unique[:8])}.")
+    # Fallback: ZEFIX purpose
+    if not parts:
+        purpose = company.get("purpose", "")
+        if purpose and len(purpose) > 20:
+            parts.append(f"{name}: {purpose[:400]}")
+        else:
+            parts.append(name)
 
     return " ".join(parts)
 
 
 def generate_demand_text(company: dict, extraction: dict | None) -> str:
     """Generate embedding text describing what the company DEMANDS.
-
-    Infers procurement needs from the company's products, technologies,
-    and industry context. A packaging company needs raw materials like
-    cardboard, adhesives, and printing inks.
 
     Args:
         company: ZEFIX metadata (name, legal_form, city, canton, purpose, etc.)
@@ -86,46 +88,63 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
     parts: list[str] = []
 
     name = company.get("name", "Company")
-    parts.append(f"{name} procurement needs:")
+    parts.append(f"{name} needs suppliers for:")
 
     if extraction:
-        # Infer demand from what they produce — producers need raw materials
+        # From products → infer input materials and components needed
         ps = extraction.get("products_services") or []
         if ps:
-            items = [p["name"] for p in ps[:6] if p.get("name")]
-            if items:
+            product_names = [p["name"] for p in ps[:6] if p.get("name")]
+            categories = set()
+            for p in ps:
+                cat = p.get("category", "")
+                if cat:
+                    categories.add(cat)
+            if product_names:
                 parts.append(
-                    f"As a producer of {', '.join(items)}, "
-                    f"requires raw materials, components, and machinery."
+                    f"Raw materials, components, and inputs for manufacturing: "
+                    f"{', '.join(product_names)}."
                 )
 
-        # Technologies suggest equipment and software needs
+        # From technologies → infer equipment and service needs
         techs = extraction.get("technologies") or []
         if techs:
             parts.append(
-                f"Uses {', '.join(techs[:5])}, "
-                f"requiring maintenance, upgrades, and technical supplies."
+                f"Equipment, maintenance, and technical services for: "
+                f"{', '.join(techs[:6])}."
             )
 
-        # Customer segments suggest logistics and packaging needs
+        # From customer segments → infer delivery and packaging needs
         tc = extraction.get("target_customers") or []
         if tc:
             segs = [t["segment"] for t in tc[:4] if t.get("segment")]
             if segs:
                 parts.append(
-                    f"Serves {', '.join(segs)}, "
-                    f"requiring packaging, logistics, and distribution services."
+                    f"Packaging, logistics, and delivery services for clients in: "
+                    f"{', '.join(segs)}."
                 )
 
-        # Employee range suggests HR and office needs
-        emp = extraction.get("employee_range")
-        if emp:
-            parts.append(f"Company size: {emp} employees.")
+        # From mentioned companies with supplier context
+        mentioned = extraction.get("mentioned_companies") or []
+        supplier_mentions = [
+            m["name"] for m in mentioned
+            if m.get("context") == "supplier" and m.get("name")
+        ]
+        if supplier_mentions:
+            parts.append(f"Known suppliers: {', '.join(supplier_mentions)}.")
 
-    # Fallback: use purpose text
+        # Certifications imply consulting and audit needs
+        certs = extraction.get("certifications") or []
+        if certs:
+            parts.append(
+                f"Quality and compliance services: {', '.join(certs[:4])} "
+                f"certification, auditing, consulting."
+            )
+
+    # Fallback
     if len(parts) <= 1:
-        purpose = company.get("purpose")
+        purpose = company.get("purpose", "")
         if purpose and len(purpose) > 20:
-            parts.append(f"Operating in: {purpose[:200]}")
+            parts.append(f"Procurement for: {purpose[:300]}")
 
     return " ".join(parts)
