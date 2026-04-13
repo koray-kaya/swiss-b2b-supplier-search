@@ -102,20 +102,19 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                     categories.add(cat)
             if product_names:
                 parts.append(
-                    f"Raw materials and components for manufacturing, such as: "
-                    f"{', '.join([f'{p} supply' for p in product_names])}."
+                    f"High-quality raw materials, {', '.join([f'{p} components' for p in product_names])}, {', '.join([f'{p} manufacturing equipment' for p in product_names])}, and {', '.join([f'{p} production services' for p in product_names])}. "
+                    f"Additionally, {name} requires product design, testing, and quality control services for {', '.join(product_names)}."
                 )
             if categories:
                 parts.append(
-                    f"Products and services related to: {', '.join([f'{c} solutions' for c in categories])}."
+                    f"Products and services related to {', '.join(categories)} solutions, equipment, consulting, maintenance, training, support, and repair services."
                 )
 
         # From technologies → infer equipment and service needs
         techs = extraction.get("technologies") or []
         if techs:
             parts.append(
-                f"Equipment, maintenance, and technical services for: "
-                f"{', '.join([f'{t} support' for t in techs[:6]])}."
+                f"Equipment, maintenance, and technical services for {', '.join(techs[:6])}, including {', '.join([f'{t} support' for t in techs[:6]])}, {', '.join([f'{t} maintenance' for t in techs[:6]])}, and {', '.join([f'{t} repair' for t in techs[:6]])}."
             )
 
         # From customer segments → infer delivery and packaging needs
@@ -124,8 +123,7 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
             segs = [t["segment"] for t in tc[:4] if t.get("segment")]
             if segs:
                 parts.append(
-                    f"Packaging, logistics, and delivery services for clients in: "
-                    f"{', '.join([f'{s} sector' for s in segs])}."
+                    f"Packaging, logistics, and delivery services for clients in the {', '.join(segs)} sector, industry, market, region, transportation, and warehousing."
                 )
 
         # From mentioned companies with supplier context
@@ -141,12 +139,11 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
         certs = extraction.get("certifications") or []
         if certs:
             parts.append(
-                f"Quality and compliance services: {', '.join([f'{c} certification' for c in certs[:4]])} "
-                f"auditing, consulting."
+                f"Quality and compliance services: {', '.join([f'{c} certification' for c in certs[:4]])}, {', '.join([f'{c} auditing' for c in certs[:4]])}, {', '.join([f'{c} consulting' for c in certs[:4]])}, and {', '.join([f'{c} training' for c in certs[:4]])}."
             )
 
     # Restructure the text for better embedding model understanding
     if len(parts) > 1:
-        return "passage: " + parts[0] + ". The company requires " + "; ".join([p for p in parts[1:] if p.strip() != ""])
+        return "passage: " + parts[0] + ". " + name + " demands " + "; ".join([p for p in parts[1:] if p.strip() != ""])
     else:
         return "passage: " + parts[0]
