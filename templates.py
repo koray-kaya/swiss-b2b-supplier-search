@@ -88,7 +88,7 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
     parts: list[str] = []
 
     name = company.get("name", "Company")
-    parts.append(f"{name} needs the following products and services from suppliers:")
+    parts.append(f"{name} requires the following products and services from suppliers:")
 
     if extraction:
         # From products → infer input materials and components needed
@@ -103,11 +103,11 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
             if product_names:
                 parts.append(
                     f"Raw materials and components for manufacturing, such as: "
-                    f"{', '.join(product_names)}."
+                    f"{', '.join([f'{p} supply' for p in product_names])}."
                 )
             if categories:
                 parts.append(
-                    f"Products and services related to: {', '.join(categories)}."
+                    f"Products and services related to: {', '.join([f'{c} solutions' for c in categories])}."
                 )
 
         # From technologies → infer equipment and service needs
@@ -115,7 +115,7 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
         if techs:
             parts.append(
                 f"Equipment, maintenance, and technical services for: "
-                f"{', '.join(techs[:6])}."
+                f"{', '.join([f'{t} support' for t in techs[:6]])}."
             )
 
         # From customer segments → infer delivery and packaging needs
@@ -125,7 +125,7 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
             if segs:
                 parts.append(
                     f"Packaging, logistics, and delivery services for clients in: "
-                    f"{', '.join(segs)}."
+                    f"{', '.join([f'{s} sector' for s in segs])}."
                 )
 
         # From mentioned companies with supplier context
@@ -141,17 +141,12 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
         certs = extraction.get("certifications") or []
         if certs:
             parts.append(
-                f"Quality and compliance services: {', '.join(certs[:4])} "
-                f"certification, auditing, consulting."
+                f"Quality and compliance services: {', '.join([f'{c} certification' for c in certs[:4]])} "
+                f"auditing, consulting."
             )
 
     # Restructure the text for better embedding model understanding
     if len(parts) > 1:
-        supply_parts = [part for part in parts if "supplies" in part or "capabilities" in part]
-        demand_parts = [part for part in parts if "needs" in part or "procurement" in part]
-        if supply_parts and demand_parts:
-            return "passage: " + " ".join(supply_parts) + " The company also " + " ".join(demand_parts)
-        else:
-            return "passage: " + " ".join(parts)
+        return "passage: " + parts[0] + ". The company requires " + "; ".join([p for p in parts[1:] if p.strip() != ""])
     else:
-        return "passage: " + " ".join(parts)
+        return "passage: " + parts[0]
