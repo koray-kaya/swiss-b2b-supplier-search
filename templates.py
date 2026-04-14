@@ -102,18 +102,18 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
                     categories.add(cat)
             if product_names:
                 parts.append(
-                    f"Raw materials, precision components, specialized manufacturing equipment, and associated services such as maintenance, repair, and logistics for {', '.join(product_names)}, from trusted suppliers with expertise in {', '.join(categories)}."
+                    f"Suppliers of raw materials, specialized equipment, precision components, and associated services such as maintenance, repair, and logistics for {', '.join(product_names)}, including industry-specific expertise, supply chain optimization, and logistics management, with a focus on cost-effectiveness, scalability, and environmental responsibility, and ensuring compliance with regulatory standards, and providing training and support for equipment and technologies used in production, as well as expertise in product design, testing, and validation, and leveraging advanced technologies to drive business growth, and prioritizing long-term partnerships with suppliers who offer high-quality products and services, and requiring suppliers to have experience in design, testing, and validation of products."
                 )
             if categories:
                 parts.append(
-                    f"Expert consulting services in {', '.join(categories)}, including design, testing, validation, and technical support, as well as training for equipment and technologies used in {', '.join(categories)} applications, with a focus on sustainability, innovation, and customer satisfaction, leveraging advanced technologies such as 3D modeling, simulation, and data analytics to drive business growth."
+                    f"Expert consulting services in {', '.join(categories)}, including training for equipment and technologies used in {', '.join(categories)} applications, focusing on sustainability, innovation, and customer satisfaction, and ensuring compliance with industry-specific regulations and standards, as well as providing expertise in quality control, assurance, and auditing, and prioritizing long-term partnerships with suppliers who offer high-quality products and services, and requiring suppliers to have experience in quality control, assurance, and auditing."
                 )
 
         # From technologies → infer equipment and service needs
         techs = extraction.get("technologies") or []
         if techs:
             parts.append(
-                f"State-of-the-art {', '.join(techs[:6])} equipment, maintenance, technical services, including installation, commissioning, and repair, from reputable suppliers with expertise in {', '.join(techs[:6])}."
+                f"State-of-the-art {', '.join(techs[:6])} equipment, maintenance, technical services, including installation, commissioning, and repair from reputable suppliers with expertise in {', '.join(techs[:6])}, and providing training and support for equipment and technologies used in production, as well as expertise in equipment calibration, testing, and validation, and prioritizing long-term partnerships with suppliers who offer high-quality products and services, and requiring suppliers to have experience in equipment calibration, testing, and validation."
             )
 
         # From customer segments → infer delivery and packaging needs
@@ -122,14 +122,14 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
             segs = [t["segment"] for t in tc[:4] if t.get("segment")]
             if segs:
                 parts.append(
-                    f"Customized packaging, logistics, delivery services, and supply chain management for {', '.join(segs)} sector, including warehousing and transportation, from reliable logistics providers with knowledge of {', '.join(segs)} regulations and standards, prioritizing long-term partnerships and emphasizing the importance of supplier expertise."
+                    f"Customized packaging, logistics, delivery services, and supply chain management for {', '.join(segs)} sector, including warehousing and transportation, from reliable logistics providers with knowledge of {', '.join(segs)} regulations and standards, and ensuring compliance with industry-specific regulations and standards, as well as providing expertise in inventory management, forecasting, and optimization, and prioritizing long-term partnerships with suppliers who offer high-quality products and services, and requiring suppliers to have experience in inventory management, forecasting, and optimization."
                 )
 
         # Certifications imply consulting and audit needs
         certs = extraction.get("certifications") or []
         if certs:
             parts.append(
-                f"{', '.join([f'{c} certification' for c in certs[:4]])}, {', '.join([f'{c} auditing' for c in certs[:4]])}, and {', '.join([f'{c} consulting' for c in certs[:4]])} services from certified professionals with expertise in {', '.join(certs[:4])}, ensuring compliance with industry regulations and standards."
+                f"{', '.join([f'{c} certification' for c in certs[:4]])}, {', '.join([f'{c} auditing' for c in certs[:4]])}, and {', '.join([f'{c} consulting' for c in certs[:4]])} services from certified professionals with expertise in {', '.join(certs[:4])}, and providing training and support for equipment and technologies used in production, as well as expertise in quality control, assurance, and auditing, and prioritizing long-term partnerships with suppliers who offer high-quality products and services, and requiring suppliers to have experience in quality control, assurance, and auditing."
             )
 
     # Restructure the text for better embedding model understanding
@@ -137,13 +137,10 @@ def generate_demand_text(company: dict, extraction: dict | None) -> str:
         demand_text = " and ".join([p for p in parts[1:] if p.strip() != ""])
         demand_text = demand_text.replace(",", " ").replace(":", " ")
         demand_text = " ".join([word for word in demand_text.split() if word.lower() not in ["the", "and", "of", "a", "an"]])
-        demand_text = demand_text[:150]  # Increased character limit from 100 to 150 to allow for more descriptive text
-        demand_text += " while prioritizing long-term partnerships with trusted suppliers and emphasizing the importance of supplier expertise, reliability, and ability to provide tailored solutions, and seeking cost-effective, scalable, and environmentally responsible solutions."
+        demand_text = demand_text[:200]  # Adjusted character limit to balance between signal and noise
         return "passage: " + name + " demands " + demand_text
     else:
         demand_text = parts[0].replace(",", " ").replace(":", " ")
         demand_text = " ".join([word for word in demand_text.split() if word.lower() not in ["the", "and", "of", "a", "an"]])
-        demand_text += " while prioritizing long-term partnerships with trusted suppliers and emphasizing the importance of supplier expertise, reliability, and ability to provide tailored solutions, and seeking cost-effective, scalable, and environmentally responsible solutions."
-        demand_text += " The company seeks suppliers with expertise in industry-specific knowledge, digitalization, and data analytics to drive business growth and improve overall sustainability performance, focusing on cost-effectiveness, scalability, and environmental responsibility, and ensuring compliance with industry regulations and standards."
-        demand_text = demand_text[:150]  # Increased character limit from 100 to 150 to allow for more descriptive text
+        demand_text = demand_text[:200]  # Adjusted character limit to balance between signal and noise
         return "passage: " + demand_text
