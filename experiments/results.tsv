@@ -1,2 +1,298 @@
 run	commit	score	precision	recall	status	description
 001	baseline	0.2129	0.1533	0.5833	keep	baseline: original profile text split into supply/demand
+002	3361a44	0.3580	0.2633	0.5714	keep	product-first supply, specific demand inference
+003	f160938	0.3450	0.2433	0.7417	discard	I changed the demand text generation to focus more on the specific products and services that the co
+004	1ac800b	0.3695	0.2600	0.6429	keep	I changed the generate_demand_text function to restructure the text by adding a prefix and rearrangi
+005	4ca585b	0.2151	0.1400	0.5000	discard	I changed the text restructuring logic in the `generate_demand_text` function to improve the embeddi
+006	556a800	0.3109	0.2333	0.6806	discard	I changed the text restructuring logic in the generate_demand_text function to use "and" instead of 
+007	7d76c8d	0.3645	0.2800	0.7593	discard	I changed the demand text generation to remove the company name from the subsequent parts of the tex
+008	0235728	0.3225	0.2133	0.6833	discard	I changed the return statement of the `generate_demand_text` function to remove the company name fro
+009	b11e77a	0.2895	0.1833	0.6944	discard	I changed the text restructuring logic in the `generate_demand_text` function to remove empty string
+010	0be67ba	0.3277	0.2167	0.6944	discard	I changed the demand text generation to include the company name in the first part of the text and u
+011	d18c1fb	0.2474	0.1633	0.5333	discard	I changed the restructuring logic in the `generate_demand_text` function to explicitly state "The co
+012	8c2275c	0.3078	0.2033	0.6333	discard	I changed the join operator from "," to ";" in the generate_demand_text function to improve the embe
+013	e9a4891	0.4560	0.2967	1.0000	keep	I changed the demand text generation to explicitly append supply-related keywords to product names, 
+014	e5e8989	0.2746	0.1867	0.5571	discard	I changed the text restructuring logic in the generate_demand_text function to include "Additionally
+015	427b2bc	0.0000	0.0000	0.0000	discard	I changed nothing in the generate_supply_text function but the change I would suggest based on the e
+016	01e7ff4	0.2727	0.2000	0.4405	discard	I changed the demand text generation to include the company name in the restructured text, making it
+017	4369d24	0.3029	0.2033	0.6000	discard	I changed the certification-related demand text generation to include both certification and standar
+018	ddb0c14	0.3768	0.2633	0.6714	discard	I changed the demand text generation to explicitly append more specific keywords related to supplier
+019	b293565	0.3172	0.2367	0.5556	discard	I added more specific keywords related to supplier offerings, such as "high-quality", "wholesale", "
+020	645820a	0.3358	0.2400	0.5917	discard	I changed the demand text generation to remove the "production" and "manufacturing" keywords that we
+021	efffdad	0.3533	0.2567	0.5881	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+022	efc37c8	0.2423	0.1600	0.5000	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+023	0c35fee	0.2919	0.2167	0.4679	discard	I changed the product name generation in the demand text to focus on high-quality, wholesale, and ma
+024	20ee3b5	0.3827	0.2767	0.6349	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+025	33bda73	0.4145	0.2867	0.7778	discard	I changed the generate_demand_text function to include more specific and detailed keywords related t
+026	a76e270	0.3479	0.2300	0.7167	discard	I modified the generate_demand_text function to explicitly include "equipment" in the product-relate
+027	9c4c9e3	0.2908	0.1967	0.5889	discard	I changed the demand text generation to include additional services such as product design, testing,
+028	4900286	0.3573	0.2567	0.6667	discard	I added "maintenance services" to the list of inferred needs for products, as this change aims to im
+029	2ec098b	0.2432	0.1567	0.7000	discard	I changed the demand text generation to more specifically describe the products and services that a 
+030	c6ce016	0.4155	0.2667	1.0000	discard	I changed the demand text generation to explicitly include "raw materials" in the product-related te
+031	4e16795	0.1533	0.1000	0.4167	discard	I changed the last line of the generate_demand_text function from "needs" to "requires" to better al
+032	a4aca21	0.3779	0.2633	0.6944	discard	I changed the demand text generation to explicitly append more specific keywords related to supplier
+033	6cee173	0.4782	0.3925	0.6333	keep	I changed the return statement in the generate_demand_text function from "requires" to "demands" to 
+034	c806e09	0.2829	0.1900	0.5611	discard	I changed the return statement in the generate_demand_text function to explicitly prefix the demand 
+035	722e827	0.4618	0.3267	0.8000	discard	I changed the demand text generation to more specifically describe the products and services that a 
+036	fe3f47f	0.3429	0.2400	0.6000	discard	I changed the return statement in the generate_demand_text function to directly start with the compa
+037	11c4b69	0.2825	0.1900	0.5667	discard	I added the company's specific demand keywords to the end of the demand text to increase the model's
+038	39b51fa	0.2134	0.1400	0.6333	discard	I changed the demand text generation to remove the phrase ", which includes " + ", ".join([p.split("
+039	af59231	0.3829	0.2600	0.7778	discard	I changed the demand text generation to explicitly include more specific and detailed keywords relat
+040	2a5c7a0	0.0000	0.0000	0.0000	discard	I changed the generate_demand_text function to include more specific and detailed keywords related t
+041	b43dec7	0.3365	0.2267	0.6667	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+042	fe206b5	0.4103	0.2800	0.8333	discard	I changed the demand text generation to consistently use "demands" instead of "requires" or "needs" 
+043	acbaef9	0.3697	0.2500	0.7167	discard	I changed the demand text generation to remove the mention of "industry-specific data analytics and 
+044	edcf269	0.2841	0.1967	0.5556	discard	I added "as part of its supply chain operations" to the end of the demand text to provide more conte
+045	c2b0baf	0.4328	0.3267	0.6524	discard	I changed the return statement in the generate_demand_text function to include "maintenance services
+046	ad2a045	0.2563	0.1767	0.4667	discard	I modified the demand text generation to explicitly include keywords related to suppliers, such as "
+047	9655a78	0.4169	0.3100	0.6508	discard	I changed the return statement in the generate_demand_text function to prefix the demand text with "
+048	0c9cec2	0.3260	0.2833	0.4682	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+049	8b36a5c	0.2678	0.1700	0.6889	discard	I changed the return statement in the generate_demand_text function to focus on the specific product
+050	a0f08c5	0.4379	0.3200	0.7556	discard	I changed the demand text generation to include a sentence that explicitly mentions the company's de
+051	5c39293	0.4541	0.3050	0.9000	discard	I changed the prefix of the demand text to "seeks high-quality products and services from suppliers"
+052	d3922eb	0.4388	0.3267	0.6917	discard	I changed the demand text generation to include additional keywords and phrases that highlight the i
+053	491a7d3	0.3407	0.2200	0.7667	discard	I changed the prefix of the demand text to include more specific keywords related to supplier offeri
+054	cdf437d	0.3866	0.2800	0.6852	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+055	af4428d	0.0000	0.0000	0.0000	error	eval error: Command '['/Users/koraykaya/miniforge3/bin/python', '-m', 'b2b_text_gen.evaluate']' timed out after 300 seconds
+056	aed7595	0.3340	0.2333	0.6111	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+057	eef3df3	0.2207	0.1550	0.4167	discard	I changed the demand text generation to emphasize long-term partnerships with suppliers who offer a 
+058	7eec067	0.4261	0.3150	0.6682	discard	I changed the demand text generation to include a clear statement of the company's demand priorities
+059	848bd3d	0.4679	0.3400	0.7571	discard	I changed the demand text generation to explicitly emphasize the company's need for "reliable suppli
+060	bc78042	0.3629	0.2633	0.5873	discard	I removed the phrase "including 3D modeling, simulation, and prototyping" from the demand text gener
+061	c584fdb	0.4849	0.3367	0.8667	keep	I changed the initial sentence of the generate_demand_text function to directly include the company'
+062	66d90c7	0.3766	0.2600	0.6889	discard	I changed the demand text to emphasize the importance of supplier expertise and the company's priori
+063	a996181	0.2444	0.1633	0.5222	discard	I changed the demand text generation to further emphasize the importance of supplier expertise and r
+064	4e8d75e	0.2999	0.1967	0.6389	discard	I changed the demand text generation to include a statement emphasizing the company's desire for lon
+065	8cfe64c	0.3842	0.3100	0.5079	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+066	1e4017b	0.3625	0.2567	0.7185	discard	I changed the demand text generation to prioritize long-term collaborations with trusted suppliers a
+067	19878bc	0.3091	0.2133	0.5833	discard	I added keywords "sustainability, innovation, and customer satisfaction" to the end of the demand te
+068	215da01	0.4347	0.3067	0.7667	discard	I added "industry-specific knowledge" to the demand text to better describe what a supplier would of
+069	4d58967	0.2204	0.1367	0.5778	discard	I changed the initial sentence of the generate_demand_text function to directly include the company'
+070	83b88e5	0.3649	0.2533	0.6944	discard	I changed the return statement in the generate_demand_text function to directly start with the compa
+071	bc47500	0.3924	0.2500	0.9333	discard	I changed the demand text generation to explicitly emphasize the importance of supplier expertise an
+072	87d3104	0.2545	0.1667	0.5556	discard	I added more specific keywords related to supplier offerings, such as "cost-effectiveness, scalabili
+073	30cd0b5	0.3916	0.3200	0.5417	discard	I changed the demand text generation to explicitly highlight the need for cost-effective, scalable, 
+074	fe89171	0.4467	0.3000	0.8750	discard	I added a sentence emphasizing the company's commitment to environmental responsibility, social acco
+075	f977500	0.2472	0.1667	0.5556	discard	I changed the generate_demand_text function to include more specific and detailed keywords related t
+076	7271190	0.3563	0.2400	0.8667	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+077	fee04ae	0.2752	0.1767	0.7833	discard	I changed the demand text generation to prioritize the company's demand for high-quality products an
+078	247250a	0.2705	0.1967	0.4429	discard	I added a phrase to the end of the demand text emphasizing the importance of establishing a mutually
+079	7a39cdb	0.2034	0.1333	0.4889	discard	I changed the demand text generation to include additional keywords and phrases that highlight the i
+080	32f5c76	0.2478	0.1600	0.5556	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+081	e43ef6f	0.2256	0.1367	0.9167	discard	I changed the generate_demand_text function to specifically mention the company's need for expertise
+082	49eecce	0.2353	0.1833	0.3417	discard	I added "highlighting the need for expertise in areas such as supply chain optimization, logistics m
+083	978534a	0.5511	0.4150	0.8334	keep	I removed the excessive and repetitive sentences in the demand text generation to reduce noise and i
+084	fb9da65	0.1802	0.1450	0.2500	discard	I changed the join operator in the demand text generation from ";" to "and" to improve the embedding
+085	5da552a	0.4013	0.3100	0.5972	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+086	e7a38a1	0.3693	0.2667	0.7167	discard	I changed the return statement in the generate_demand_text function to directly start with the compa
+087	a89dc84	0.3791	0.3000	0.5361	discard	I changed the code to keep the original logic but removed excessive and repetitive sentences in the 
+088	aaad544	0.3294	0.2167	0.8667	discard	I added maintenance services for equipment and technologies to the demand text generation to explici
+089	ef4418e	0.2634	0.1767	0.5278	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+090	56c4a0c	0.2593	0.1800	0.6667	discard	I changed the demand text generation to include more specific and detailed keywords related to suppl
+091	fcafb04	0.3411	0.2367	0.6389	discard	I changed the demand text generation to include a prioritization statement at the end, emphasizing t
+092	9edf5a9	0.2893	0.1933	0.5929	discard	I changed the last line of the generate_demand_text function to include the phrase "while ensuring c
+093	d523fd7	0.4258	0.2933	0.7778	discard	I added the phrase "and emphasizing the importance of supplier expertise, reliability, and ability t
+094	9fb22e6	0.4901	0.3667	0.7798	discard	I added more specific keywords related to supplier offerings, such as "3D modeling, simulation, and 
+095	2de4ade	0.2446	0.1633	0.5000	discard	I changed the demand text generation to use more specific and specialized language, such as "Special
+096	74f07bc	0.1667	0.1033	0.5833	discard	I changed the way product names are used in the demand text generation to explicitly include more sp
+097	ba953a6	0.4042	0.2767	0.8111	discard	I changed the demand text generation to more specifically describe the products and services that a 
+098	905d4b6	0.5086	0.3500	1.0000	discard	I changed the return statement in the generate_demand_text function to prioritize the company's dema
+099	4c80496	0.3697	0.2567	0.7000	discard	I changed the demand text generation to include more specific and detailed descriptions of the produ
+100	6a301a2	0.4442	0.3367	0.7500	discard	I changed the last line of the `generate_demand_text` function to include "and emphasizing long-term
+101	09a4773	0.4524	0.3700	0.6048	discard	I added phrases emphasizing the importance of sustainability, innovation, and customer satisfaction 
+102	ca6d41e	0.2357	0.1467	0.7500	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+103	f15cf7c	0.4469	0.3167	0.7714	discard	I added "and requiring maintenance services for equipment and technologies" to the end of the demand
+104	c7f2cdf	0.2868	0.2067	0.6746	discard	I added "and seeking suppliers with experience in design, testing, and validation" to the demand tex
+105	e646583	0.2957	0.1933	0.6333	discard	I changed the demand text generation to more directly link the company's products to the needed prec
+106	7bfb98e	0.2849	0.2100	0.4778	discard	I added the phrase "with a focus on reducing noise and emphasizing key terms" to the end of the dema
+107	184c560	0.4549	0.3567	0.6818	discard	I changed the restructured demand text to start with the company name and "demands" instead of "dema
+108	8af60fa	0.3636	0.2367	0.8000	discard	I removed the phrase "with a focus on reducing noise and emphasizing key terms" from the return stat
+109	30eaacb	0.4127	0.2900	0.7222	discard	I removed no code but the best approach based on the results seems to focus on making demand text mo
+110	64aa691	0.2985	0.2100	0.5794	discard	I changed the demand text generation to include an additional phrase "and prioritizing high-quality 
+111	552970a	0.2610	0.1700	0.6333	discard	I changed the demand text generation to include "raw materials" in the product-related text to more 
+112	0b03c70	0.2293	0.1467	0.5278	discard	I removed the phrase "and prioritizing high-quality products and services from trusted suppliers" fr
+113	7314fed	0.4913	0.4233	0.6424	discard	I added the phrase "leveraging advanced technologies and data analytics to drive business growth" to
+114	837d3b4	0.3737	0.2500	0.7500	discard	I changed the demand text generation to remove the phrase "leveraging advanced technologies and data
+115	3f0d9cf	0.3526	0.2633	0.6015	discard	I removed the phrase "highlighting the importance of sustainability, innovation, and customer satisf
+116	931933b	0.4169	0.2900	0.7500	discard	I added the phrase "leveraging advanced technologies and data analytics to drive business growth" to
+117	11e46c5	0.0000	0.0000	0.0000	error	eval error: Command '['/Users/koraykaya/miniforge3/bin/python', '-m', 'b2b_text_gen.evaluate']' timed out after 300 seconds
+118	d122593	0.3328	0.2467	0.5345	discard	I changed the return statement in the generate_demand_text function to remove the excessive and repe
+119	f83106a	0.3294	0.2333	0.5619	discard	I changed the return statement in the generate_demand_text function to remove excessive and repetiti
+120	a6080d2	0.3461	0.2367	0.6786	discard	I changed the return statement in the generate_demand_text function to remove commas and colons from
+121	55015da	0.2308	0.1667	0.4185	discard	I did not change anything in the code, as the original code is already optimized based on the provid
+122	968e350	0.3073	0.2033	0.7000	discard	I changed nothing in the provided templates.py file as the best approach based on the results seems 
+123	3798c06	0.5646	0.4433	0.8056	keep	I changed nothing in the provided templates.py file, but based on the results, the best approach see
+124	90d0396	0.4218	0.3200	0.6614	discard	I changed the demand text generation to prioritize specific product and service descriptions by remo
+125	c1e80a2	0.4209	0.2967	0.7524	discard	I changed the demand text generation to emphasize long-term partnerships and supplier expertise by a
+126	e2a6702	0.3342	0.2333	0.6413	discard	I changed the demand text generation to include a sentence emphasizing the importance of building st
+127	9f7b2cb	0.2445	0.1550	0.5834	discard	I changed the demand text generation by adding "leveraging advanced technologies and data analytics 
+128	e4583db	0.3745	0.2567	0.7000	discard	I added a sentence emphasizing the company's value for sustainable and environmentally responsible s
+129	03e4788	0.3153	0.2400	0.5000	discard	I added a sentence emphasizing the company's commitment to establishing mutually beneficial relation
+130	2230a03	0.4789	0.3733	0.6881	discard	I changed the demand text generation to include a sentence emphasizing the company's commitment to e
+131	4448ec6	0.3546	0.2567	0.6167	discard	I added a sentence to the demand text emphasizing the importance of suppliers with expertise in digi
+132	3105d31	0.2581	0.1867	0.4206	discard	I changed the demand text generation to include a sentence emphasizing the importance of supplier ex
+133	d83e8a9	0.3139	0.2267	0.5111	discard	I changed the demand text generation to include an additional sentence emphasizing the importance of
+134	78bc5a7	0.4040	0.2967	0.6984	discard	I changed the demand text generation to use a more specific and concise language, removing excessive
+135	d5001f7	0.3884	0.2700	0.7937	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+136	aabd583	0.4153	0.2900	0.7429	discard	I changed the generate_demand_text function to limit the demand text to 400 characters to reduce noi
+137	7292c0f	0.5117	0.3800	0.8016	discard	I changed the demand text generation to remove excessive words, such as stop words, to improve the m
+138	80278fa	0.1570	0.1033	0.3333	discard	I added a sentence highlighting the company's commitment to sustainability and environmental respons
+139	354cd7e	0.3613	0.2467	0.7000	discard	I changed the demand text generation to directly mention specific product and service needs, such as
+140	891f103	0.5137	0.4033	0.7639	discard	I added more keywords related to supplier offerings, such as supply chain optimization, logistics ma
+141	49906d5	0.2883	0.2100	0.4667	discard	I changed the demand text generation to limit the text to 200 characters, which should further reduc
+142	296edc2	0.3442	0.2233	0.7778	discard	I changed the demand text generation to directly include specific product and service needs, such as
+143	f2119a5	0.4054	0.2800	0.7444	discard	I changed the demand text generation to limit the text to 200 characters and remove excessive words,
+144	e9b1cd5	0.3634	0.2800	0.5333	discard	I changed the code to remove stop words and punctuation from the demand text, which should help the 
+145	4165949	0.2726	0.1700	0.7222	discard	I added more specific keywords related to supplier offerings, such as "3D modeling, simulation, and 
+146	c0951fc	0.3960	0.2733	0.7444	discard	I changed the demand text generation to add a focus on cost-effectiveness, scalability, and environm
+147	2647024	0.3149	0.2233	0.5746	discard	I changed the demand text generation to reduce the character limit to 200 characters to minimize noi
+148	566f6d2	0.2926	0.2067	0.5262	discard	I changed the character limit in the demand text generation to 150 characters to further reduce nois
+149	f72990c	0.2964	0.1950	0.6333	discard	I changed the character limit in the demand text generation from 150 to 100 to further reduce noise 
+150	ee14b62	0.1992	0.1233	0.6667	discard	I changed the character limit in the demand text generation from 100 to 150 to allow for more descri
+151	a0f5b64	0.2954	0.2000	0.5666	discard	The character limit was further reduced to 100 in the generate_demand_text function to minimize nois
+152	3352a6b	0.2482	0.1567	0.7500	discard	I changed the character limit in the generate_demand_text function from 100 to 150 to allow for more
+153	5db1d5d	0.2867	0.2000	0.5111	discard	I decreased the character limit in the demand text generation from 150 to 200 in one case and from n
+154	36806b9	0.4232	0.3067	0.7315	discard	I changed the character limit in the generate_demand_text function from 200 to 150 to further reduce
+155	3d7cf1e	0.2827	0.1900	0.5666	discard	I changed the demand text generation to include more specific and detailed descriptions of the produ
+156	3afcbad	0.3692	0.2400	0.8222	discard	I changed the character limit in the demand text generation from 150 to 200 and 250 respectively, al
+157	816488a	0.4466	0.3633	0.6583	discard	I changed the demand text generation to include more specific keywords related to supplier offerings
+158	a880ad6	0.3280	0.2100	0.7500	discard	I changed the demand text generation to include a sentence emphasizing the company's commitment to e
+159	d64cd8b	0.3242	0.2100	0.7167	discard	I changed the demand text generation to include more specific and detailed descriptions of the compa
+160	2ba3720	0.3297	0.2233	0.6667	discard	I changed the character limit in the demand text generation from 200 to 150 to further reduce noise 
+161	683de62	0.2752	0.1900	0.5000	discard	I changed the character limits in the demand text generation from 150 to 200 and from 200 to 250, re
+162	b1fb44e	0.2764	0.1933	0.5095	discard	I changed the character limits in the generate_demand_text function from 200 to 150 to reduce noise 
+163	a56eab8	0.3176	0.2233	0.5873	discard	I changed the character limit in the demand text generation from 150 to 100 to minimize noise and im
+164	584834c	0.5729	0.4267	0.9107	keep	I changed the character limit in the demand text generation from 100 to 150 to allow for more descri
+165	b1e81cd	0.2746	0.1833	0.6000	discard	I changed the character limit in the generate_demand_text function from 150 to 200 to allow for more
+166	c3a1beb	0.3452	0.2850	0.4375	discard	I changed the character limit in the generate_demand_text function from 200 to 250 to allow for more
+167	6bfd71f	0.4130	0.3200	0.6833	discard	I changed the character limit in the demand text generation from 250 to 300 to allow for more descri
+168	5e4d672	0.3426	0.2600	0.5556	discard	I increased the character limit in the generate_demand_text function from 300 to 350 to allow for mo
+169	3e81095	0.3194	0.2367	0.5167	discard	I increased the character limit for the demand text from 350 to 400 to allow for more descriptive te
+170	d0f7b89	0.3428	0.2300	0.6889	discard	I increased the character limit in the demand text generation from 400 to 600 to allow for more desc
+171	603892d	0.3039	0.2100	0.5778	discard	I changed the character limit in the demand text generation from 600 to 400 to reduce noise and impr
+172	4729a77	0.2191	0.1533	0.3952	discard	I changed the character limit in the demand text generation from 400 to 200 to reduce noise and impr
+173	0e6a68a	0.4295	0.3367	0.6889	discard	I changed the character limit in the demand text generation from 200 to 250 to allow for more descri
+174	3c5a70f	0.4629	0.3433	0.7357	discard	I changed the character limit in the demand text generation from 250 to 350 to allow for more descri
+175	7e3aa0e	0.3832	0.2733	0.6833	discard	I increased the character limit in the demand text generation from 350 to 400 to allow for more desc
+176	b044b68	0.3598	0.2567	0.6548	discard	I changed the demand text generation to remove excessive words, such as stop words, and prioritize l
+177	2057f7c	0.2647	0.1700	0.6111	discard	I changed the demand text generation to include more specific industry-specific standards and regula
+178	fad5fc3	0.3187	0.2433	0.5167	discard	I increased the character limit for the demand text from 200 to 400 to allow for more descriptive te
+179	8b9ce39	0.4151	0.3050	0.6682	discard	I increased the character limit in the demand text generation from 400 to 600 to allow for more desc
+180	de7718b	0.4011	0.2700	0.8056	discard	I decreased the character limit in the demand text generation from 600 to 400 to reduce noise and im
+181	0069999	0.2291	0.1567	0.4333	discard	I changed the character limit in the generate_demand_text function from 400 to 300 to reduce noise a
+182	2a78e8c	0.4150	0.2867	0.8214	discard	I changed the character limit in the demand text generation from 300 to 250 to further reduce noise 
+183	db48ef4	0.2653	0.1733	0.6000	discard	I changed the character limit in the demand text generation from 250 to 200 to further reduce noise 
+184	83dc480	0.4444	0.3383	0.6508	discard	I changed the character limit in the demand text generation from 200 to 250 to allow for more descri
+185	1de57fa	0.3253	0.2100	0.7333	discard	I changed the character limit in the demand text generation from 250 to 300 to allow for more descri
+186	8368a4a	0.3214	0.2267	0.5873	discard	I increased the character limit in the demand text generation from 300 to 350 to allow for more desc
+187	7c8883b	0.3940	0.3233	0.5417	discard	I changed the character limit in the demand text generation from 350 to 400 to allow for more descri
+188	932064a	0.2595	0.1867	0.4333	discard	I increased the character limit for the demand text from 400 to 500 to allow for more descriptive te
+189	a06394d	0.4727	0.3400	0.8056	discard	I increased the character limit in the demand text generation from 500 to 600 to allow for more desc
+190	a35e680	0.3828	0.2767	0.6714	discard	I increased the character limit in the demand text generation from 600 to 800 to allow for more desc
+191	c7f28ef	0.4475	0.3100	0.8111	discard	I changed the character limit in the demand text generation from 800 to 400 to reduce noise and impr
+192	db1ba12	0.3464	0.2383	0.7250	discard	I changed the character limit in the demand text generation from 400 to 300 to reduce noise and impr
+193	6c49dea	0.4794	0.3483	0.7798	discard	I changed the character limit in the demand text generation from 300 to 250 to reduce noise and impr
+194	896f50e	0.2681	0.1767	0.6000	discard	I decreased the character limit in the demand text generation from 250 to 200 to further reduce nois
+195	ce69ee2	0.4251	0.3133	0.6826	discard	I changed the character limit in the demand text generation from 200 to 300 to allow for more descri
+196	3f40205	0.4097	0.3033	0.6417	discard	I changed the character limit in the demand text generation from 300 to 400 to allow for more descri
+197	c3e33a1	0.3896	0.2667	0.7500	discard	I changed the character limit in the demand text generation from 400 to 250 to reduce noise and impr
+198	89b182c	0.2129	0.1567	0.3333	discard	I changed the character limit in the demand text generation from 250 to 150 to further reduce noise 
+199	b937aa3	0.2896	0.1833	0.7222	discard	I decreased the character limit in the demand text generation from 150 to 100 to further reduce nois
+200	2afc06a	0.2922	0.2000	0.5516	discard	I increased the character limit in the demand text generation from 100 to 150 to allow for more desc
+201	a7ec68d	0.4785	0.3700	0.7315	discard	I changed the character limit in the demand text generation from 150 to 200 to allow for more descri
+202	93d0d76	0.0000	0.0000	0.0000	error	eval error: Command '['/Users/koraykaya/miniforge3/bin/python', '-m', 'b2b_text_gen.evaluate']' timed out after 300 seconds
+203	9ad66f9	0.3251	0.2067	0.7833	discard	I increased the character limit in the demand text generation from 400 to 600 to allow for more desc
+204	53c9ecd	0.1928	0.1267	0.5952	discard	I changed the character limit in the demand text generation from 600 to 400 to reduce noise and pote
+205	b500718	0.3933	0.2800	0.6667	discard	I changed the character limit in the demand text generation from 400 to 250 to reduce noise and pote
+206	8b5c7dd	0.3344	0.2633	0.5093	discard	I decreased the character limit in the demand text generation from 250 to 200 to further reduce nois
+207	6d1c8c0	0.4259	0.3467	0.6389	discard	I changed the character limit in the demand text generation from 200 to 250 to allow for more descri
+208	ac365dc	0.2364	0.1633	0.4333	discard	I changed the character limit in the generate_demand_text function from 250 to 400 to allow for more
+209	ff902f5	0.2824	0.1933	0.5333	discard	I increased the character limit in the demand text generation from 400 to 500 to allow for more desc
+210	1da95aa	0.3141	0.2133	0.6333	discard	I changed the character limit in the demand text generation from 500 to 600 to allow for more descri
+211	1ebe328	0.3991	0.3000	0.6786	discard	The increased character limit in the demand text generation from 600 to 800 allows for more descript
+212	93c9ac6	0.3638	0.2500	0.6778	discard	I changed the character limit in the demand text generation from 800 to 400 to reduce noise and pote
+213	6961875	0.3350	0.2500	0.5222	discard	I changed the character limit in the demand text generation from 400 to 300 to reduce noise and pote
+214	457b8d3	0.2260	0.1800	0.3036	discard	I changed the character limit in the demand text generation from 300 to 250 to reduce noise and pote
+215	5febffe	0.3209	0.2300	0.5333	discard	I changed the character limit in the demand text generation from 250 to 200 to reduce noise and pote
+216	0d2ae89	0.3928	0.2900	0.6206	discard	I increased the character limit in the demand text generation from 200 to 250 to allow for more desc
+217	02e4540	0.3146	0.2067	0.7381	discard	I increased the character limit in the demand text generation from 250 to 300 to allow for more desc
+218	e028cac	0.1689	0.1133	0.3333	discard	I changed the demand text generation to explicitly include the requirement for suppliers to have exp
+219	a48a3cb	0.3432	0.2650	0.5417	discard	I increased the character limit in the demand text generation from 300 to 400 to allow for more desc
+220	d889587	0.4182	0.3033	0.7167	discard	I changed the demand text generation to include more specific and detailed descriptions of the produ
+221	04750d5	0.2995	0.2117	0.6571	discard	I increased the character limit in the demand text generation from 400 to 500 to allow for more desc
+222	430e32d	0.2747	0.1967	0.4881	discard	I changed the character limit in the demand text generation from 500 to 600 to allow for more descri
+223	07480fe	0.2675	0.1867	0.4778	discard	I decreased the character limit in the demand text generation from 600 to 400 to reduce noise and po
+224	0ad228b	0.4317	0.3167	0.7262	discard	I decreased the character limit in the demand text generation from 400 to 300 to reduce noise and po
+225	136fd17	0.3141	0.2033	0.7000	discard	The addition of prioritizing long-term partnerships with suppliers who offer high-quality products a
+226	9b28cf6	0.1967	0.1300	0.5778	discard	I decreased the character limit in the demand text generation from 300 to 250 to further reduce nois
+227	2a6e33c	0.4244	0.3033	0.7548	discard	I changed the character limit in the generate_demand_text function from 250 to 200 to further reduce
+228	42ac620	0.4011	0.3067	0.6111	discard	Decreasing the character limit in the demand text generation from 200 to 150 reduces noise and poten
+229	e8043e3	0.1857	0.1367	0.4000	discard	I changed the character limit in the demand text generation from 150 to 100 to further reduce noise 
+230	1751b91	0.3566	0.2667	0.5492	discard	I changed the character limit in the demand text generation from 100 to 200 to allow for more descri
+231	95c5149	0.3374	0.2500	0.5794	discard	I increased the character limit in the demand text generation from 200 to 300 to allow for more desc
+232	7d579a0	0.3181	0.2100	0.6806	discard	I decreased the character limit in the demand text generation from 300 to 250 to reduce noise and im
+233	e6e71bf	0.3661	0.2533	0.7619	discard	I changed the character limit in the demand text generation from 250 to 200 to reduce noise and impr
+234	254c2ed	0.3068	0.2433	0.4305	discard	I decreased the character limit in the demand text generation from 200 to 150 to further reduce nois
+235	6fcfc98	0.2749	0.1800	0.5889	discard	I further reduced the character limit in the demand text generation from 150 to 120 to minimize nois
+236	2564ca5	0.3384	0.2500	0.5238	discard	I changed the character limit in the generate_demand_text function from 120 to 80 to minimize noise 
+237	11472ea	0.2723	0.1933	0.4905	discard	I increased the character limit in the demand text generation from 80 to 120 to allow for more descr
+238	9622786	0.2488	0.1867	0.3762	discard	I changed the character limit in the demand text generation from 120 to 150 to allow for more descri
+239	c966fd0	0.3508	0.2500	0.6127	discard	I changed the character limit in the demand text generation from 150 to 300 to allow for more descri
+240	5f4dda9	0.3458	0.2567	0.5667	discard	I changed the demand text generation to include more specific and detailed descriptions of the produ
+241	09bcaf4	0.3689	0.2600	0.6690	discard	I changed the character limit in the demand text generation from 400 to 500 to allow for more descri
+242	eec3422	0.3452	0.2400	0.6222	discard	I changed the character limit in the demand text generation from 500 to 600 to allow for more descri
+243	c0ac7d1	0.2063	0.1233	0.7333	discard	I changed the character limit in the demand text generation from 600 to 400 to reduce noise and impr
+244	69630d7	0.1910	0.1300	0.3750	discard	I changed the character limit in the demand text generation from 400 to 300 to minimize noise and im
+245	b75709d	0.3667	0.2467	0.7389	discard	I changed the character limit in the demand text generation from 300 to 250 to minimize noise and im
+246	47af7dc	0.3947	0.3233	0.5166	discard	I changed the character limit in the demand text generation from 250 to 200 to further reduce noise 
+247	faeb61d	0.3451	0.2367	0.8333	discard	I changed the character limit in the demand text generation from 200 to 250 to allow for more descri
+248	e86f27e	0.4412	0.3133	0.7524	discard	I changed the character limit in the demand text generation from 250 to 400 to allow for more descri
+249	e6a6ad3	0.3263	0.2267	0.5944	discard	I changed the character limit in the demand text generation from 400 to 500 to allow for more descri
+250	7bc940b	0.1948	0.1400	0.3574	discard	I changed the character limit in the demand text generation from 500 to 600 to allow for more descri
+251	c1dbf1b	0.2925	0.1933	0.6167	discard	I changed the character limit in the generate_demand_text function from 600 to 800 to allow for more
+252	70687e7	0.4618	0.3467	0.7963	discard	I decreased the character limit in the demand text generation from 800 to 400 to reduce noise and im
+253	bf1dfce	0.3279	0.2333	0.5571	discard	I changed the character limit in the demand text generation from 400 to 300 to reduce noise and impr
+254	98dabb5	0.4887	0.3567	0.7778	discard	I changed the character limit in the demand text generation from 300 to 250 to reduce noise and impr
+255	80f0ce1	0.2584	0.1800	0.4722	discard	I changed the character limit in the demand text generation from 250 to 200 to reduce noise and impr
+256	b677b1c	0.2778	0.2100	0.4167	discard	I changed the character limit in the demand text generation from 200 to 250 to allow for more descri
+257	8664df3	0.4008	0.3033	0.5926	discard	I changed the character limit in the demand text generation from 250 to 300 to allow for more descri
+258	8a67a0b	0.2552	0.1733	0.4833	discard	I increased the character limit in the demand text generation from 300 to 400 to allow for more desc
+259	258acfe	0.1594	0.1000	0.4167	discard	I increased the character limit in the demand text generation from 400 to 600 to allow for more desc
+260	d3f6d4f	0.3489	0.2333	0.7000	discard	I changed the character limit in the generate_demand_text function from 600 to 800 to allow for more
+261	7b19857	0.3578	0.2533	0.7083	discard	I changed the demand text generation to explicitly include more specific and detailed descriptions o
+262	202f354	0.2230	0.1600	0.3889	discard	I changed the demand text generation to explicitly include "raw materials" in the product-related te
+263	6fa02bd	0.3650	0.2567	0.7857	discard	I changed the character limit in the demand text generation from 800 to 600 to reduce noise and impr
+264	9f8ffb8	0.3688	0.2533	0.7071	discard	I changed the demand text generation to explicitly require suppliers to provide detailed product inf
+265	5024eb0	0.4815	0.3467	0.8095	discard	I changed the character limit in the demand text generation from 600 to 700 to allow for more descri
+266	792c49a	0.3355	0.2267	0.6500	discard	I changed the character limit in the demand text generation from 700 to 400 to reduce noise and impr
+267	616b1f1	0.3618	0.2500	0.6905	discard	I changed the character limit in the demand text generation from 400 to 250 to further reduce noise 
+268	9f4a95b	0.3795	0.2567	0.7389	discard	I changed the demand text generation to include more specific and detailed descriptions of the produ
+269	75e1d3a	0.2609	0.1900	0.4222	discard	The score can be improved by adjusting the character limit in the demand text generation to 250 char
+270	4347096	0.4202	0.3033	0.6952	discard	I changed the character limit in the demand text generation from 250 to 200 characters to balance be
+271	61ff497	0.3030	0.2300	0.4583	discard	I changed the character limit in the demand text generation from 200 to 250 characters to balance be
+272	266c47b	0.3077	0.1967	0.7222	discard	I changed the demand text generation to use 200 characters instead of 250 characters, aiming to bala
+273	6853b1c	0.3244	0.2367	0.5318	discard	I changed the character limit in the demand text generation from 200 to 150 characters to balance be
+274	92f380a	0.3731	0.3333	0.5762	discard	I added industry-specific expertise, supply chain optimization, and logistics management to the dema
+275	7856373	0.2068	0.1400	0.4000	discard	I changed the character limit in the demand text generation from 150 to 200 characters to balance be
+276	329c50e	0.1827	0.1200	0.4000	discard	I added a focus on cost-effectiveness, scalability, and environmental responsibility to the demand t
+277	d7ecaac	0.2714	0.1800	0.5611	discard	I changed the character limit in the demand text generation from 250 to 150 characters to minimize n
+278	982af9a	0.3543	0.2700	0.5500	discard	I changed the demand text generation to directly address what a supplier would offer, by rephrasing 
+279	a21c357	0.3377	0.2350	0.6000	discard	I added "and ensuring compliance with regulatory standards" to the demand text generation to further
+280	ca2e409	0.3849	0.2533	0.8500	discard	I changed the character limit in the demand text generation from 150 to 120 to further reduce noise 
+281	ca111a9	0.3366	0.2500	0.7408	discard	By adding more specific details about the services and support that suppliers should provide, such a
+282	032f81b	0.1760	0.1233	0.3111	discard	I changed the character limit in the demand text generation to 150 to further reduce noise and impro
+283	cd2d25a	0.2218	0.1433	0.5056	discard	I changed the demand text generation to include more specific and detailed descriptions of the produ
+284	fd532e2	0.2681	0.1733	0.7833	discard	I changed the character limit in the demand text generation from 150 to 120 to further reduce noise 
+285	9945fd8	0.3773	0.2767	0.6250	discard	I changed the character limit in the demand text generation from 120 to 100 to minimize noise and im
+286	c8f9919	0.3947	0.2867	0.6889	discard	I changed the character limit in the demand text generation from 100 to 150 to balance the level of 
+287	1701612	0.3484	0.2367	0.6667	discard	I adjusted the character limit in the demand text generation to 200 characters to balance the level 
+288	dd847f2	0.4819	0.3467	0.8095	discard	I changed the demand text generation to prioritize long-term partnerships with suppliers who offer h
+289	a47a670	0.4417	0.3200	0.7524	discard	I changed the demand text generation to require suppliers to have experience in specific areas such 
+290	7bcc090	0.2404	0.1633	0.4556	discard	I changed the character limit in the demand text generation from 250 to 300 to balance the level of 
+291	49a51ef	0.3175	0.2050	0.7333	discard	I changed the character limit in the demand text generation from 300 to 250 to balance the level of 
+292	190855f	0.3561	0.2367	0.7833	discard	The score can be improved by adjusting the character limit in the demand text generation to 200 char
+293	dfc5285	0.2136	0.1367	0.5000	discard	I changed the character limit in the demand text generation from 200 to 250 to allow for more descri
+294	6c3b733	0.3171	0.2167	0.6000	discard	I changed the character limit in the demand text generation from 250 to 200 to minimize noise and im
+295	efd11cb	0.3531	0.2533	0.6349	discard	I changed the character limit in the demand text generation from 200 to 250 characters to balance be
+296	200f096	0.2249	0.1500	0.4500	discard	By reducing the character limit in the demand text generation from 250 to 200, the model's performan
+297	9495b1e	0.1950	0.1267	0.4445	discard	I changed the character limit in the demand text generation from 200 to 250 to balance between signa
