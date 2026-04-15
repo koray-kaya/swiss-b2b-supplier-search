@@ -14,6 +14,7 @@ venv/
 
 # ── Data (large files) ──
 data/
+st_gallen_101_raw_data/
 
 # ── Experiments (large JSON logs) ──
 experiments/runs/

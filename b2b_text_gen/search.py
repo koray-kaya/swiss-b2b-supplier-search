@@ -1,13 +1,13 @@
 """Search engine: metadata pre-filtering + cosine similarity over embeddings.
 
 Implements the filter-then-search pattern from self-querying retrieval:
-1. Metadata filters narrow candidates (location, size, certifications)
+1. ZEFIX metadata filters narrow candidates (city, canton, legal_form, capital)
 2. Cosine similarity ranks remaining candidates by semantic match
 
-This two-step separation is key: structural attributes (city, certs) are
-filtered exactly, while semantic meaning (what the company does) is matched
-via embeddings. Mixing both into one embedding degrades performance — see
-QAM (arXiv:2508.04683) and Metadata-for-RAG (arXiv:2601.11863).
+Only ZEFIX registry fields are used for hard filtering — these are 100%
+reliable. LLM-extracted fields (certifications, technologies) flow through
+semantic search via HyDE instead, avoiding false negatives from incomplete
+extraction. See QAM (arXiv:2508.04683) and Metadata-for-RAG (arXiv:2601.11863).
 
 Dense-only search (no BM25) — at 247 documents, HyDE already bridges the
 vocabulary gap that hybrid search would address at larger scale.
@@ -43,16 +43,13 @@ DEFAULT_TOP_K = 10
 MIN_CANDIDATES_BEFORE_RELAXATION = 5
 
 # Progressive relaxation order: least semantically relevant first.
-# legal_form (AG/GmbH) rarely matters; certifications and technologies
-# are closest to the user's actual need and should be preserved longest.
+# legal_form (AG/GmbH) rarely matters; location filters are more useful.
+# Only ZEFIX registry fields — cert/tech handled by semantic search.
 FILTER_RELAXATION_ORDER = [
     "legal_form",
     "min_capital",
     "city",
     "canton",
-    "employee_range",
-    "certifications",
-    "technologies",
 ]
 
 
@@ -75,7 +72,7 @@ class CompanyIndex:
     demand_embeddings: np.ndarray  # (N, 1024) float32, L2-normalized
     uids: list[str]  # length N, formatted UIDs (CHE-xxx.xxx.xxx)
     names: list[str]  # length N, company names
-    metadata: dict[str, dict]  # uid → {city, canton, employee_range, ...}
+    metadata: dict[str, dict]  # uid → {city, canton, legal_form, capital}
     supply_texts: dict[str, str]  # uid → supply_text for display
     uid_to_idx: dict[str, int]  # uid → row index in embedding arrays
 
@@ -89,7 +86,7 @@ class SearchResult:
     score: float  # cosine similarity (0-1 for normalized vectors)
     rank: int  # 1-based rank
     supply_text: str  # corpus supply_text for chatbot display
-    metadata: dict  # company metadata (city, canton, certs, etc.)
+    metadata: dict  # company metadata (city, canton, legal_form, capital)
 
 
 @dataclass
@@ -113,27 +110,25 @@ class SearchResponse:
 
 
 def _extract_metadata(raw: dict) -> dict:
-    """Pull the 7 filterable fields from a raw company JSON.
+    """Pull ZEFIX registry fields from a raw company JSON.
 
-    Maps nested keys (company.address_city, extraction.certifications)
-    to flat filter-friendly names matching METADATA_SCHEMA in interview.py.
+    Only includes fields from the official ZEFIX commercial registry,
+    which are 100% reliable for hard filtering. LLM-extracted fields
+    (certifications, technologies, employee_range) are excluded — they
+    flow through semantic search via HyDE instead.
 
     Args:
         raw: Parsed JSON from data/raw/{uid}.json.
 
     Returns:
-        Dict with keys: city, canton, employee_range, certifications,
-        technologies, legal_form, capital. Missing values are None or [].
+        Dict with keys: city, canton, legal_form, capital.
+        Missing values are None.
     """
     company = raw.get("company", {})
-    extraction = raw.get("extraction") or {}
 
     return {
         "city": company.get("address_city"),
         "canton": company.get("address_canton"),
-        "employee_range": extraction.get("employee_range"),
-        "certifications": extraction.get("certifications") or [],
-        "technologies": extraction.get("technologies") or [],
         "legal_form": company.get("legal_form"),
         "capital": company.get("capital"),
     }
@@ -183,9 +178,6 @@ def load_index(model: str = "arctic") -> CompanyIndex:
             metadata[uid] = {
                 "city": None,
                 "canton": None,
-                "employee_range": None,
-                "certifications": [],
-                "technologies": [],
                 "legal_form": None,
                 "capital": None,
             }
@@ -243,52 +235,14 @@ def get_index(model: str = "arctic") -> CompanyIndex:
 # ─── Metadata Filtering ─────────────────────────────────────────────────────
 
 
-def _fuzzy_list_match(company_values: list[str], filter_values: list[str]) -> bool:
-    """Check if a company has ALL required certifications/technologies.
-
-    Uses bidirectional case-insensitive substring matching:
-    - "ISO 9001" matches "ISO 9001:2015" (filter is substring of company value)
-    - "CNC milling" matches "CNC" (company value is substring of filter)
-
-    This handles version suffixes (ISO 9001 vs 9001:2015) and abbreviations
-    (CNC vs CNC milling) without risking false positives from edit distance.
-
-    Args:
-        company_values: What the company has (e.g., ["ISO 9001:2015", "FSSC 22000"]).
-        filter_values: What the user requires (e.g., ["ISO 9001"]).
-
-    Returns:
-        True if EVERY filter value matches at least one company value.
-    """
-    if not filter_values:
-        return True
-
-    if not company_values:
-        return False
-
-    # Pre-lowercase once for efficiency
-    company_lower = [v.lower() for v in company_values]
-
-    for required in filter_values:
-        req_lower = required.lower()
-        # Bidirectional: filter ⊂ company OR company ⊂ filter
-        matched = any(
-            req_lower in cv or cv in req_lower for cv in company_lower
-        )
-        if not matched:
-            return False
-
-    return True
-
-
 def _apply_single_filter(
     index: CompanyIndex, field_name: str, value: object
 ) -> np.ndarray:
-    """Apply one metadata filter across all companies, return boolean mask.
+    """Apply one ZEFIX metadata filter across all companies, return boolean mask.
 
     Args:
         index: The search index.
-        field_name: One of the 7 METADATA_SCHEMA fields.
+        field_name: One of the 4 ZEFIX fields (city, canton, legal_form, min_capital).
         value: The filter value (type depends on field).
 
     Returns:
@@ -308,14 +262,6 @@ def _apply_single_filter(
             else:
                 mask[i] = company_val.lower() == str(value).lower()
 
-        elif field_name == "employee_range":
-            # Filter is a list of acceptable ranges; company has a single value
-            company_val = meta.get("employee_range")
-            if company_val is None:
-                mask[i] = False
-            else:
-                mask[i] = company_val in value
-
         elif field_name == "min_capital":
             # Numeric threshold: company capital >= required minimum
             company_val = meta.get("capital")
@@ -323,11 +269,6 @@ def _apply_single_filter(
                 mask[i] = False
             else:
                 mask[i] = float(company_val) >= float(value)
-
-        elif field_name in ("certifications", "technologies"):
-            # Fuzzy list match: ALL required values must be present
-            company_vals = meta.get(field_name, [])
-            mask[i] = _fuzzy_list_match(company_vals, value)
 
     return mask
 
@@ -566,28 +507,29 @@ if __name__ == "__main__":
         print(f"  #{r.rank} {r.name} (score={r.score:.3f})")
     print(f"  Candidates: {response.n_candidates}/{response.n_total}")
 
-    # 4. Search WITH filters
-    print("\n--- Search: with certification filter ---")
+    # 4. Search WITH ZEFIX filters
+    print("\n--- Search: with canton filter ---")
     response_filtered = search(
         hyde_embedding=test_embedding,
-        metadata_filters={"certifications": ["ISO 9001"]},
+        metadata_filters={"canton": "SG", "legal_form": "AG"},
         query_type="service_provider",
         hyde_text=test_query,
         top_k=5,
     )
     for r in response_filtered.results:
-        certs = r.metadata.get("certifications", [])
-        print(f"  #{r.rank} {r.name} (score={r.score:.3f}) certs={certs}")
+        canton = r.metadata.get("canton", "?")
+        lf = r.metadata.get("legal_form", "?")
+        print(f"  #{r.rank} {r.name} (score={r.score:.3f}) canton={canton} lf={lf}")
     print(f"  Candidates: {response_filtered.n_candidates}/{response_filtered.n_total}")
 
-    # 5. Test filter relaxation
+    # 5. Test filter relaxation (tight ZEFIX filters)
     print("\n--- Search: tight filter (expect relaxation) ---")
     response_tight = search(
         hyde_embedding=test_embedding,
         metadata_filters={
             "city": "Zurich",
-            "certifications": ["ISO 27001"],
-            "employee_range": ["250+"],
+            "legal_form": "GmbH",
+            "min_capital": 1000000,
         },
         query_type="service_provider",
         hyde_text=test_query,

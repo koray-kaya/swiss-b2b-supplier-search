@@ -76,45 +76,6 @@ METADATA_SCHEMA = {
         "examples": ["SG", "TG", "SZ", "SO"],
         "note": "Filter only if user specifies a canton other than SG.",
     },
-    "employee_range": {
-        "type": "enum",
-        "values": ["1-9", "10-49", "50-249", "250+"],
-        "distribution": {"1-9": 27, "10-49": 178, "50-249": 37, "250+": 9},
-        "note": "User may say '50+ employees' → filter ['50-249', '250+']. "
-        "User may say 'large company' → filter ['250+'].",
-    },
-    "certifications": {
-        "type": "list[string]",
-        "description": "ISO and other certifications the company holds.",
-        "top_values": {
-            "ISO 9001": 56,
-            "ISO 14001": 32,
-            "ISO 27001": 10,
-            "ISO 45001": 5,
-            "ISO 13485": 2,
-            "FSSC 22000": 3,
-            "HACCP": 2,
-        },
-        "note": "Only include certifications the user EXPLICITLY named. "
-        "If user says 'ISO certified' without a number, set to null — "
-        "do NOT guess which ISO. "
-        "If user says 'ISO 9001' → ['ISO 9001']. "
-        "If user says 'ISO certified' → null (too vague to filter).",
-    },
-    "technologies": {
-        "type": "list[string]",
-        "description": "Specific technology names extracted from company websites.",
-        "top_values": {
-            "SAP ERP": 19,
-            "CNC milling": 18,
-            "Minergie": 5,
-            "Digital printing": 3,
-            "BIM": 3,
-            "IoT": 3,
-        },
-        "note": "Only filter if user names a SPECIFIC technology. "
-        "Generic terms like 'digital' or 'modern' are NOT technology filters.",
-    },
     "legal_form": {
         "type": "enum",
         "values": ["AG", "GmbH"],
@@ -127,6 +88,11 @@ METADATA_SCHEMA = {
         "note": "Filter only if user specifies a minimum capitalization.",
     },
 }
+# NOTE: certifications, technologies, and employee_range were removed from
+# METADATA_SCHEMA. These fields come from LLM extraction (not ZEFIX registry)
+# and are unreliable for hard filtering — a missing cert on a website doesn't
+# mean the company lacks it. Cert/tech info now flows through semantic_query
+# into HyDE text, where embedding similarity handles the matching softly.
 
 # Per-query-type: what semantic_query must contain before HyDE is "complete."
 # These define the specificity bar for each supplier type.
@@ -176,7 +142,7 @@ search request into two parts:
 1. **semantic_query**: natural language describing WHAT the supplier should \
 provide (for embedding-based search)
 2. **metadata_filters**: structured fields for exact-match filtering \
-(location, size, certifications, etc.)
+(location, legal form, capital — ZEFIX registry only)
 
 ## WHY THIS SEPARATION MATTERS
 Our search embeds the semantic_query to find similar supplier profiles. \
@@ -193,19 +159,23 @@ wastes tokens and creates false matches.
 - Describe WHAT the supplier should provide: products, services, capabilities
 - Include industry context (stated by user or inferred from buyer profile)
 - Include technical specifications the user mentioned
-- Do NOT include: location, company size, certifications, legal form, capital
+- Include certifications and technologies the user mentioned (e.g., "ISO 9001 \
+certified", "with SAP expertise") — these belong in semantic search
+- Do NOT include: location, legal form, capital — these are metadata filters
 - Use the user's OWN words — do not expand vague terms
 - If the request is too vague to search → set to empty string ""
 
-### metadata_filters:
+### metadata_filters (ZEFIX registry fields ONLY):
 - ONLY set fields the user EXPLICITLY mentioned
-- Certifications → always go here, NOT into semantic_query
+- Only 4 fields are filterable: city, canton, legal_form, min_capital
+- These come from the official ZEFIX commercial registry (100% reliable)
 - Location: "in Switzerland" with our database = no filter (almost all Swiss)
-- Employee size: convert to enum values ("50+ employees" → ["50-249", "250+"])
 - If a field has no evidence → set to null
+- Certifications, technologies, company size → put in semantic_query, \
+NOT metadata_filters (these come from LLM extraction, not reliable enough \
+for hard filtering)
 
 ### What you CANNOT do:
-- Add certifications the user did not mention
 - Add specifications from your own knowledge
 - Expand vague terms ("packaging" does NOT become "plastic packaging")
 - Assume geographic preferences not stated
@@ -243,9 +213,6 @@ logistics_provider, technology_partner",
     "metadata_filters": {{
         "city": "string or null",
         "canton": "string or null",
-        "employee_range": ["list of matching enum values"] or null,
-        "certifications": ["list of exact cert names"] or null,
-        "technologies": ["list of exact tech names"] or null,
         "legal_form": "AG or GmbH or null",
         "min_capital": number or null
     }},
@@ -279,8 +246,8 @@ in semantic_query — write the ACTUAL inferred terms instead
 "{user_message}"
 
 Decompose into semantic_query + metadata_filters. Remember: \
-location, size, certifications → metadata_filters. \
-Products, capabilities, industry → semantic_query.\
+location, legal form, capital → metadata_filters (ZEFIX only). \
+Products, capabilities, certifications, technologies → semantic_query.\
 """
 
 
@@ -389,8 +356,8 @@ def extract_intent(
 
     Self-Querying Decomposition: the LLM separates what should be
     embedded (semantic_query) from what should be filtered structurally
-    (metadata_filters). This prevents location, size, and certifications
-    from polluting the embedding search.
+    (metadata_filters). Only ZEFIX registry fields (city, canton,
+    legal_form, capital) are filtered — everything else is semantic.
 
     Three-layer anti-hallucination:
     1. Schema constraints (valid query_type, metadata field validation)
@@ -463,21 +430,6 @@ def extract_intent(
         metadata_filters = {
             k: v for k, v in metadata_filters.items() if k in valid_keys
         }
-
-        # Validate employee_range enum values
-        if "employee_range" in metadata_filters:
-            valid_ranges = {"1-9", "10-49", "50-249", "250+"}
-            ranges = metadata_filters["employee_range"]
-            if isinstance(ranges, list):
-                metadata_filters["employee_range"] = [
-                    r for r in ranges if r in valid_ranges
-                ]
-                if not metadata_filters["employee_range"]:
-                    del metadata_filters["employee_range"]
-            elif isinstance(ranges, str) and ranges in valid_ranges:
-                metadata_filters["employee_range"] = [ranges]
-            else:
-                del metadata_filters["employee_range"]
 
         # Validate legal_form enum
         if "legal_form" in metadata_filters:
@@ -666,15 +618,15 @@ profile describing the IDEAL SUPPLIER that would perfectly match.
 1. Write in plain English, third person, as a factual business description.
 2. Start with what the company supplies/manufactures/provides.
 3. Include: products or services, capabilities, industries served, \
-relevant technologies — but ONLY those implied by the search query.
+relevant technologies, and certifications — but ONLY those implied \
+by the search query.
 4. Write EXACTLY 110-130 words. Count carefully. Under 100 words is \
 too short — add more detail about capabilities, processes, or industries.
 5. Do NOT add capabilities or details not implied by the query.
 6. Do NOT include: company name, location, city, canton, country, \
 founding year, employee count, company size, legal form, capital, \
-or contact info. These are filtered separately.
-7. Do NOT include certifications — these are filtered separately.
-8. Output ONLY the profile text. No preamble, no commentary.\
+or contact info. These are filtered separately via ZEFIX registry.
+7. Output ONLY the profile text. No preamble, no commentary.\
 """
 
 HYDE_USER_PROMPT = """\
@@ -690,7 +642,7 @@ Products: {company_products}
 
 Write the ideal supplier profile. MUST be 110-130 words — under 100 is \
 too short. Include ONLY what the semantic query implies. \
-No location, no company size, no certifications.\
+No location, no company size, no legal form.\
 """
 
 
@@ -706,9 +658,10 @@ def generate_hyde(
     short user query and long corpus documents. The semantic_query is
     expanded into a ~120 word supplier profile for embedding search.
 
-    CRITICAL: Only semantic_query feeds HyDE. Metadata (location, size,
-    certifications) is handled by pre-filtering in Module 3's search step.
-    This separation is the core self-querying insight.
+    CRITICAL: Only semantic_query feeds HyDE. ZEFIX metadata (location,
+    legal_form, capital) is handled by pre-filtering in Module 3's search
+    step. Certifications and technologies flow through semantic_query into
+    HyDE, where embedding similarity handles the matching softly.
 
     Embed as PASSAGE (not query) — HyDE's value is document-to-document
     similarity. Using embed_queries would defeat the purpose.
