@@ -15,8 +15,11 @@ venv/
 # ── Data (selective — allowlist inside data/) ──
 data/*
 !data/raw/
+!data/raw/**
 !data/embeddings/
+!data/embeddings/**
 !data/eval/
+!data/eval/**
 !data/corpus_texts.json
 # Intermediate eval runs are not published
 data/eval/judgments_001.json
