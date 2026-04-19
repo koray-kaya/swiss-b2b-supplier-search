@@ -1,0 +1,120 @@
+{
+  "uid": "CHE-111.749.410",
+  "website": "https://www.academia-euregio.ch/",
+  "company": {
+    "uid": "CHE-111.749.410",
+    "name": "ACADEMIA EUREGIO BODENSEE AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bionstrasse 5",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Organisieren und Durchführen von Aus- und Weiterbildungen und Kursen in der Erwachsenenbildung sowie Projektorganisation und Projektleitung in verschiedenen Wirtschaftsbereichen insbesondere auch im Bereich Coaching und Unternehmensberatung. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten und Beteiligungen, Liegenschaften, Immaterialgüter und Wertschriften erwerben, halten und verkaufen. Sie kann Darlehen aufnehmen und gewähren sowie Garantien und andere Sicherheiten stellen. Die Gesellschaft kann darüber hinaus alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, die der Gesellschaft direkt oder indirekt förderlich sind.[Anpassung aufgrund geänderter Eintragungsvorschrift]",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.academia-euregio.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Systemische Arbeitsagogik",
+        "description": "A preparation course for the federal professional examination in Arbeitsagogik",
+        "category": "service"
+      },
+      {
+        "name": "CAS Supported Employment - Arbeitsintegration",
+        "description": "A course that provides professionals with the necessary competencies to accompany disadvantaged individuals in their re-entry into the labor market",
+        "category": "service"
+      },
+      {
+        "name": "ADHS-Coaching",
+        "description": "A coaching service for individuals with ADHS",
+        "category": "service"
+      },
+      {
+        "name": "Spezialist/-in Begleitung SpBB",
+        "description": "A specialist course for the accompaniment of people with disabilities",
+        "category": "service"
+      },
+      {
+        "name": "Seminare",
+        "description": "Various seminars on topics such as KI, dissoziales Verhalten, and Praxisanleiter*in",
+        "category": "service"
+      },
+      {
+        "name": "Lern-Manufaktur",
+        "description": "A learning platform with various courses and resources",
+        "category": "service"
+      },
+      {
+        "name": "Raumreservationen",
+        "description": "Room rental services for events and seminars",
+        "category": "service"
+      },
+      {
+        "name": "Stellenangebote",
+        "description": "Job listings and career opportunities",
+        "category": "service"
+      },
+      {
+        "name": "Job Links",
+        "description": "A collection of job links and resources",
+        "category": "service"
+      },
+      {
+        "name": "Partner-Institutionen",
+        "description": "A network of partner institutions and organizations",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals with disabilities",
+        "description": "People with physical, sensory, or mental disabilities"
+      },
+      {
+        "segment": "Disadvantaged individuals",
+        "description": "People with difficult access to the labor market due to various reasons such as migration, unemployment, or penal measures"
+      },
+      {
+        "segment": "Companies and organizations",
+        "description": "Businesses and institutions looking to implement CSR agendas and improve social inclusion"
+      },
+      {
+        "segment": "Professionals in the field of Arbeitsagogik",
+        "description": "Individuals working in the field of Arbeitsagogik, such as coaches, therapists, and social workers"
+      }
+    ],
+    "technologies": [
+      "Systemische Arbeitsagogik",
+      "ADHS-Coaching",
+      "KI (Künstliche Intelligenz)",
+      "Videoanalysen"
+    ],
+    "certifications": [
+      "Eidg. Berufsprüfung Arbeitsagogik"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Arbeitsagogik",
+      "Systemische Arbeitsagogik",
+      "ADHS-Coaching",
+      "CSR",
+      "Social inclusion",
+      "Disability support",
+      "Job integration",
+      "Professional development"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Academia Euregio Bodensee AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 11880
+}

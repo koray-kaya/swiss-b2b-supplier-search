@@ -1,0 +1,105 @@
+{
+  "uid": "CHE-107.376.501",
+  "website": "https://www.bmc-ag.ch",
+  "company": {
+    "uid": "CHE-107.376.501",
+    "name": "BMC AG Treuhand und Finanzberatung",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bionstrasse 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich Treuhand, Revision, Steuern und Recht. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften und Dritte abgeben. [Anpassung aufgrund geänderter Eintragungspraxis]",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bmc-ag.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Treuhand",
+        "description": "Termingerecht erstellte Buchhaltung und Finanzbuchhaltung",
+        "category": "service"
+      },
+      {
+        "name": "Finanz- und Steuerberatung",
+        "description": "Steuererklärungen, Steuerberatung und Steuerplanung",
+        "category": "service"
+      },
+      {
+        "name": "Revision und Wirtschaftsberatung",
+        "description": "Gründungsprüfung, Prüfungen bei Kapitalerhöhung und Kapitalherabsetzung",
+        "category": "service"
+      },
+      {
+        "name": "Vorsorgeplanung",
+        "description": "Individuelle Beratung für Nachlassplanung und Vorsorge",
+        "category": "service"
+      },
+      {
+        "name": "Personaladministration",
+        "description": "Lohnabrechnungen, Sozialversicherungen und kantonale Quellensteuer",
+        "category": "service"
+      },
+      {
+        "name": "Jahresabschluss",
+        "description": "Checkliste für den Jahresabschluss",
+        "category": "product"
+      },
+      {
+        "name": "Inventaraufnahme",
+        "description": "Liste für die Inventuraufnahme",
+        "category": "product"
+      },
+      {
+        "name": "Vorsorge- und Pensionierungsplanung",
+        "description": "Checkliste für die Planung der Vorsorge und Pensionierung",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Unternehmen in der Region St. Gallen"
+      },
+      {
+        "segment": "Selbstständige",
+        "description": "Natürliche und juristische Personen"
+      },
+      {
+        "segment": "Freiberufler",
+        "description": "Individuelle Beratung und Unterstützung"
+      }
+    ],
+    "technologies": [
+      "Finanzbuchhaltungssysteme",
+      "Steuererklärungssoftware",
+      "Lohnabrechnungssysteme"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Treuhand",
+      "Finanzberatung",
+      "Steuerberatung",
+      "Revision",
+      "Wirtschaftsberatung",
+      "Vorsorgeplanung",
+      "Personaladministration"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "RKM AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 7236
+}

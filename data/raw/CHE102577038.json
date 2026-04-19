@@ -1,0 +1,97 @@
+{
+  "uid": "CHE-102.577.038",
+  "website": "https://immoschiff.ch",
+  "company": {
+    "uid": "CHE-102.577.038",
+    "name": "Immobiliengesellschaft Schiff AG St. Gallen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Multergasse 26",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erwerb, Überbauung, Verwaltung und Veräusserung von Liegenschaften, insbesondere Haltung und Verwaltung der Liegenschaft Schiff an der Multergasse 26, in St. Gallen. Die Gesellschaft kann Zweigniederlassungen errichten und sich an anderen Unternehmen beteiligen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://immoschiff.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Immobilienbewirtschaftung",
+        "description": "Management of real estate properties",
+        "category": "service"
+      },
+      {
+        "name": "Verkaufsräume",
+        "description": "Sales rooms for rent",
+        "category": "product"
+      },
+      {
+        "name": "Büros",
+        "description": "Office spaces for rent",
+        "category": "product"
+      },
+      {
+        "name": "Wohnungen",
+        "description": "Apartments for rent",
+        "category": "product"
+      },
+      {
+        "name": "Garagenplätze",
+        "description": "Garage parking spaces for rent",
+        "category": "product"
+      },
+      {
+        "name": "Shop in Shop Konzept",
+        "description": "Retail space concept with multiple shops under one roof",
+        "category": "product"
+      },
+      {
+        "name": "Mehrfamilienhäuser",
+        "description": "Multi-family houses for rent",
+        "category": "product"
+      },
+      {
+        "name": "Studentenwohnheim",
+        "description": "Student dormitory",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "People looking for apartments or houses to rent"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies looking for office spaces or sales rooms to rent"
+      },
+      {
+        "segment": "Students",
+        "description": "Students looking for dormitory accommodation"
+      },
+      {
+        "segment": "Families",
+        "description": "Families looking for apartments or houses to rent"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Wohnungen",
+      "Büros",
+      "Verkaufsräume",
+      "Garagenplätze",
+      "Mehrfamilienhäuser",
+      "Studentenwohnheim"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 6444
+}

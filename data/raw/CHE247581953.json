@@ -1,0 +1,143 @@
+{
+  "uid": "CHE-247.581.953",
+  "website": "https://hno-praxis-sg.ch/",
+  "company": {
+    "uid": "CHE-247.581.953",
+    "name": "hno-praxis st. gallen ag",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Poststrasse 23",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Hals-Nasen-Ohren Praxis mit allen dazugehörenden Behandlungen und Dienstleistungen auf medizinischem Gebiet, insbesondere der Diagnostik, Therapie und Hals- und Gesichtschirurgie, inklusive Belegarzttätigkeit. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://hno-praxis-sg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hals-Nasen-Ohren-Heilkunde",
+        "description": "Diagnosis and treatment of ear, nose, and throat disorders",
+        "category": "service"
+      },
+      {
+        "name": "Mundhöhle, Rachen, Kehlkopf",
+        "description": "Diagnosis, therapy, and operations for mouth, throat, and larynx disorders",
+        "category": "service"
+      },
+      {
+        "name": "Hals, Schilddrüse, Speicheldrüsen",
+        "description": "Diagnosis, therapy, and operations for neck, thyroid, and salivary gland disorders",
+        "category": "service"
+      },
+      {
+        "name": "Nase & Nasennebenhöhlen",
+        "description": "Diagnosis, therapy, and operations for nose and paranasal sinus disorders",
+        "category": "service"
+      },
+      {
+        "name": "Ohren",
+        "description": "Diagnosis, therapy, and operations for ear disorders",
+        "category": "service"
+      },
+      {
+        "name": "Gesichtschirurgie",
+        "description": "Diagnosis, therapy, and operations for facial disorders",
+        "category": "service"
+      },
+      {
+        "name": "Pädiatrische HNO",
+        "description": "Pediatric ear, nose, and throat diagnosis and treatment",
+        "category": "service"
+      },
+      {
+        "name": "Hörgeräteabklärungen",
+        "description": "Hearing aid assessments",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschall",
+        "description": "Ultrasound diagnostics",
+        "category": "service"
+      },
+      {
+        "name": "Endoskopie",
+        "description": "Endoscopy diagnostics",
+        "category": "service"
+      },
+      {
+        "name": "Allergietest",
+        "description": "Allergy testing",
+        "category": "service"
+      },
+      {
+        "name": "Operationen",
+        "description": "Surgical operations for various ear, nose, and throat disorders",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "Patients with ear, nose, and throat disorders"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children requiring pediatric ear, nose, and throat care"
+      },
+      {
+        "segment": "Health insurance companies",
+        "description": "Insurance providers covering ear, nose, and throat treatments"
+      }
+    ],
+    "technologies": [
+      "Ultraschall",
+      "Endoskopie",
+      "Audiometrie"
+    ],
+    "certifications": [
+      "FMH",
+      "Schweizerische Gesellschaft für Oto-, Rhino-, Laryngologie, Hals- und Gesichtschirurgie",
+      "Schweizerische Gesellschaft für Ultraschall in der Medizin SGUM"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "HNO-Heilkunde",
+      "Oto-Rhino-Laryngologie",
+      "Hals-Nasen-Ohren-Heilkunde",
+      "Gesichtschirurgie",
+      "Pädiatrische HNO",
+      "Hörgeräteabklärungen",
+      "Ultraschall",
+      "Endoskopie"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Hirslanden Klinik Stephanshorn",
+        "context": "partner"
+      },
+      {
+        "name": "Thurklinik",
+        "context": "partner"
+      },
+      {
+        "name": "Ostschweizer Kinderspital",
+        "context": "partner"
+      },
+      {
+        "name": "Kantonsspital St. Gallen",
+        "context": "partner"
+      },
+      {
+        "name": "Universitätsspital Zürich",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 9,
+  "content_chars": 8409
+}

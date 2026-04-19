@@ -1,0 +1,136 @@
+{
+  "uid": "CHE-113.368.869",
+  "website": "https://energyfactory.com",
+  "company": {
+    "uid": "CHE-113.368.869",
+    "name": "energy factory St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zürcherstrasse 204f",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Beratung im Bereich Changemanagement & Leadership. Die Firma stützt sich dabei auf wissenschaftliche Konzepte, entwickelt Praxis-Tools und bringt diese auf den jeweiligen Kunden zugeschnitten zum Einsatz.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://energyfactory.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Leadership Development",
+        "description": "Professionalization of leadership and management",
+        "category": "service"
+      },
+      {
+        "name": "Change Management",
+        "description": "Targeted change processes and transformation",
+        "category": "service"
+      },
+      {
+        "name": "HRM 4.0",
+        "description": "Development of modern HR management systems",
+        "category": "service"
+      },
+      {
+        "name": "New Work and Digitalization",
+        "description": "Shaping the future of work and digital transformation",
+        "category": "service"
+      },
+      {
+        "name": "Organizational Energy",
+        "description": "Development of organizational energy and potential",
+        "category": "service"
+      },
+      {
+        "name": "Co-Development",
+        "description": "Tailor-made programs for clients' needs",
+        "category": "service"
+      },
+      {
+        "name": "Re-Energize Program",
+        "description": "Training and empowerment of Energy and Transformation Agents",
+        "category": "service"
+      },
+      {
+        "name": "Hybrid Work Setup",
+        "description": "Development of hybrid work concepts and strategies",
+        "category": "service"
+      },
+      {
+        "name": "Roadmapping",
+        "description": "Creation of roadmaps for hybrid work transformation",
+        "category": "service"
+      },
+      {
+        "name": "Top Management Workshop",
+        "description": "Inspiring impulses for top management",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "DAX- and SMI-listed groups",
+        "description": "Large corporations"
+      },
+      {
+        "segment": "Small and medium-sized businesses",
+        "description": "SMEs"
+      },
+      {
+        "segment": "International companies",
+        "description": "Global organizations"
+      },
+      {
+        "segment": "German-speaking companies",
+        "description": "Companies based in Germany, Austria, and Switzerland"
+      }
+    ],
+    "technologies": [
+      "OE-Konzept",
+      "HRM 4.0",
+      "Big Data",
+      "People Tools"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Leadership Development",
+      "Change Management",
+      "HRM 4.0",
+      "New Work",
+      "Digitalization",
+      "Organizational Energy",
+      "Co-Development",
+      "Hybrid Work",
+      "Roadmapping",
+      "Top Management Workshop"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "BMW Group",
+        "context": "customer"
+      },
+      {
+        "name": "Graubündner Kantonalbank",
+        "context": "customer"
+      },
+      {
+        "name": "Sunrise UPC",
+        "context": "customer"
+      },
+      {
+        "name": "E&H Flow",
+        "context": "customer"
+      },
+      {
+        "name": "TÜV SÜD GmbH",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 13,
+  "content_chars": 12092
+}

@@ -1,0 +1,216 @@
+{
+  "uid": "CHE-113.725.320",
+  "website": "https://lafollia.ch",
+  "company": {
+    "uid": "CHE-113.725.320",
+    "name": "La Follia - Das Restaurant - GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Schmiedgasse 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führen eines Restaurationsbetriebes. Die Gesellschaft betreibt den Handel mit sowie den Import und Export von Getränken und Lebensmitteln aller Art im In- und Ausland. Die Gesellschaft kann sich an anderen Unternehmen des In- und Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen, Grundstücke erwerben oder weiter veräussern sowie Patente und Lizenzen erwerben und veräussern. Im Übrigen kann die Gesellschaft neue Geschäftszweige aufnehmen die dem Erreichen des Gesellschaftszwecks dienlich sind.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://lafollia.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Insalata di Stagione",
+        "description": "Seasonal salad with various ingredients",
+        "category": "product"
+      },
+      {
+        "name": "Burrata con Mango e Basilico",
+        "description": "Burrata cheese with mango and basil",
+        "category": "product"
+      },
+      {
+        "name": "Mozzarella di Bufala con Pomodorini e Basilico",
+        "description": "Buffalo mozzarella with cherry tomatoes and basil",
+        "category": "product"
+      },
+      {
+        "name": "Insalatona con Petto di Pollo / Pollo Piantato",
+        "description": "Mixed salad with chicken breast or plant-based chicken",
+        "category": "product"
+      },
+      {
+        "name": "Insalatona con Gamberi",
+        "description": "Mixed salad with prawns",
+        "category": "product"
+      },
+      {
+        "name": "Mozzarella di Bufala con Asparagi Verdi e Fragole",
+        "description": "Buffalo mozzarella with green asparagus and strawberries",
+        "category": "product"
+      },
+      {
+        "name": "Polpetta all’Arrabbiata su Rucola e Grana Padano",
+        "description": "Meatball with spicy tomato sauce on rocket and parmesan cheese",
+        "category": "product"
+      },
+      {
+        "name": "Risotto con Pecorino Piccante, Asparagi Verdi e Fragole",
+        "description": "Risotto with spicy pecorino cheese, green asparagus, and strawberries",
+        "category": "product"
+      },
+      {
+        "name": "Risotto ai Frutti di Mare",
+        "description": "Risotto with seafood",
+        "category": "product"
+      },
+      {
+        "name": "Risotto All’Aglio Selvatico con Gamberi",
+        "description": "Risotto with wild garlic and prawns",
+        "category": "product"
+      },
+      {
+        "name": "Gnocchi Casalinghi Taleggio Tartufato con Polpetta",
+        "description": "Homemade gnocchi with taleggio cheese and truffle sauce, served with meatball",
+        "category": "product"
+      },
+      {
+        "name": "Gnocchi Casalinghi con Formaggio di Capra, Lavanda e Mango",
+        "description": "Homemade gnocchi with goat cheese, lavender, and mango",
+        "category": "product"
+      },
+      {
+        "name": "Spaghetti Aglio e Olio con Gamberi",
+        "description": "Spaghetti with garlic, oil, and prawns",
+        "category": "product"
+      },
+      {
+        "name": "Spaghetti all’Arrabbiata /Aglio e Olio /con Pesto all’Erba di Stagione",
+        "description": "Spaghetti with spicy tomato sauce, garlic and oil, or pesto with seasonal herbs",
+        "category": "product"
+      },
+      {
+        "name": "Pasta al Pomodoro",
+        "description": "Pasta with tomato sauce",
+        "category": "product"
+      },
+      {
+        "name": "Pasta e Salsa a Scelta con Burrata / con Polpetta",
+        "description": "Pasta with choice of sauce, served with burrata cheese or meatball",
+        "category": "product"
+      },
+      {
+        "name": "Tagliatelle Verdi alla Crema die Asparagi con o senza Gamberi / Pollo Piantato",
+        "description": "Green tagliatelle with asparagus cream sauce, with or without prawns or plant-based chicken",
+        "category": "product"
+      },
+      {
+        "name": "Cozze come li facciamo con Spaghetti",
+        "description": "Mussels with spaghetti, prepared in-house style",
+        "category": "product"
+      },
+      {
+        "name": "Filetto di Manzo con quello che vuoi",
+        "description": "Beef fillet with choice of side dish",
+        "category": "product"
+      },
+      {
+        "name": "Saltimbocca al Marsala (Pollo) con Tagliatelle",
+        "description": "Chicken saltimbocca with Marsala wine, served with tagliatelle",
+        "category": "product"
+      },
+      {
+        "name": "Gelato / Sorbetto di Stagione",
+        "description": "Seasonal ice cream or sorbet",
+        "category": "product"
+      },
+      {
+        "name": "Torta della Nonna",
+        "description": "Grandmother's cake with lemon, vanilla, and almond flakes",
+        "category": "product"
+      },
+      {
+        "name": "Espressino con Gelato alla Vaniglia",
+        "description": "Espresso with vanilla ice cream",
+        "category": "product"
+      },
+      {
+        "name": "Tiramisù della Casa (Caffè-Amaretto)",
+        "description": "House tiramisu with coffee and amaretto",
+        "category": "product"
+      },
+      {
+        "name": "Una Ciotola con una Dolce Sorpresa",
+        "description": "A bowl with a sweet surprise",
+        "category": "product"
+      },
+      {
+        "name": "Take away with delivery service",
+        "description": "Take-out and delivery service for various dishes",
+        "category": "service"
+      },
+      {
+        "name": "Reservation and event planning",
+        "description": "Reservation and event planning services for groups and special occasions",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Foodies",
+        "description": "Individuals who appreciate high-quality food and unique dining experiences"
+      },
+      {
+        "segment": "Locals",
+        "description": "Residents of the surrounding area who frequent the restaurant for everyday meals or special occasions"
+      },
+      {
+        "segment": "Tourists",
+        "description": "Visitors to the area who are looking for an authentic Italian dining experience"
+      },
+      {
+        "segment": "Business professionals",
+        "description": "Individuals who use the restaurant for business meetings or corporate events"
+      },
+      {
+        "segment": "Couples and families",
+        "description": "Groups of two or more who come to the restaurant for a night out or special celebration"
+      }
+    ],
+    "technologies": [
+      "Online reservation system",
+      "Point-of-sale system",
+      "Inventory management software",
+      "Social media management tools"
+    ],
+    "certifications": [
+      "Food safety certification",
+      "Quality management certification"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Italian cuisine",
+      "Fine dining",
+      "Restaurant",
+      "Take-out",
+      "Delivery",
+      "Reservations",
+      "Events",
+      "Weddings",
+      "Corporate events",
+      "Private parties"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Berta",
+        "context": "supplier of Grappa Elisi"
+      },
+      {
+        "name": "Moretti",
+        "context": "supplier of beer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 12,
+  "content_chars": 11886
+}

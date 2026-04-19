@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-469.519.604",
+  "website": "https://www.aquilo-it.com/",
+  "company": {
+    "uid": "CHE-469.519.604",
+    "name": "Aquilo-Tech GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "St.Leonhard-Strasse 75",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Entwicklung und den Vertrieb von Kleidung und Accessoires zur Nutzung von Evaporationskälte. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.aquilo-it.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Software development",
+        "description": "Custom software solutions for businesses",
+        "category": "service"
+      },
+      {
+        "name": "PCB Design and manufacturing",
+        "description": "Custom PCB design and fabrication for business customers",
+        "category": "product"
+      },
+      {
+        "name": "Web design and coding",
+        "description": "Frontend and backend web development services",
+        "category": "service"
+      },
+      {
+        "name": "Desktop and mobile applications",
+        "description": "Development of custom desktop and mobile applications",
+        "category": "product"
+      },
+      {
+        "name": "AI applications",
+        "description": "Development of artificial intelligence and machine learning applications",
+        "category": "product"
+      },
+      {
+        "name": "AWS infrastructure",
+        "description": "Amazon Web Services infrastructure setup and management",
+        "category": "service"
+      },
+      {
+        "name": "CI/CD and testing",
+        "description": "Continuous integration and continuous deployment services",
+        "category": "service"
+      },
+      {
+        "name": "Codebase consulting",
+        "description": "Expert advice on codebase management and optimization",
+        "category": "service"
+      },
+      {
+        "name": "Robotics and embedded software engineering",
+        "description": "Custom robotics and embedded software development",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "IT companies",
+        "description": "Companies in need of custom software solutions and IT services"
+      },
+      {
+        "segment": "Business customers",
+        "description": "Companies requiring custom PCB design and manufacturing services"
+      },
+      {
+        "segment": "Small to medium-sized enterprises",
+        "description": "SMEs in need of web development, AI, and other IT services"
+      }
+    ],
+    "technologies": [
+      "AI",
+      "ML",
+      "Hadoop",
+      "Java",
+      "Python",
+      "AWS",
+      "CNC milling"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "software development",
+      "PCB design",
+      "web development",
+      "AI",
+      "ML",
+      "IT services",
+      "robotics",
+      "embedded software"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "BCS Beratung - Consulting - Seminare",
+        "context": "customer"
+      },
+      {
+        "name": "ExperTeach GmbH",
+        "context": "customer"
+      },
+      {
+        "name": "Zimmerei Roland Specht",
+        "context": "customer"
+      },
+      {
+        "name": "BBC",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 8619
+}

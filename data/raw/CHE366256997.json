@@ -1,0 +1,186 @@
+{
+  "uid": "CHE-366.256.997",
+  "website": "https://lentec.ch",
+  "company": {
+    "uid": "CHE-366.256.997",
+    "name": "LENTEC GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Martinsbruggstrasse 67",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Planung, Ausführung und Unterhalt von Kommunikationsnetzen, Montage von Telekom-Infrastrukturen und Installation von Stark- und Schwachstromanlagen von öffentlichen und privaten Arbeitgebern sowie damit zusammenhängende Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 40000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://lentec.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Ladestationen",
+        "description": "Installation of charging stations for electric vehicles",
+        "category": "product"
+      },
+      {
+        "name": "Photovoltaikanlagen",
+        "description": "Installation of photovoltaic systems for generating electricity from sunlight",
+        "category": "product"
+      },
+      {
+        "name": "Netzbau",
+        "description": "Construction of networks for electricity, water, and gas",
+        "category": "service"
+      },
+      {
+        "name": "Kabelverlegung",
+        "description": "Laying of cables for electricity, telecommunications, and other purposes",
+        "category": "service"
+      },
+      {
+        "name": "Elektroinstallationen",
+        "description": "Installation of electrical systems for buildings and industries",
+        "category": "service"
+      },
+      {
+        "name": "Gebäudeautomation",
+        "description": "Installation of building automation systems for controlling lighting, heating, and other systems",
+        "category": "service"
+      },
+      {
+        "name": "Schwachstromanlagen",
+        "description": "Installation of low-voltage systems for telecommunications, security, and other purposes",
+        "category": "service"
+      },
+      {
+        "name": "Starkstromanlagen",
+        "description": "Installation of high-voltage systems for electricity distribution and other purposes",
+        "category": "service"
+      },
+      {
+        "name": "E-Mobility-Lösungen",
+        "description": "Installation of charging stations and other solutions for electric vehicles",
+        "category": "service"
+      },
+      {
+        "name": "Rohrleitungsbau",
+        "description": "Construction of pipelines for water, gas, and other purposes",
+        "category": "service"
+      },
+      {
+        "name": "Tunnelfunkanlagen",
+        "description": "Installation of tunnel radio systems for communication and safety purposes",
+        "category": "product"
+      },
+      {
+        "name": "Handläufe",
+        "description": "Installation of handrails for safety and accessibility purposes",
+        "category": "product"
+      },
+      {
+        "name": "Bahnübergänge",
+        "description": "Installation of railway crossings for safety and accessibility purposes",
+        "category": "product"
+      },
+      {
+        "name": "Muffenständer",
+        "description": "Installation of cable distribution cabinets for telecommunications and other purposes",
+        "category": "product"
+      },
+      {
+        "name": "Steuer-Verteilkabinen",
+        "description": "Installation of control and distribution cabinets for electricity and other purposes",
+        "category": "product"
+      },
+      {
+        "name": "Signalisationsanlagen",
+        "description": "Installation of signaling systems for traffic management and safety purposes",
+        "category": "product"
+      },
+      {
+        "name": "Parkleitsysteme",
+        "description": "Installation of parking guidance systems for traffic management and safety purposes",
+        "category": "product"
+      },
+      {
+        "name": "Überwachungskameras",
+        "description": "Installation of surveillance cameras for security purposes",
+        "category": "product"
+      },
+      {
+        "name": "Schranken und Poller",
+        "description": "Installation of barriers and bollards for traffic management and safety purposes",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gewerbe",
+        "description": "Commercial businesses"
+      },
+      {
+        "segment": "Industrie",
+        "description": "Industrial companies"
+      },
+      {
+        "segment": "Kommunen",
+        "description": "Municipalities and local governments"
+      },
+      {
+        "segment": "Haustechnik",
+        "description": "Homeowners and residential buildings"
+      },
+      {
+        "segment": "Private Arbeitgeber",
+        "description": "Private employers and companies"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "Photovoltaik",
+      "Schwachstromanlagen",
+      "Starkstromanlagen",
+      "Kabelverlegung",
+      "Rohrleitungsbau",
+      "Tunnelfunkanlagen",
+      "Handläufe",
+      "Bahnübergänge",
+      "Muffenständer",
+      "Steuer-Verteilkabinen",
+      "Signalisationsanlagen",
+      "Parkleitsysteme",
+      "Überwachungskameras",
+      "Schranken und Poller"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Netzbau",
+      "Kabelverlegung",
+      "Elektroinstallationen",
+      "Photovoltaik",
+      "E-Mobility",
+      "Rohrleitungsbau",
+      "Schwachstromanlagen",
+      "Starkstromanlagen",
+      "Gebäudeautomation",
+      "Überwachungskameras",
+      "Schranken und Poller"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "LENTEC GmbH",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 16,
+  "content_chars": 9024
+}

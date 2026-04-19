@@ -1,0 +1,104 @@
+{
+  "uid": "CHE-345.846.549",
+  "website": "https://www.klosterdrogerie.ch/",
+  "company": {
+    "uid": "CHE-345.846.549",
+    "name": "Klosterdrogerie AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Auf dem Damm 17",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Betreiben einer Drogerie, den Handel mit Arzneimitteln, Heilkräutern, Nahrungsmitteln, pharmazeutischen und kosmetischen Produkten, das Erstellen von Rezepturen und die Herstellung von Gesundheits- und Pflegeartikeln. Die Gesellschaft kann alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen sowie Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann im In- und Ausland Grundeigentum, Urheberrechte, Patente erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.klosterdrogerie.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "HCK-Mikronährstoffe",
+        "description": "Individuell abgestimmte Mikronährstoffe in pflanzlicher Hydrokolloid-Matrix",
+        "category": "product"
+      },
+      {
+        "name": "Klostermedizin",
+        "description": "Natürliche Heilkraft in Form von Tropfen, Tabletten, Salben oder Tees",
+        "category": "product"
+      },
+      {
+        "name": "Bach-Blüten",
+        "description": "Individuelle Mischungen für emotionale Balance und inneres Gleichgewicht",
+        "category": "product"
+      },
+      {
+        "name": "Spagyrik",
+        "description": "Hochwertige Heilmittel aus Pflanzen, Mineralstoffen oder Metallen",
+        "category": "product"
+      },
+      {
+        "name": "Haarmineralanalyse",
+        "description": "Analyse der Haare zur Identifizierung von Mineralstoffunverträglichkeiten",
+        "category": "service"
+      },
+      {
+        "name": "Nahrungsmittelunverträglichkeitstest",
+        "description": "Umfassender Test zur Identifizierung von Nahrungsmittelunverträglichkeiten",
+        "category": "service"
+      },
+      {
+        "name": "Stuhldiagnostik",
+        "description": "Analyse des Stuhls zur Identifizierung von Verdauungsproblemen",
+        "category": "service"
+      },
+      {
+        "name": "Individuelle Mischungen",
+        "description": "Maßgeschneiderte Mischungen für individuelle Bedürfnisse",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Endverbraucher",
+        "description": "Menschen, die nach natürlichen Gesundheitslösungen suchen"
+      },
+      {
+        "segment": "Tiere",
+        "description": "Haustiere, die von den Produkten und Dienstleistungen der Klosterdrogerie AG profitieren können"
+      }
+    ],
+    "technologies": [
+      "Spagyrik",
+      "Homöopathie",
+      "Vitalstofftherapie",
+      "Phytotherapie",
+      "Hydrokolloid-Matrix"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Natürliche Gesundheit",
+      "Ganzheitliche Medizin",
+      "Klostermedizin",
+      "HCK-Mikronährstoffe",
+      "Bach-Blüten",
+      "Spagyrik",
+      "Individuelle Mischungen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Hepart AG",
+        "context": "Partner"
+      },
+      {
+        "name": "Kastenbein & Bosch",
+        "context": "Lieferant"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 16,
+  "content_chars": 11906
+}

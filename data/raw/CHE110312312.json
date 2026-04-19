@@ -1,0 +1,176 @@
+{
+  "uid": "CHE-110.312.312",
+  "website": "https://www.adoptima.ch/",
+  "company": {
+    "uid": "CHE-110.312.312",
+    "name": "ad optima revision ag",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zürcher Strasse 232",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Wirtschaftsprüfung sowie die Beratung von Unternehmen und natürlichen Personen in allen treuhänderischen Belangen. Sie kann alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Immobilien erwerben, belasten und veräussern, im Inland und Ausland Zweigniederlassungen errichten und sich an anderen Gesellschaften beteiligen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.adoptima.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Treuhand",
+        "description": "Comprehensive trust services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Buchhaltung",
+        "description": "Accounting and bookkeeping services",
+        "category": "service"
+      },
+      {
+        "name": "Steuerverwaltung",
+        "description": "Tax consulting and optimization services",
+        "category": "service"
+      },
+      {
+        "name": "Steueroptimierung und Abschlussberatung",
+        "description": "Tax optimization and closing consultation services",
+        "category": "service"
+      },
+      {
+        "name": "Ad-Interim-Mandate und VR-Mandate",
+        "description": "Interim management and board of directors services",
+        "category": "service"
+      },
+      {
+        "name": "Outsourcing",
+        "description": "Business process outsourcing services",
+        "category": "service"
+      },
+      {
+        "name": "Mediation",
+        "description": "Conflict resolution and mediation services",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensberatung",
+        "description": "Business consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Vorsorgeplanung (Rente) / Vorsorgeauftrag",
+        "description": "Pension planning and provision services",
+        "category": "service"
+      },
+      {
+        "name": "Erbschaft/ Willensvollstreckung",
+        "description": "Inheritance and estate planning services",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensnachfolge / Aquisition",
+        "description": "Business succession and acquisition services",
+        "category": "service"
+      },
+      {
+        "name": "Revision",
+        "description": "Auditing and financial statement services",
+        "category": "service"
+      },
+      {
+        "name": "Gesetzliche Revisionsstelle",
+        "description": "Statutory auditing services",
+        "category": "service"
+      },
+      {
+        "name": "Gründungsprüfungen",
+        "description": "Founding audits and examinations",
+        "category": "service"
+      },
+      {
+        "name": "Spezialprüfungen",
+        "description": "Special audits and examinations",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienmakler",
+        "description": "Real estate brokerage services",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Real estate management services",
+        "category": "service"
+      },
+      {
+        "name": "Coaching",
+        "description": "Personal and business coaching services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Small and medium-sized enterprises (SMEs)",
+        "description": "Businesses with limited resources and specific needs"
+      },
+      {
+        "segment": "Large corporations",
+        "description": "Big companies with complex financial and organizational structures"
+      },
+      {
+        "segment": "Individuals",
+        "description": "Private persons with personal financial and estate planning needs"
+      },
+      {
+        "segment": "Family businesses",
+        "description": "Businesses owned and operated by family members"
+      },
+      {
+        "segment": "Entrepreneurs",
+        "description": "Start-ups and entrepreneurs with innovative ideas and limited resources"
+      }
+    ],
+    "technologies": [
+      "Financial accounting software",
+      "Tax consulting software",
+      "Business process outsourcing (BPO) tools",
+      "Mediation and conflict resolution software",
+      "Business intelligence and analytics tools",
+      "Cloud-based accounting and bookkeeping systems"
+    ],
+    "certifications": [
+      "ISO 9001 (Quality management)",
+      "ISO 14001 (Environmental management)",
+      "ISO 27001 (Information security)",
+      "SWISS MADE (Swiss quality label)"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Trust services",
+      "Accounting",
+      "Tax consulting",
+      "Business consulting",
+      "Outsourcing",
+      "Mediation",
+      "Coaching",
+      "Business succession",
+      "Acquisition",
+      "Auditing",
+      "Financial statement",
+      "Real estate",
+      "Immobilien",
+      "Swiss business",
+      "Entrepreneurship"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "ad optima revision ag",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 8792
+}

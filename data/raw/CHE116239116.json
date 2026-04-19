@@ -1,0 +1,144 @@
+{
+  "uid": "CHE-116.239.116",
+  "website": "https://www.eberle-ai.ch/",
+  "company": {
+    "uid": "CHE-116.239.116",
+    "name": "Eberle Architektur GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Schillerstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Planung und Ausführung von Neu- und Umbauten sowie Beratung und Erbringung von Dienstleistungen im Immobilienbereich. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen, Geschäftsstellen und Vertretungen errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie Patente, Lizenzen und Grundeigentum erwerben, verwalten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.eberle-ai.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Architektur und Baumanagement",
+        "description": "Planung und Realisierung von Neu- und Umbauten",
+        "category": "service"
+      },
+      {
+        "name": "Bauherrentreuhand",
+        "description": "Bauherrentreuhand bei der Umsetzung von Bauvorhaben",
+        "category": "service"
+      },
+      {
+        "name": "Bauherrenvertretung",
+        "description": "Bauherrenvertretung gegenüber Behörden, Planer und Unternehmer",
+        "category": "service"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Bauleitung von Projekten vom Entwurf bis zur Bauvollendung",
+        "category": "service"
+      },
+      {
+        "name": "Termin- und Kostenüberwachung",
+        "description": "Überwachung von Terminen und Kosten bei Bauprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Schätzungen",
+        "description": "Verkehrswertschätzungen nach Richtlinien des SIV",
+        "category": "service"
+      },
+      {
+        "name": "Denkmalpflege",
+        "description": "Restaurierung und Sanierung von Denkmälern",
+        "category": "service"
+      },
+      {
+        "name": "Wohnen",
+        "description": "Planung und Realisierung von Wohngebäuden",
+        "category": "product"
+      },
+      {
+        "name": "Wellness",
+        "description": "Planung und Realisierung von Wellness-Anlagen",
+        "category": "product"
+      },
+      {
+        "name": "Umbau",
+        "description": "Planung und Realisierung von Umbauten",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Bauherren",
+        "description": "Private Personen, die ein Bauvorhaben umsetzen möchten"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Unternehmen, die ein Bauvorhaben umsetzen möchten"
+      },
+      {
+        "segment": "Öffentliche Einrichtungen",
+        "description": "Öffentliche Einrichtungen, die ein Bauvorhaben umsetzen möchten"
+      },
+      {
+        "segment": "Denkmaleigentümer",
+        "description": "Eigentümer von Denkmälern, die eine Restaurierung oder Sanierung durchführen möchten"
+      }
+    ],
+    "technologies": [
+      "Massiv-Holzbau",
+      "System Nägeli",
+      "Schindelfassade",
+      "CNS-Pool",
+      "Innensauna",
+      "Aussensauna"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Architektur",
+      "Baumanagement",
+      "Bauherrentreuhand",
+      "Bauherrenvertretung",
+      "Bauleitung",
+      "Denkmalpflege",
+      "Wohnen",
+      "Wellness",
+      "Umbau"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Forrer Krebs Ley Architekturbüro AG",
+        "context": "partner"
+      },
+      {
+        "name": "Architektengemeinschaft Oestreich Schmid Eberle",
+        "context": "partner"
+      },
+      {
+        "name": "Atima AG",
+        "context": "partner"
+      },
+      {
+        "name": "Clerici & Müller",
+        "context": "partner"
+      },
+      {
+        "name": "Mineral- und Heilbad Unterrechstein AG",
+        "context": "customer"
+      },
+      {
+        "name": "Gontenbad AG",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 29,
+  "content_chars": 5606
+}

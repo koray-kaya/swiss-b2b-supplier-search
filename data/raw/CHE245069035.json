@@ -1,0 +1,141 @@
+{
+  "uid": "CHE-245.069.035",
+  "website": "https://praxisintakt.ch/",
+  "company": {
+    "uid": "CHE-245.069.035",
+    "name": "intakt GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Furglerstrasse 10",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb von Physiotherapie- und Komplementärtherapie-Praxen und die Erbringung sämtlicher in diesem Zusammenhang stehender Dienstleistungen. Die Gesellschaft handelt mit Waren aller Art, unter anderem Therapiematerial und Hilfsmitteln im Bereich der Physio- und Komplementärtherapie. Die Gesellschaft betreibt Aus- und Weiterbildungen im Bereich der Physio- und Komplementärtherapie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://praxisintakt.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Klassische Physiotherapie",
+        "description": "Behandlung von Beschwerden durch gezielte Übungen und Techniken",
+        "category": "service"
+      },
+      {
+        "name": "Sportphysiotherapie",
+        "description": "Physiotherapie für Sportler und Personen mit hoher körperlicher Aktivität",
+        "category": "service"
+      },
+      {
+        "name": "Faszientechnik",
+        "description": "Behandlung von Faszien durch gezielte Techniken",
+        "category": "service"
+      },
+      {
+        "name": "Neuro-Physiotherapie",
+        "description": "Physiotherapie bei neurologischen Erkrankungen",
+        "category": "service"
+      },
+      {
+        "name": "Physiotherapie bei Schwindel",
+        "description": "Behandlung von Schwindel und Gleichgewichtsstörungen",
+        "category": "service"
+      },
+      {
+        "name": "Wassertherapie",
+        "description": "Behandlung von Beschwerden durch Wasserübungen",
+        "category": "service"
+      },
+      {
+        "name": "kPNI (klinische PNI)",
+        "description": "Behandlung von chronischen Beschwerden durch integrativen Ansatz",
+        "category": "service"
+      },
+      {
+        "name": "Hypnose-Therapie",
+        "description": "Behandlung von emotionalen, psychischen und physischen Problemen durch Hypnose",
+        "category": "service"
+      },
+      {
+        "name": "Klassische Massage",
+        "description": "Behandlung von Beschwerden durch Massage",
+        "category": "service"
+      },
+      {
+        "name": "Dorntherapie",
+        "description": "Sanfte manuelle Methode der Wirbelsäulen- und Gelenkbehandlung",
+        "category": "service"
+      },
+      {
+        "name": "Fussreflexzonen-Massage",
+        "description": "Behandlung von Beschwerden durch gezielte Massage der Fusssohlen",
+        "category": "service"
+      },
+      {
+        "name": "Aquafit",
+        "description": "Wasserübungen für Fitness und Gesundheit",
+        "category": "service"
+      },
+      {
+        "name": "Privat Training",
+        "description": "Individuelles Training für Fitness und Gesundheit",
+        "category": "service"
+      },
+      {
+        "name": "Laufanalyse",
+        "description": "Analyse der Lauftechnik für Verbesserung der Leistung",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Sportler",
+        "description": "Personen mit hoher körperlicher Aktivität"
+      },
+      {
+        "segment": "Personen mit chronischen Beschwerden",
+        "description": "Menschen mit langfristigen Gesundheitsproblemen"
+      },
+      {
+        "segment": "Personen mit neurologischen Erkrankungen",
+        "description": "Menschen mit Erkrankungen des Nervensystems"
+      },
+      {
+        "segment": "Personen mit Schwindel und Gleichgewichtsstörungen",
+        "description": "Menschen mit Problemen des Gleichgewichtsorgans"
+      }
+    ],
+    "technologies": [
+      "Physiotherapie",
+      "Massage",
+      "Hypnose",
+      "Dorntherapie",
+      "Faszientechnik",
+      "Neuro-Physiotherapie",
+      "Wassertherapie",
+      "Aquafit",
+      "Privat Training",
+      "Laufanalyse"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Physiotherapie",
+      "Sportphysiotherapie",
+      "Faszientechnik",
+      "Neuro-Physiotherapie",
+      "Schwindel",
+      "Wassertherapie",
+      "kPNI",
+      "Hypnose",
+      "Massage",
+      "Dorntherapie"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11908
+}

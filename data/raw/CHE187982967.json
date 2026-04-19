@@ -1,0 +1,147 @@
+{
+  "uid": "CHE-187.982.967",
+  "website": "https://www.hirslanden.ch/",
+  "company": {
+    "uid": "CHE-187.982.967",
+    "name": "Hirslanden OPERA St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schuppisstrasse 10",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Institution des Gesundheitswesens, namentlich eines ambulanten Operationszentrums im Pflicht- und Nichtpflichtleistungsbereich, sowie die Erbringung aller damit im Zusammenhang stehenden Infrastrukturellen, administrativen, personellen Leistungen wie ärztliche Anästhesieleistungen, pflegerische Leistungen, Betrieb von Geräten, Zurverfügungstellung von Infrastruktur etc. Die Gesellschaft kann Tochtergesellschaften und Zweigniederlassungen errichten sowie sich an anderen Unternehmen beteiligen. Die Gesellschaft kann Grundstücke und Immaterialgüterrechte erwerben, halten, belasten und veräussern. Die Gesellschaft kann auch alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, die mit dem Zweck der Gesellschaft direkt oder indirekt im Zusammenhang stehen. Die Gesellschaft kann Konzerngesellschaften und Dritten, einschliesslich ihren (direkten und indirekten) Aktionären sowie deren Konzerngesellschaften, Darlehen und andere direkte oder indirekte Finanzierungen gewähren, einschliesslich im Rahmen von Cash Pooling Vereinbarungen, und für deren Verbindlichkeiten Sicherheiten aller Art stellen, einschliesslich mittels Pfandrechten an oder fiduziarischen Übereignungen von Aktiven der Gesellschaft oder Garantien jedwelcher Art, ob entgeltlich oder nicht.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hirslanden.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Inpatient stay",
+        "description": "Medical treatment and care during a hospital stay",
+        "category": "service"
+      },
+      {
+        "name": "Outpatient stay",
+        "description": "Medical treatment and care without an overnight hospital stay",
+        "category": "service"
+      },
+      {
+        "name": "Emergency Department",
+        "description": "Immediate medical attention for urgent cases",
+        "category": "service"
+      },
+      {
+        "name": "Maternity Clinic",
+        "description": "Prenatal, delivery, and postnatal care for mothers and newborns",
+        "category": "service"
+      },
+      {
+        "name": "Executive check-ups",
+        "description": "Comprehensive medical check-ups for executives and professionals",
+        "category": "service"
+      },
+      {
+        "name": "Occupational health programmes",
+        "description": "Health and wellness programmes for employees and companies",
+        "category": "service"
+      },
+      {
+        "name": "Medical Library",
+        "description": "Access to medical information and resources for patients and healthcare professionals",
+        "category": "service"
+      },
+      {
+        "name": "Patient Stories",
+        "description": "Personal stories and experiences of patients treated at Hirslanden",
+        "category": "service"
+      },
+      {
+        "name": "Health Knowledge",
+        "description": "Educational resources and information on various medical topics",
+        "category": "service"
+      },
+      {
+        "name": "Disease patterns",
+        "description": "Information on various diseases and conditions treated at Hirslanden",
+        "category": "service"
+      },
+      {
+        "name": "Treatments",
+        "description": "Various medical treatments and therapies offered at Hirslanden",
+        "category": "service"
+      },
+      {
+        "name": "BMI calculator",
+        "description": "Online tool to calculate body mass index",
+        "category": "product"
+      },
+      {
+        "name": "Hirslanden Healthline",
+        "description": "Telephone advice and support for health-related questions",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "Private patients and individuals seeking medical treatment"
+      },
+      {
+        "segment": "Companies",
+        "description": "Businesses and organizations seeking occupational health programmes and executive check-ups"
+      },
+      {
+        "segment": "International patients",
+        "description": "Patients from abroad seeking medical treatment at Hirslanden"
+      },
+      {
+        "segment": "Healthcare professionals",
+        "description": "Doctors, nurses, and other medical professionals seeking education, training, and resources"
+      }
+    ],
+    "technologies": [
+      "Telemedicine",
+      "Electronic health records",
+      "Digital radiology",
+      "Minimally invasive surgery",
+      "Robotic surgery",
+      "3D printing",
+      "Artificial intelligence in healthcare"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 27001",
+      "Swiss-LGBTI-Label"
+    ],
+    "employee_range": "250+",
+    "keywords": [
+      "Healthcare",
+      "Medical treatment",
+      "Hospital",
+      " Clinic",
+      "Emergency department",
+      "Maternity care",
+      "Occupational health",
+      "Executive check-ups",
+      "Telemedicine",
+      "Digital health"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Hirslanden Group",
+        "context": "group_member"
+      },
+      {
+        "name": "Corinne Suter",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 19,
+  "content_chars": 11995
+}

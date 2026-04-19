@@ -1,0 +1,137 @@
+{
+  "uid": "CHE-360.691.248",
+  "website": "https://www.xn--hsli-0ra.ch/",
+  "company": {
+    "uid": "CHE-360.691.248",
+    "name": "hüsli.ch AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Werkstrasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt: Realisierung und Erstellung von Immobilien sowie Kauf, Verkauf und Verwaltung von Immobilien. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland er-richten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.xn--hsli-0ra.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Immobilienvermarktung",
+        "description": "Vermarktung von Immobilien von A-Z",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienbewertung",
+        "description": "Bewertung von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Vermietung und Verwaltung",
+        "description": "Vermietung und Verwaltung von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Architektur und Planung",
+        "description": "Architektur- und Planungsleistungen von der Projektstudie bis zu bewilligten Bauplänen",
+        "category": "service"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Bauleitung für Neu- und Umbauten",
+        "category": "service"
+      },
+      {
+        "name": "Mängelbehebungen",
+        "description": "Behebung von Mängeln an Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Beratung in sämtlichen Belangen rund um Immobilien und Bauen",
+        "category": "service"
+      },
+      {
+        "name": "Küchenplanung und Innenarchitektur",
+        "description": "Planung und Gestaltung von Küchen und Innenräumen",
+        "category": "service"
+      },
+      {
+        "name": "Wohnungen und Häuser",
+        "description": "Verkauf und Vermietung von Wohnungen und Häusern",
+        "category": "product"
+      },
+      {
+        "name": "Gewerbeflächen",
+        "description": "Verkauf und Vermietung von Gewerbeflächen",
+        "category": "product"
+      },
+      {
+        "name": "Parkplätze",
+        "description": "Vermietung von Parkplätzen",
+        "category": "product"
+      },
+      {
+        "name": "Mieträume",
+        "description": "Vermietung von Mieträumen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Personen",
+        "description": "Private Personen, die eine Immobilie kaufen oder mieten möchten"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Unternehmen, die Gewerbeflächen oder Wohnungen für ihre Mitarbeiter mieten möchten"
+      },
+      {
+        "segment": "Investoren",
+        "description": "Investoren, die in Immobilien investieren möchten"
+      }
+    ],
+    "technologies": [
+      "Photovoltaikanlage",
+      "Erdsondenbohrung",
+      "Bodenheizung",
+      "Doppelschalenmauerwerk",
+      "Isolation zwischen den Häusern"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Vermarktung",
+      "Vermietung",
+      "Verwaltung",
+      "Architektur",
+      "Planung",
+      "Bauleitung",
+      "Mängelbehebungen",
+      "Beratung",
+      "Küchenplanung",
+      "Innenarchitektur",
+      "Wohnungen",
+      "Häuser",
+      "Gewerbeflächen",
+      "Parkplätze",
+      "Mieträume"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Bäumlin AG",
+        "context": "ehemalige Besitzerin des Areals 'Alti Zwirni'"
+      },
+      {
+        "name": "hüsli.ch AG",
+        "context": "eigene Firma"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12015
+}

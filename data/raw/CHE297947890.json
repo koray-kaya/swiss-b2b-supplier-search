@@ -1,0 +1,137 @@
+{
+  "uid": "CHE-297.947.890",
+  "website": "https://www.laars.com",
+  "company": {
+    "uid": "CHE-297.947.890",
+    "name": "De Laars AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Vadianstrasse 44",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erwerb, Verwaltung und Veräusserung von Beteiligungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherungsgeschäfte, einschliesslich Garantien, Pfandbestellungen, Globalzessionen, Sicherungsübereignungen und Schadloshaltungserklärungen für verbundene Unternehmen und Dritte eingehen, auch wenn diese in deren ausschliesslichem Interesse liegen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.laars.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Residential Boilers",
+        "description": "Heating solutions for homes",
+        "category": "product"
+      },
+      {
+        "name": "Commercial Boilers",
+        "description": "Heating solutions for commercial buildings",
+        "category": "product"
+      },
+      {
+        "name": "Combination Boilers & Water Heaters",
+        "description": "Space-saving heating and water heating solutions",
+        "category": "product"
+      },
+      {
+        "name": "Water Heaters",
+        "description": "Hot water solutions for homes and businesses",
+        "category": "product"
+      },
+      {
+        "name": "Pool Heaters",
+        "description": "Heating solutions for swimming pools",
+        "category": "product"
+      },
+      {
+        "name": "Tanks",
+        "description": "Storage tanks for water and other fluids",
+        "category": "product"
+      },
+      {
+        "name": "Controls",
+        "description": "Control systems for heating and water heating solutions",
+        "category": "product"
+      },
+      {
+        "name": "Parts",
+        "description": "Replacement parts for Laars products",
+        "category": "product"
+      },
+      {
+        "name": "Contractor Locator",
+        "description": "Service to find independent contractors for installation and maintenance",
+        "category": "service"
+      },
+      {
+        "name": "Laars Academy",
+        "description": "Training and education for professionals",
+        "category": "service"
+      },
+      {
+        "name": "Customer Support",
+        "description": "Assistance with product selection, installation, and maintenance",
+        "category": "service"
+      },
+      {
+        "name": "Warranty Registration",
+        "description": "Registration for product warranties",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Homeowners",
+        "description": "Individuals who own homes and require heating and water heating solutions"
+      },
+      {
+        "segment": "Professionals",
+        "description": "Contractors, installers, and maintenance personnel who work with Laars products"
+      },
+      {
+        "segment": "Commercial Businesses",
+        "description": "Hotels, hospitals, schools, and other commercial entities that require heating and water heating solutions"
+      },
+      {
+        "segment": "Industrial Facilities",
+        "description": "Manufacturing plants, process plants, and other industrial facilities that require heating and water heating solutions"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "BACnet MSTP",
+      "Modulating control",
+      "Condensing technology",
+      "Non-condensing technology"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "UL certification",
+      "ASME certification"
+    ],
+    "employee_range": "250+",
+    "keywords": [
+      "boilers",
+      "water heaters",
+      "pool heaters",
+      "tanks",
+      "controls",
+      "parts",
+      "heating solutions",
+      "commercial heating",
+      "residential heating",
+      "industrial heating"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Trianco",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 20,
+  "content_chars": 12034
+}

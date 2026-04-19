@@ -1,0 +1,100 @@
+{
+  "uid": "CHE-111.795.491",
+  "website": "https://www.markt.ch",
+  "company": {
+    "uid": "CHE-111.795.491",
+    "name": "Markt Gastro GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Katharinengasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Führung von Restaurants und anderen Gastwirtschaftsbetrieben, sowie den Handel mit Lebensmitteln. Die Gesellschaft kann alle Geschäfte eingehen, Massnahmen ergreifen und Verträge abschliessen, die damit in Verbindung stehen oder geeignet sind, den Gesellschaftszweck zu fördern. Die Gesellschaft kann im ln- und Ausland Zweigniederlassungen errichten, Lizenzen erwerben, halten und vergeben, sich an Unternehmen gleicher oder verwandter Branchen beteiligen oder derartige Unternehmungen erwerben oder errichten und finanzieren. Die Gesellschaft kann Grundstücke erwerben, verwalten und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.markt.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fahrzeuge",
+        "description": "Offers various vehicles for sale, including cars, boats, and motorcycles",
+        "category": "product"
+      },
+      {
+        "name": "Dienstleistungen",
+        "description": "Provides various services, including gastronomy, health and wellness, and IT services",
+        "category": "service"
+      },
+      {
+        "name": "Elektronik & Technik",
+        "description": "Sells electronic devices and technical equipment, such as computers and telecommunication devices",
+        "category": "product"
+      },
+      {
+        "name": "Immobilien",
+        "description": "Offers real estate services, including buying, selling, and renting properties",
+        "category": "service"
+      },
+      {
+        "name": "Jobs",
+        "description": "Provides job listings and recruitment services",
+        "category": "service"
+      },
+      {
+        "name": "Haus & Garten",
+        "description": "Sells household and garden items, including furniture and decorations",
+        "category": "product"
+      },
+      {
+        "name": "Tiere",
+        "description": "Offers pets and animal-related services, including pet adoption and pet care",
+        "category": "product"
+      },
+      {
+        "name": "Mode & Beauty",
+        "description": "Sells fashion and beauty products, including clothing and accessories",
+        "category": "product"
+      },
+      {
+        "name": "Kind & Baby",
+        "description": "Offers products and services for children and babies, including toys and clothing",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "Private individuals looking for products and services"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies and organizations seeking products and services"
+      }
+    ],
+    "technologies": [
+      "Online marketplace",
+      "E-commerce platform"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "online marketplace",
+      "e-commerce",
+      "classifieds",
+      "jobs",
+      "real estate",
+      "electronics",
+      "fashion",
+      "beauty",
+      "pets",
+      "household goods"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11987
+}

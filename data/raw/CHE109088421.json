@@ -1,0 +1,115 @@
+{
+  "uid": "CHE-109.088.421",
+  "website": "https://schwyter.com",
+  "company": {
+    "uid": "CHE-109.088.421",
+    "name": "Bäckerei Schwyter AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schuppisstrasse 17",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führung von Bäckerei- und Gastronomiebetrieben. Die Gesellschaft kann Grundstücke erwerben, verwalten und veräussern, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, deren Geschäftsführung und Verwaltung übernehmen sowie gewerbliche Schutzrechte, Immaterialgüterrechte und Know-how erwerben und verwerten.",
+    "capital": 600000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://schwyter.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Apéro & Häppchen",
+        "description": "Various apéro and snack products",
+        "category": "product"
+      },
+      {
+        "name": "Spezialitäten",
+        "description": "Specialty baked goods",
+        "category": "product"
+      },
+      {
+        "name": "Gipfeli & Brötli",
+        "description": "Croissants and bread rolls",
+        "category": "product"
+      },
+      {
+        "name": "Sandwiches",
+        "description": "Various sandwich products",
+        "category": "product"
+      },
+      {
+        "name": "Süsses",
+        "description": "Sweet baked goods",
+        "category": "product"
+      },
+      {
+        "name": "Fladen",
+        "description": "Flatbreads",
+        "category": "product"
+      },
+      {
+        "name": "Zopf & Brot",
+        "description": "Braided bread and other bread products",
+        "category": "product"
+      },
+      {
+        "name": "Salate & Müesli",
+        "description": "Salads and muesli",
+        "category": "product"
+      },
+      {
+        "name": "Catering",
+        "description": "Catering services for events and parties",
+        "category": "service"
+      },
+      {
+        "name": "Pick-Up",
+        "description": "Pick-up service for online orders",
+        "category": "service"
+      },
+      {
+        "name": "Delivery",
+        "description": "Delivery service for online orders",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "Private customers"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies and organizations"
+      },
+      {
+        "segment": "Events",
+        "description": "Weddings, parties, and other events"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Bäckerei",
+      "Catering",
+      "Apéro",
+      "Häppchen",
+      "Spezialitäten",
+      "Gipfeli",
+      "Brötli",
+      "Sandwiches",
+      "Süsses",
+      "Fladen",
+      "Zopf",
+      "Brot",
+      "Salate",
+      "Müesli"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 11904
+}

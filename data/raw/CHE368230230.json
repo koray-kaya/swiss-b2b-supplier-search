@@ -1,0 +1,152 @@
+{
+  "uid": "CHE-368.230.230",
+  "website": "https://carpecampus.ch/",
+  "company": {
+    "uid": "CHE-368.230.230",
+    "name": "CARPECAMPUS AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bionstrasse 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Globale Finanz-, Vermögens- und Risikomanagement-Beratungsgesellschaft für Privatpersonen sowie Institutionen aller Art für die Erbringung von Dienstleistungen in den Bereichen Vermögensbildung und Absicherung gegenüber Risiken, einschliesslich der Vermittlung von Anlage- und Versicherungsmöglichkeiten oder Nachweisen von Gelegenheiten zum Abschluss solcher Verträge, Überwachung von Vermögensverwaltungs- und Anlagemandaten sowie Verwaltung von Beteiligungen an Unternehmen aller Art. Die Gesellschaft kann mit Produkten aller Art handeln, insbesondere mit Vapes und sie übernimmt deren Import und Export. Die Gesellschaft kann an allen Versicherungsbörsen der Welt tätig werden sowie Agenten, Makler, Broker oder Börsenagenten beauftragen oder einsetzen. Die Gesellschaft kann als Franchising-Geber Agenten, Makler, Maklerfirmen, Broker, Brokerfirmen oder Börsenagenten in ein Franchising-Mandat aufnehmen. Die Gesellschaft erbringt ausserdem Beratungsdienstleistungen für Belange wie Organisationsstruktur, Verwaltung, Kontrolle, Überwachung, Analyse, Evaluation, Strategie, Planung, Kommunikation, Ausbildung, Informationsvermittlung und -Management, Patentrecherchen und -Überwachung, Innovationsmanagement sowie Schutz des geistigen Eigentums. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen auf eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Gesellschaftszweck im Zusammenhang stehen. Sie kann ausserdem Darlehen gewähren und aufnehmen sowie Immobilien und andere Kapitalanlagen erwerben, verwalten, vermieten, verpachten, belasten und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://carpecampus.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Digitale Visitenkarte",
+        "description": "Digitale Visitenkarten, NFC- und QR-Code-Lösungen für Unternehmen",
+        "category": "product"
+      },
+      {
+        "name": "Onlineshop & Geschenklösungen",
+        "description": "Individuelle Präsentkörbe und Geschenke für Kundenbindung",
+        "category": "product"
+      },
+      {
+        "name": "Member-Club",
+        "description": "Exklusives Netzwerk für Startups, Unternehmer und Business-Leader",
+        "category": "service"
+      },
+      {
+        "name": "E-Commerce & Fulfillment",
+        "description": "Vollständige Shop-Verwaltung und automatisierte Bestellprozesse",
+        "category": "service"
+      },
+      {
+        "name": "Logistik",
+        "description": "Effiziente Abläufe durch optimierte Logistik für schnellen und verlässlichen Versand",
+        "category": "service"
+      },
+      {
+        "name": "Geschenke & Events",
+        "description": "Hochwertige Geschenkideen und unvergessliche Events für nachhaltige Kundenwertschätzung",
+        "category": "product"
+      },
+      {
+        "name": "Marketing & Strategie",
+        "description": "Gezieltes Marketing und Strategieentwicklung für Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Webentwicklung",
+        "description": "Entwicklung von App-, Webseiten- und Softwarelösungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Startups",
+        "description": "Junge Unternehmen mit Innovationspotential"
+      },
+      {
+        "segment": "Unternehmer",
+        "description": "Selbstständige und inhabergeführte Unternehmen"
+      },
+      {
+        "segment": "Business-Leader",
+        "description": "Führungskräfte und Entscheider in Unternehmen"
+      },
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Unternehmen mit weniger als 250 Mitarbeitern"
+      }
+    ],
+    "technologies": [
+      "QR-Code-Technologie",
+      "NFC-Technologie",
+      "E-Commerce-Plattformen",
+      "Webentwicklung",
+      "Softwareentwicklung",
+      "App-Entwicklung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Digitale Visitenkarte",
+      "E-Commerce",
+      "Logistik",
+      "Geschenke",
+      "Events",
+      "Marketing",
+      "Strategie",
+      "Webentwicklung",
+      "Softwareentwicklung",
+      "App-Entwicklung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Tribus Marketing",
+        "context": "partner"
+      },
+      {
+        "name": "Tribus Business AG",
+        "context": "partner"
+      },
+      {
+        "name": "Logera GmbH",
+        "context": "partner"
+      },
+      {
+        "name": "Terra Nuova AG",
+        "context": "partner"
+      },
+      {
+        "name": "MEIKO",
+        "context": "customer"
+      },
+      {
+        "name": "ERIMEX",
+        "context": "customer"
+      },
+      {
+        "name": "MF Group",
+        "context": "customer"
+      },
+      {
+        "name": "Richnerstutz",
+        "context": "customer"
+      },
+      {
+        "name": "bitHuman.ai",
+        "context": "customer"
+      },
+      {
+        "name": "Bain&Company",
+        "context": "customer"
+      },
+      {
+        "name": "Cyreen",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 11329
+}

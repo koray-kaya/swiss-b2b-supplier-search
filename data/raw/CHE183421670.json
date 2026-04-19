@@ -1,0 +1,134 @@
+{
+  "uid": "CHE-183.421.670",
+  "website": "https://verkehr-sicherheit.ch/",
+  "company": {
+    "uid": "CHE-183.421.670",
+    "name": "HAKO Verkehr & Sicherheit GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Ahornstrasse 56",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Sicherheitsdienstleistungen aller Art, insbesondere in den Bereichen Public Transportation Security, Personenschutz, Ordnungsdienst, VIP-Fahrservice, Werttransporte, Sanitäts- und Verkehrsdienst sowie Ausbildungen und Kurse in diesen Bereichen. Weiter wird der Verkauf von Sicherheitsartikeln, Sicherheitsbekleidung, Verkehrsdienstmaterial, Videoüberwachungskameras und Alarmanlagen bezweckt. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://verkehr-sicherheit.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Schulungen",
+        "description": "HAKO offers training services for its customers and employees.",
+        "category": "service"
+      },
+      {
+        "name": "Verkehrsdienst",
+        "description": "HAKO provides traffic services, including special transport escorts and traffic management.",
+        "category": "service"
+      },
+      {
+        "name": "Sicherheitsdienst",
+        "description": "HAKO offers security services, including event protection, access control, and security concepts.",
+        "category": "service"
+      },
+      {
+        "name": "Empfangsdienste / Zutrittskontrollen",
+        "description": "HAKO provides reception services and access control for events and buildings.",
+        "category": "service"
+      },
+      {
+        "name": "Hundeführerdienste",
+        "description": "HAKO offers dog handling services for security purposes.",
+        "category": "service"
+      },
+      {
+        "name": "Bewaffnete Einsätze",
+        "description": "HAKO provides armed response services for high-risk situations.",
+        "category": "service"
+      },
+      {
+        "name": "Bewachungen / Öffnungen / Schliessungen",
+        "description": "HAKO offers guarding services, including opening and closing procedures for buildings and events.",
+        "category": "service"
+      },
+      {
+        "name": "Gemeindepatrouillen",
+        "description": "HAKO provides community patrols to ensure public safety.",
+        "category": "service"
+      },
+      {
+        "name": "Sicherheits- & Evakuations-Konzepte",
+        "description": "HAKO develops security and evacuation concepts for events and buildings.",
+        "category": "service"
+      },
+      {
+        "name": "Event- & Veranstaltungsschutz",
+        "description": "HAKO provides event protection services, including security and crowd management.",
+        "category": "service"
+      },
+      {
+        "name": "Belagswache",
+        "description": "HAKO offers surface surveillance services to monitor and secure areas.",
+        "category": "service"
+      },
+      {
+        "name": "Begleitungen",
+        "description": "HAKO provides escort services for individuals or groups.",
+        "category": "service"
+      },
+      {
+        "name": "Spezialtransportbegleitungen",
+        "description": "HAKO offers special transport escort services for high-value or sensitive goods.",
+        "category": "service"
+      },
+      {
+        "name": "Parkdienst",
+        "description": "HAKO provides parking services, including management and security.",
+        "category": "service"
+      },
+      {
+        "name": "Strassensperrungen",
+        "description": "HAKO offers road closure services for events or construction projects.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Behörden",
+        "description": "Public authorities and government institutions"
+      },
+      {
+        "segment": "Private Auftraggeber",
+        "description": "Private clients and companies in the regions of Appenzellerland, St.Gallen, and Thurgau"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Verkehr",
+      "Sicherheit",
+      "Schulungen",
+      "Verkehrsdienst",
+      "Sicherheitsdienst",
+      "Eventprotektion",
+      "Zutrittskontrolle",
+      "Sicherheitskonzepte"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Pro Cycling Event GmbH",
+        "context": "partner"
+      },
+      {
+        "name": "Padel VALY GmbH",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 23,
+  "content_chars": 11944
+}

@@ -1,0 +1,134 @@
+{
+  "uid": "CHE-219.411.926",
+  "website": "https://mpr.gmbh",
+  "company": {
+    "uid": "CHE-219.411.926",
+    "name": "MPR Handel GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Scheidwegstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit Neu- und Gebrauchtwaren aller Art einschliesslich damit zusammenhängender Dienstleistungen; das Erbringen von IT-Dienstleistungen; die Durchführung von Einlagerungen sowie die Verwaltung von Lagerräumlichkeiten; die Ausführung von Umzugsarbeiten, Räumungen, Hausräumungen und verwandten Tätigkeiten; den Handel sowie den Verkauf von Waren in Konsignation. Sie bezweckt zudem Tätigkeiten im Handel mit Immobilien im In- und Ausland, insbesondere das Erstellen, Erwerben, Verkaufen und Vermieten sowie das Verwalten derselben. Sie kann ferner alle Geschäfte und Massnahmen vornehmen, welche geeignet sind, den Gesellschaftszweck zu fördern, zu erweitern oder weiterzuentwickeln. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 40000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://mpr.gmbh"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Motorräder",
+        "description": "MPR bietet eine Vielzahl von Motorrädern an, darunter Supermoto, Strassen, Naked Bike und Dekor Kit.",
+        "category": "product"
+      },
+      {
+        "name": "Reparaturen",
+        "description": "MPR bietet Reparaturdienstleistungen für Motorräder an.",
+        "category": "service"
+      },
+      {
+        "name": "Umbauten",
+        "description": "MPR bietet Umbau-Dienstleistungen für Motorräder an.",
+        "category": "service"
+      },
+      {
+        "name": "Reifenservice",
+        "description": "MPR bietet Reifenservice für Motorräder an.",
+        "category": "service"
+      },
+      {
+        "name": "Fehler oder Defekt",
+        "description": "MPR bietet Dienstleistungen für die Behebung von Fehlern oder Defekten an Motorrädern an.",
+        "category": "service"
+      },
+      {
+        "name": "MFK-Termin",
+        "description": "MPR bietet MFK-Termine für Motorräder an.",
+        "category": "service"
+      },
+      {
+        "name": "Feriencheck",
+        "description": "MPR bietet Ferienchecks für Motorräder an.",
+        "category": "service"
+      },
+      {
+        "name": "Unfallschaden",
+        "description": "MPR bietet Dienstleistungen für die Behebung von Unfallschäden an Motorrädern an.",
+        "category": "service"
+      },
+      {
+        "name": "Dekor Kit",
+        "description": "MPR bietet Dekor-Kits für Motorräder an.",
+        "category": "product"
+      },
+      {
+        "name": "Ersatzteile",
+        "description": "MPR bietet Ersatzteile für Motorräder an.",
+        "category": "product"
+      },
+      {
+        "name": "Zubehör",
+        "description": "MPR bietet Zubehör für Motorräder an.",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Motorradfahrer",
+        "description": "MPR bietet Produkte und Dienstleistungen für Motorradfahrer an."
+      },
+      {
+        "segment": "Motorradhändler",
+        "description": "MPR bietet Produkte und Dienstleistungen für Motorradhändler an."
+      },
+      {
+        "segment": "Motorradwerkstätten",
+        "description": "MPR bietet Produkte und Dienstleistungen für Motorradwerkstätten an."
+      }
+    ],
+    "technologies": [
+      "CNC-Fräsen",
+      "3D-Druck",
+      "Laser-Schneiden"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Motorräder",
+      "Reparaturen",
+      "Umbauten",
+      "Reifenservice",
+      "Dekor Kit",
+      "Ersatzteile",
+      "Zubehör",
+      "Motorradhändler",
+      "Motorradwerkstätten"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Rieju",
+        "context": "partner"
+      },
+      {
+        "name": "SWM",
+        "context": "partner"
+      },
+      {
+        "name": "Beta",
+        "context": "partner"
+      },
+      {
+        "name": "TRMotor",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 40,
+  "content_chars": 12001
+}

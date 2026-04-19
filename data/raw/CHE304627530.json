@@ -1,0 +1,131 @@
+{
+  "uid": "CHE-304.627.530",
+  "website": "https://abn-bauabdichtungen.ch/",
+  "company": {
+    "uid": "CHE-304.627.530",
+    "name": "ABN Fugen- & Bauabdichtungen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Industriestrasse 15",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Der Zweck der Gesellschaft ist die Ausführung von Dichtungs- und Bautenschutzaufträgen aller Art. Die Gesellschaft fördert ökologisch sinnvolle Technologien und erbringt Beratungsdienstleistungen im Hinblick auf eine möglichst effiziente und optimale Ausnützung der Ressourcen. Die Gesellschaft bekämpft Versuche der widerrechtlichen Einflussnahme seitens des Staates und Dritter. Die Gesellschaft kann Zweigniederlassungen errichten und sich an anderen Unternehmen beteiligen, soweit dies für die Gesellschaft von Interesse ist. Die Gesellschaft verhält sich bei all ihren Tätigkeiten nutzenoptimierend. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://abn-bauabdichtungen.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fugenabdichtungen",
+        "description": "Sealing of joints",
+        "category": "product"
+      },
+      {
+        "name": "Fugensanierungen",
+        "description": "Renovation of joints",
+        "category": "service"
+      },
+      {
+        "name": "Glasversiegelungen",
+        "description": "Glass sealing",
+        "category": "product"
+      },
+      {
+        "name": "Brandschutzfugen",
+        "description": "Fire protection joints",
+        "category": "product"
+      },
+      {
+        "name": "Diverse Abdichtungsbänder",
+        "description": "Various sealing tapes",
+        "category": "product"
+      },
+      {
+        "name": "Kunststoffabdichtungen",
+        "description": "Plastic sealing",
+        "category": "product"
+      },
+      {
+        "name": "Brandabschottungen",
+        "description": "Fire barriers",
+        "category": "product"
+      },
+      {
+        "name": "Combiflex",
+        "description": "Combiflex sealing system",
+        "category": "product"
+      },
+      {
+        "name": "Injektionen",
+        "description": "Injection sealing",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Construction industry",
+        "description": "Building contractors and construction companies"
+      },
+      {
+        "segment": "Architecture and engineering",
+        "description": "Architects and engineering firms"
+      },
+      {
+        "segment": "Facility management",
+        "description": "Building owners and facility managers"
+      },
+      {
+        "segment": "Government institutions",
+        "description": "Public buildings and government agencies"
+      }
+    ],
+    "technologies": [
+      "Combiflex sealing system",
+      "Injection sealing"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Fugenabdichtungen",
+      "Bauabdichtungen",
+      "Glasversiegelungen",
+      "Brandschutzfugen",
+      "Kunststoffabdichtungen",
+      "Brandabschottungen",
+      "Combiflex",
+      "Injektionen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Schweizerisches Bundesverwaltungsgericht",
+        "context": "customer"
+      },
+      {
+        "name": "Postareal Baden",
+        "context": "customer"
+      },
+      {
+        "name": "Passerelle Paraplegikerzentrum",
+        "context": "customer"
+      },
+      {
+        "name": "Park Hotel",
+        "context": "customer"
+      },
+      {
+        "name": "Naturmuseum",
+        "context": "customer"
+      },
+      {
+        "name": "Bühler Uzwil",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 1629
+}

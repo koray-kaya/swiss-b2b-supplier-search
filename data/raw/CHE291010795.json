@@ -1,0 +1,41 @@
+{
+  "uid": "CHE-291.010.795",
+  "website": "https://dentalix.ch",
+  "company": {
+    "uid": "CHE-291.010.795",
+    "name": "Dentalix GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Heusserstrasse 14",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Dentaldepots, einer privaten Einrichtung der Gesundheitspflege (Zahnarztpraxis) nach dem Gesundheitsgesetz sowie die Vermittlung und Erbringung von Dienstleistungen im medizinischen Bereich, insbesondere in der Zahnmedizin. Die Gesellschaft kann die medizinische und zahnmedizinische berufliche Aus- und Weiterbildung im In- und Ausland sowie den Handel mit Waren aus der Dentalbranche (v.a. Zahnersatz und Halbzeug) betreiben. Sie erbringt Dienstleistungen im Bereich der Telekommunikation, Informatik und im Multimedia-Bereich. Sie kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen, Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen sowie Immaterialgüterrechte aller Art erwerben, halten und handeln.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://dentalix.ch"
+  },
+  "extraction": {
+    "products_services": [],
+    "target_customers": [
+      {
+        "segment": "Dental industry",
+        "description": "Dental practices and clinics"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Dental",
+      "Zahnarzt",
+      "Praxis",
+      "Klinik"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.2
+  },
+  "pages_scraped": 1,
+  "content_chars": 222
+}

@@ -1,0 +1,122 @@
+{
+  "uid": "CHE-112.407.863",
+  "website": "https://kuelling-stgallen.ch/",
+  "company": {
+    "uid": "CHE-112.407.863",
+    "name": "Külling Optik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Poststrasse 17",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb eines Fachgeschäftes für Optometrie, Brillenoptik und Contactlinsen sowie alle damit verbundenen Tätigkeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://kuelling-stgallen.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Brillen",
+        "description": "High-quality glasses from various manufacturers",
+        "category": "product"
+      },
+      {
+        "name": "Korrekturbrillen",
+        "description": "Corrective glasses for vision correction",
+        "category": "product"
+      },
+      {
+        "name": "Sonnenbrillen",
+        "description": "Sunglasses for UV protection",
+        "category": "product"
+      },
+      {
+        "name": "Kinderbrillen",
+        "description": "Children's glasses for vision correction",
+        "category": "product"
+      },
+      {
+        "name": "Sportbrillen",
+        "description": "Sports glasses for athletic activities",
+        "category": "product"
+      },
+      {
+        "name": "Kontaktlinsen",
+        "description": "Contact lenses for vision correction",
+        "category": "product"
+      },
+      {
+        "name": "Augenvorsorge",
+        "description": "Eye care services for preventive measures",
+        "category": "service"
+      },
+      {
+        "name": "Service Next Level",
+        "description": "Comprehensive eye care service with personalized consultation",
+        "category": "service"
+      },
+      {
+        "name": "Low Vision",
+        "description": "Specialized service for individuals with low vision",
+        "category": "service"
+      },
+      {
+        "name": "Myopiemanagement",
+        "description": "Myopia management service for children and adolescents",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals with vision correction needs",
+        "description": "People requiring glasses, contact lenses, or other vision correction solutions"
+      },
+      {
+        "segment": "Children and adolescents",
+        "description": "Young individuals requiring vision correction or myopia management services"
+      },
+      {
+        "segment": "Athletes and sports enthusiasts",
+        "description": "Individuals requiring sports glasses or other athletic eyewear"
+      },
+      {
+        "segment": "Seniors",
+        "description": "Older adults requiring eye care services, including low vision support"
+      },
+      {
+        "segment": "Parents and caregivers",
+        "description": "Individuals seeking eye care services for their children or dependents"
+      }
+    ],
+    "technologies": [
+      "Varilux XR series",
+      "Multifokale Kontaktlinsen",
+      "Formstabile Kontaktlinsen",
+      "Elektronische Sehhilfen",
+      "Lesegeräte",
+      "Low Vision-Leuchten",
+      "Tischleuchten",
+      "Standleuchten"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Augenoptik",
+      "Brillen",
+      "Kontaktlinsen",
+      "Augenvorsorge",
+      "Low Vision",
+      "Myopiemanagement",
+      "Sehkorrektur",
+      "Sportbrillen",
+      "Kinderbrillen"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 19,
+  "content_chars": 12055
+}

@@ -1,0 +1,106 @@
+{
+  "uid": "CHE-256.458.004",
+  "website": "https://www.hicc.ch",
+  "company": {
+    "uid": "CHE-256.458.004",
+    "name": "HICC Haemostasis in Critical Care GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Frohbergstrasse 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9001",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Durchführen medizinischer Aus-, Fort- und Weiterbildungsveranstaltungen und Kongresse. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen beteiligen, Liegenschaften und Wertschriften erwerben, verwalten und verkaufen, kommerzielle und finanzielle Transaktionen durchführen, die der Verwirklichung ihres Zwecks förderlich sein könnten, Darlehen aufnehmen und gewähren, Garantien und andere Sicherheiten stellen sowie Immaterialgüterrechte erwerben, verwalten und verwerten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hicc.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hämostaseologischer Intensivworkshop",
+        "description": "A workshop for discussing current scientific findings and exchanging clinical experiences in the field of haemostasis in critical care",
+        "category": "service"
+      },
+      {
+        "name": "Workshop St.Gallen 2026",
+        "description": "A specific workshop event taking place in St.Gallen in 2026",
+        "category": "service"
+      },
+      {
+        "name": "Workshop Berlin 2026",
+        "description": "A specific workshop event taking place in Berlin in 2026",
+        "category": "service"
+      },
+      {
+        "name": "Tagungsunterlagen",
+        "description": "Conference materials provided to workshop participants",
+        "category": "product"
+      },
+      {
+        "name": "Programm PDF",
+        "description": "A downloadable PDF program for the workshop",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Medical professionals",
+        "description": "Doctors, researchers, and other medical specialists in the field of haemostasis and critical care"
+      },
+      {
+        "segment": "Hospitals and clinics",
+        "description": "Institutions providing medical care and treatment"
+      },
+      {
+        "segment": "Medical students",
+        "description": "Students pursuing a degree in medicine or a related field"
+      }
+    ],
+    "technologies": [
+      "Haemostasis analysis",
+      "Patient Blood Management (PBM)",
+      "Coagulopathy diagnosis and treatment"
+    ],
+    "certifications": [
+      "Schweizerische Gesellschaft für Chirurgie - 6 Credits",
+      "Schweizerische Gesellschaft für Anästhesiologie und Perioperative Medizin - 8 Credits",
+      "Schweizerische Gesellschaft für Allgemeine Innere Medizin - 7 Credits",
+      "Verband der medizinischen Laboratorien der Schweiz - 6 Credits",
+      "Schweizerische Gesellschaft für Hämatologie - 7 Credits",
+      "Schweizerische Gesellschaft für Intensivmedizin - 6 Credits"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Haemostasis",
+      "Critical care",
+      "Patient Blood Management",
+      "Coagulopathy",
+      "Medical workshop",
+      "Conference",
+      "Medical education"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "MCI Deutschland GmbH",
+        "context": "partner"
+      },
+      {
+        "name": "Therapeutika Gold",
+        "context": "sponsor"
+      },
+      {
+        "name": "Vivantes Klinikum im Friedrichshain",
+        "context": "partner"
+      },
+      {
+        "name": "Charité – Universitätsmedizin Berlin",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 4009
+}

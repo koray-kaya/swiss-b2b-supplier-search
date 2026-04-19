@@ -1,0 +1,73 @@
+{
+  "uid": "CHE-107.269.041",
+  "website": "https://www.kbw.ch",
+  "company": {
+    "uid": "CHE-107.269.041",
+    "name": "KBW Handels AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zürcherstrasse 204e",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit Produkten vornehmlich im Lebensmittel- und im Inneneinrichtungsbereich, sowie den Erwerb und das Halten von Beteiligungen an in- und ausländischen Unternehmen aller Art, vornehmlich im Lebensmittel- und im Inneneinrichtungsbereich und das Erbringen von Beratungsdienstleistungen in diesen Bereichen, sowie den Erwerb und das Halten weiterer Vermögensanlagen jeglicher Art und das Erbringen von Holdingdienstleistungen für die Gruppenunternehmen. Die Gesellschaft kann Liegenschaften erwerben und sich an anderen Unternehmungen beteiligen, gleichartige oder verwandte Unternehmungen erwerben oder errichten sowie alle Geschäfte eingehen und Verträge abschliessen, welche geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Zweigniederlassungen im In- und Ausland errichten. Sie kann Darlehen aufnehmen und gewähren, Garantien und andere Sicherheiten stellen, Immaterialgüterrechte und gewerbliche Schutzrechte erwerben, verwalten und verwerten sowie Grundstücke erwerben, verwerten und veräussern.",
+    "capital": 300000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.kbw.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Kurzgymnasium",
+        "description": "A two-year gymnasium program with a focus on economics and law or philosophy, psychology, and pedagogy",
+        "category": "product"
+      },
+      {
+        "name": "Handelsmittelschule",
+        "description": "A middle school program with a focus on business and commerce",
+        "category": "product"
+      },
+      {
+        "name": "Informatikmittelschule",
+        "description": "A middle school program with a focus on computer science and information technology",
+        "category": "product"
+      },
+      {
+        "name": "Nachhilfeunterricht",
+        "description": "Private tutoring services for students",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Students",
+        "description": "Secondary school students looking for a gymnasium or middle school program"
+      },
+      {
+        "segment": "Parents",
+        "description": "Parents of secondary school students looking for a gymnasium or middle school program for their children"
+      }
+    ],
+    "technologies": [
+      "Moodle",
+      "Microsoft Office",
+      "Adobe Creative Cloud"
+    ],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "Kurzgymnasium",
+      "Handelsmittelschule",
+      "Informatikmittelschule",
+      "Nachhilfeunterricht",
+      "Secondary education",
+      "Gymnasium",
+      "Middle school"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12033
+}

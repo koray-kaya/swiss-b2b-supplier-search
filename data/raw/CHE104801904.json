@@ -1,0 +1,111 @@
+{
+  "uid": "CHE-104.801.904",
+  "website": "https://www.hoffmann-tech.ch/",
+  "company": {
+    "uid": "CHE-104.801.904",
+    "name": "Hoffmann Technics AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Sittertalstrasse 34A",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Herstellung und Handel von Elektromotoren, Getriebemotoren, mechanischen und elektronischen Antrieben sowie Handel mit Maschinen, Geräten und Materialien aller Art. Die Gesellschaft kann Liegenschaften erwerben, veräussern, verwalten, belasten, mieten und vermieten, im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten sowie sich bei anderen Unternehmen des In- und Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hoffmann-tech.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Standard Electric Motors",
+        "description": "A range of standard electric motors for various applications",
+        "category": "product"
+      },
+      {
+        "name": "Customized Electric Motors",
+        "description": "Tailor-made electric motors designed to meet specific customer requirements",
+        "category": "product"
+      },
+      {
+        "name": "Variable Frequency Drives",
+        "description": "Variable frequency drives for controlling electric motors",
+        "category": "product"
+      },
+      {
+        "name": "Gearmotors with Integrated Frequency Converter",
+        "description": "Gearmotors with integrated frequency converters for efficient motor control",
+        "category": "product"
+      },
+      {
+        "name": "Motor Repair and Maintenance",
+        "description": "Repair and maintenance services for electric motors",
+        "category": "service"
+      },
+      {
+        "name": "Consultation and Development",
+        "description": "Consultation and development services for individual motor solutions",
+        "category": "service"
+      },
+      {
+        "name": "Assembly and Spare Part Service",
+        "description": "Assembly and spare part services for electric motors",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industrial Companies",
+        "description": "Companies that use electric motors in their industrial processes"
+      },
+      {
+        "segment": "Business Corporations",
+        "description": "Large corporations that require electric motors for their operations"
+      },
+      {
+        "segment": "State Enterprises",
+        "description": "Government-owned enterprises that use electric motors in their operations"
+      }
+    ],
+    "technologies": [
+      "CNC Milling",
+      "SAP ERP",
+      "IE5 Efficiency",
+      "IE4 Efficiency",
+      "ATEX Certification",
+      "Explosion-Proof Motors",
+      "High Voltage Motors",
+      "Low Voltage Motors",
+      "Three Phase Induction Motors",
+      "Single Phase Motors",
+      "DC Motors",
+      "Variable Frequency Drives"
+    ],
+    "certifications": [
+      "ISO Certification",
+      "IQNET Certification",
+      "ATEX Certification"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Electric Motors",
+      "Customized Motors",
+      "Variable Frequency Drives",
+      "Gearmotors",
+      "Motor Repair",
+      "Industrial Automation",
+      "High Voltage Motors",
+      "Low Voltage Motors"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "WAT AG",
+        "context": "sister company"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 21,
+  "content_chars": 11959
+}

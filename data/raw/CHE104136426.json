@@ -1,0 +1,164 @@
+{
+  "uid": "CHE-104.136.426",
+  "website": "https://amstein-walthert.ch/en/",
+  "company": {
+    "uid": "CHE-104.136.426",
+    "name": "Amstein + Walthert St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Fürstenlandstrasse 41",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Ingenieur- und Beratungsdienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Die Gesellschaft kann überdies ihren direkten oder indirekten Muttergesellschaften und deren direkten oder indirekten Tochtergesellschaften entgeltlich oder unentgeltlich Darlehen oder andere Finanzierungen gewähren und für die Verbindlichkeiten solcher Gruppengesellschaften Sicherheiten aller Art stellen, einschliesslich Garantien, Pfandrechte und fiduziarische Übereignungen von Aktiven der Gesellschaft. Zudem kann sie mit Gruppengesellschaften Liquiditätsausgleiche/Nettoliquiditätszentralisierungen (Cash Pooling), einschliesslich periodischer Saldoanpassungen (Balancing), betreiben oder sich daran beteiligen, und zwar ebenfalls ohne Gegenleistung, zu Vorzugskonditionen, zinslos, unter Ausschluss von Gewinnerzielungsabsicht der Gesellschaft und unter Übernahme von Klumpenrisiken.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://amstein-walthert.ch/en/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Client Consultancy",
+        "description": "Construction advisory service integrating project management and construction technology consulting with sustainability pillars",
+        "category": "service"
+      },
+      {
+        "name": "Lean Construction Management",
+        "description": "Adapting lean principles from industrial production and agile approaches for the construction sector",
+        "category": "service"
+      },
+      {
+        "name": "Operation Optimisation",
+        "description": "Evaluating and optimising systems for efficient operation",
+        "category": "service"
+      },
+      {
+        "name": "Energy Concepts",
+        "description": "Developing overall energy concepts for heat, cooling, and electricity",
+        "category": "service"
+      },
+      {
+        "name": "Renewable Energy Systems",
+        "description": "Potential studies and simulations for renewable energy systems with sector coupling and battery storage",
+        "category": "service"
+      },
+      {
+        "name": "Technical Performance Gap Analysis",
+        "description": "Checking installations against concepts and comparing planning values with actual data",
+        "category": "service"
+      },
+      {
+        "name": "EMC Safety",
+        "description": "Ensuring electromagnetic compatibility for critical infrastructures",
+        "category": "service"
+      },
+      {
+        "name": "BIM Services",
+        "description": "Implementing Building Information Modelling for increased productivity and transparency",
+        "category": "service"
+      },
+      {
+        "name": "Virtual Data Room",
+        "description": "Providing a secure data space for efficient cooperation",
+        "category": "service"
+      },
+      {
+        "name": "eTraining Platform",
+        "description": "Offering digital training and further education for employees, partners, and customers",
+        "category": "service"
+      },
+      {
+        "name": "Energy Efficiency Advice",
+        "description": "Advising on energy efficiency improvement and providing energy monitoring services",
+        "category": "service"
+      },
+      {
+        "name": "Sustainability Consulting",
+        "description": "Supporting clients with sustainable construction and operation solutions",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Construction Industry",
+        "description": "Builders, architects, engineers, and construction companies"
+      },
+      {
+        "segment": "Real Estate Industry",
+        "description": "Property developers, owners, and managers"
+      },
+      {
+        "segment": "Energy and Utilities",
+        "description": "Energy providers, grid operators, and utility companies"
+      },
+      {
+        "segment": "Industrial Sector",
+        "description": "Manufacturing companies, industrial facilities, and production plants"
+      },
+      {
+        "segment": "Pharmaceutical Industry",
+        "description": "Pharmaceutical companies, research institutions, and healthcare facilities"
+      },
+      {
+        "segment": "Food and Beverage Industry",
+        "description": "Food processing companies, restaurants, and catering services"
+      },
+      {
+        "segment": "Public Sector",
+        "description": "Government agencies, municipalities, and public institutions"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "BIM",
+      "Building Automation Systems",
+      "Energy Management Systems",
+      "Renewable Energy Systems",
+      "Energy Storage Systems",
+      "Power-to-X Technologies",
+      "Electromagnetic Compatibility Testing"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "esg2go",
+      "SNBS-Quartier",
+      "Minergie-Quartier",
+      "QM wood heating plant certified"
+    ],
+    "employee_range": "250+",
+    "keywords": [
+      "construction engineering",
+      "energy efficiency",
+      "sustainability",
+      "renewable energy",
+      "building automation",
+      "energy management",
+      "BIM",
+      "lean construction",
+      "operation optimisation"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Météosuisse",
+        "context": "partner"
+      },
+      {
+        "name": "SIA",
+        "context": "industry association"
+      },
+      {
+        "name": "Minergie",
+        "context": "industry association"
+      },
+      {
+        "name": "MuKEn",
+        "context": "industry association"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 71,
+  "content_chars": 11847
+}

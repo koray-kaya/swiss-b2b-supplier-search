@@ -1,0 +1,165 @@
+{
+  "uid": "CHE-102.634.564",
+  "website": "https://www.aluminium-coils.com/en",
+  "company": {
+    "uid": "CHE-102.634.564",
+    "name": "Debrunner Metallservice AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Raiffeisenplatz 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist Handel mit und Verarbeitung von Waren aller Art, insbesondere mit Leicht- und Buntmetallen sowie Edelstahl. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften errichten und sich an anderen Unternehmen beteiligen. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen. Die Gesellschaft kann Grundstücke erwerben, übertragen, verwalten und belasten.",
+    "capital": 2000000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.aluminium-coils.com/en"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Aluminium Slit Coils",
+        "description": "High-quality aluminium slit coils for various applications",
+        "category": "product"
+      },
+      {
+        "name": "Steel Slit Coils",
+        "description": "Steel slit coils for different industries and uses",
+        "category": "product"
+      },
+      {
+        "name": "Stainless Steel Slit Coils",
+        "description": "Stainless steel slit coils for applications requiring corrosion resistance",
+        "category": "product"
+      },
+      {
+        "name": "Copper Slit Coils",
+        "description": "Copper slit coils for electrical and other applications",
+        "category": "product"
+      },
+      {
+        "name": "Brass Slit Coils",
+        "description": "Brass slit coils for decorative and industrial uses",
+        "category": "product"
+      },
+      {
+        "name": "Bronze Slit Coils",
+        "description": "Bronze slit coils for applications requiring high strength and corrosion resistance",
+        "category": "product"
+      },
+      {
+        "name": "Toll Processing",
+        "description": "Custom processing of customer-provided materials",
+        "category": "service"
+      },
+      {
+        "name": "Material Testing",
+        "description": "Testing of materials to ensure quality and specifications",
+        "category": "service"
+      },
+      {
+        "name": "Bespoke Packaging",
+        "description": "Custom packaging solutions for various materials and applications",
+        "category": "service"
+      },
+      {
+        "name": "Logistics and Distribution",
+        "description": "Efficient logistics and distribution services for customers",
+        "category": "service"
+      },
+      {
+        "name": "Consulting",
+        "description": "Expert consulting services for material selection and processing",
+        "category": "service"
+      },
+      {
+        "name": "Procurement",
+        "description": "Procurement services for various materials and supplies",
+        "category": "service"
+      },
+      {
+        "name": "Inventory Management",
+        "description": "Effective inventory management solutions for customers",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Manufacturing",
+        "description": "Companies involved in manufacturing and production"
+      },
+      {
+        "segment": "Construction",
+        "description": "Construction companies and contractors"
+      },
+      {
+        "segment": "Automotive",
+        "description": "Automotive manufacturers and suppliers"
+      },
+      {
+        "segment": "Aerospace",
+        "description": "Aerospace companies and suppliers"
+      },
+      {
+        "segment": "Electrical",
+        "description": "Electrical manufacturers and suppliers"
+      },
+      {
+        "segment": "Furniture",
+        "description": "Furniture manufacturers and suppliers"
+      }
+    ],
+    "technologies": [
+      "CNC Slitting",
+      "NOBAG Slitting Line",
+      "Surface Milling Machine",
+      "Longitudinal Slitting Line",
+      "Integrated Straightening Unit"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Aluminium",
+      "Steel",
+      "Stainless Steel",
+      "Copper",
+      "Brass",
+      "Bronze",
+      "Slitting",
+      "Coils",
+      "Metals",
+      "Manufacturing",
+      "Processing",
+      "Logistics"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Lista AG",
+        "context": "customer"
+      },
+      {
+        "name": "UMS Möbelbausysteme",
+        "context": "customer"
+      },
+      {
+        "name": "CNC Blechverarbeitung und Leichtmetallbau AG",
+        "context": "customer"
+      },
+      {
+        "name": "Debrunner Koenig Group",
+        "context": "group_member"
+      },
+      {
+        "name": "Klöckner & Co SE",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 7,
+  "content_chars": 12094
+}

@@ -1,0 +1,140 @@
+{
+  "uid": "CHE-102.473.516",
+  "website": "https://www.plaston.com",
+  "company": {
+    "uid": "CHE-102.473.516",
+    "name": "Plaston AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Espenstrasse 85",
+    "address_city": "Widnau",
+    "address_zip": "9443",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Herstellung und den Vertrieb von Kunststoff-Artikeln und -Formen für die Kunststoffindustrie aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 1200000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.plaston.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Industrial cases",
+        "description": "High-quality plastic cases for equipment and appliances",
+        "category": "product"
+      },
+      {
+        "name": "metaBOX case system",
+        "description": "Customizable case system for various industries",
+        "category": "product"
+      },
+      {
+        "name": "Standard cases",
+        "description": "Pre-designed cases for standard applications",
+        "category": "product"
+      },
+      {
+        "name": "Technical parts",
+        "description": "High-quality plastic trim parts for various industries",
+        "category": "product"
+      },
+      {
+        "name": "Assemblies",
+        "description": "Modules and finished products ready for sale",
+        "category": "product"
+      },
+      {
+        "name": "Concept & Development services",
+        "description": "Development of custom case concepts and solutions",
+        "category": "service"
+      },
+      {
+        "name": "Tool Procurement and Tool Service",
+        "description": "Manufacturing and maintenance of injection molding tools",
+        "category": "service"
+      },
+      {
+        "name": "Global Production",
+        "description": "Production of plastic parts and cases using injection molding technology",
+        "category": "service"
+      },
+      {
+        "name": "Global Labeling & Refinement Services",
+        "description": "Labeling and refinement of plastic parts and cases",
+        "category": "service"
+      },
+      {
+        "name": "Assembly of technical components",
+        "description": "Assembly of technical parts and components for various industries",
+        "category": "service"
+      },
+      {
+        "name": "UN certification",
+        "description": "Certification of cases for transport of lithium-ion batteries and other dangerous goods",
+        "category": "service"
+      },
+      {
+        "name": "Global Logistics and Supply Chain Services",
+        "description": "Logistics and supply chain management for plastic parts and cases",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Power tool industry",
+        "description": "Manufacturers of power tools and equipment"
+      },
+      {
+        "segment": "Surveying industry",
+        "description": "Manufacturers of surveying equipment and instruments"
+      },
+      {
+        "segment": "Construction and plumbing suppliers",
+        "description": "Suppliers of construction and plumbing materials and equipment"
+      },
+      {
+        "segment": "Medical technology and food sector",
+        "description": "Manufacturers of medical equipment and food processing equipment"
+      },
+      {
+        "segment": "Household appliances industry",
+        "description": "Manufacturers of household appliances and equipment"
+      }
+    ],
+    "technologies": [
+      "CNC machining",
+      "Injection molding",
+      "1K and 2K injection molding machines",
+      "Tool manufacturing",
+      "UN certification testing"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "UN certification for transport of lithium-ion batteries and other dangerous goods"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Plastic cases",
+      "Industrial cases",
+      "Technical parts",
+      "Assemblies",
+      "Injection molding",
+      "Tool manufacturing",
+      "UN certification",
+      "Logistics and supply chain management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Hilti",
+        "context": "customer"
+      },
+      {
+        "name": "BONECO",
+        "context": "sister company"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 20,
+  "content_chars": 11527
+}

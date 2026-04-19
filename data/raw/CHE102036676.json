@@ -1,0 +1,142 @@
+{
+  "uid": "CHE-102.036.676",
+  "website": "https://www.klarer.ch/",
+  "company": {
+    "uid": "CHE-102.036.676",
+    "name": "Klarer Fenster AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Gröblistrasse 14",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Herstellung und Vertrieb von Glaser- und Schreinerarbeiten aller Art. Die Gesellschaft kann Zweigniederlassungen errichten, sich an andern Unternehmen beteiligen sowie Grundstücke erwerben, halten und veräussern.",
+    "capital": 150000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.klarer.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Holzfenster",
+        "description": "High-quality wooden windows with natural charm and advanced technology",
+        "category": "product"
+      },
+      {
+        "name": "Holz-Metallfenster",
+        "description": "Wooden windows with aluminum profiles for protection and elegance",
+        "category": "product"
+      },
+      {
+        "name": "Kunststofffenster",
+        "description": "Modern plastic windows with advanced technology and economic benefits",
+        "category": "product"
+      },
+      {
+        "name": "Kunststoff-Metallfenster",
+        "description": "Plastic windows with metal profiles for added strength and durability",
+        "category": "product"
+      },
+      {
+        "name": "Haustüren",
+        "description": "High-quality entrance doors with robust statistics, security, and thermal insulation",
+        "category": "product"
+      },
+      {
+        "name": "Hebe-Schiebe-Türen",
+        "description": "Lift-and-slide doors with large glass surfaces and excellent thermal insulation",
+        "category": "product"
+      },
+      {
+        "name": "Schiebe-Türen",
+        "description": "Slide doors with large glass surfaces and excellent thermal insulation",
+        "category": "product"
+      },
+      {
+        "name": "Minergie-Fenster",
+        "description": "Windows with high thermal insulation and energy efficiency",
+        "category": "product"
+      },
+      {
+        "name": "Brandschutzfenster",
+        "description": "Fire protection windows with high security and thermal insulation",
+        "category": "product"
+      },
+      {
+        "name": "Schallschutzfenster",
+        "description": "Soundproof windows with high acoustic insulation",
+        "category": "product"
+      },
+      {
+        "name": "Fensterberatung",
+        "description": "Expert advice on window selection and installation",
+        "category": "service"
+      },
+      {
+        "name": "Fenstermontage",
+        "description": "Professional window installation services",
+        "category": "service"
+      },
+      {
+        "name": "Fenstergarantie",
+        "description": "Two-year guarantee on all windows and doors",
+        "category": "service"
+      },
+      {
+        "name": "Online-Service-Portal",
+        "description": "Online platform for customers to request services and offers",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private homeowners",
+        "description": "Individuals looking for high-quality windows and doors for their homes"
+      },
+      {
+        "segment": "Architects and builders",
+        "description": "Professionals seeking expert advice and high-quality products for their projects"
+      },
+      {
+        "segment": "Commercial businesses",
+        "description": "Companies looking for durable and energy-efficient windows and doors for their premises"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "3-fach-Isolierverglasung",
+      "6-Kammer-System",
+      "Aluminum profiling",
+      "Wood processing",
+      "Plastic processing",
+      "Thermal insulation technology",
+      "Acoustic insulation technology",
+      "Fire protection technology"
+    ],
+    "certifications": [
+      "Minergie-Zertifikat",
+      "Brandschutz-Zertifikat",
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Fenster",
+      "Türen",
+      "Haustüren",
+      "Minergie",
+      "Brandschutz",
+      "Schallschutz",
+      "Kunststofffenster",
+      "Holzfenster",
+      "Holz-Metallfenster",
+      "Fensterberatung",
+      "Fenstermontage"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 17,
+  "content_chars": 12171
+}

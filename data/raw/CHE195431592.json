@@ -1,0 +1,123 @@
+{
+  "uid": "CHE-195.431.592",
+  "website": "https://elektro-kuster.ch/",
+  "company": {
+    "uid": "CHE-195.431.592",
+    "name": "Elektro Kuster St.Gallen GmbH, Elektrotechnische Unternehmung",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Fürstenlandstrasse 101",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Installationen, Montagen, Beratungen, Planungen von elektrotechnischen Anlagen, Gebäudeautomation und Telekommunikation. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://elektro-kuster.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Elektroplanung",
+        "description": "Planung von Elektroanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Elektroinstallation",
+        "description": "Installation von Elektroanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Alarmanlagen",
+        "description": "Einbruchschutz und Überwachungssysteme",
+        "category": "product"
+      },
+      {
+        "name": "Smart-Home Lösungen",
+        "description": "Intelligente Haussteuerung mit Loxone",
+        "category": "product"
+      },
+      {
+        "name": "Photovoltaikanlagen",
+        "description": "Solarenergieanlagen für Häuser und Unternehmen",
+        "category": "product"
+      },
+      {
+        "name": "Batteriespeicher",
+        "description": "Energiespeicher für Photovoltaikanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Glasfasernetze",
+        "description": "Schnelle und zuverlässige Internetverbindungen",
+        "category": "product"
+      },
+      {
+        "name": "Multiroom-Systeme",
+        "description": "Musiksysteme für das ganze Haus",
+        "category": "product"
+      },
+      {
+        "name": "Energieoptimierung",
+        "description": "Energieeffizienzsteigerung durch ganzheitliche Konzepte",
+        "category": "service"
+      },
+      {
+        "name": "Facility Management",
+        "description": "Verwaltung und Betrieb von Gebäuden",
+        "category": "service"
+      },
+      {
+        "name": "IT-Hilfsmittel",
+        "description": "Softwarelösungen für die Verwaltung von Gebäuden",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Hauseigentümer und Mieter"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Industrie-, Gewerbe- und Dienstleistungsunternehmen"
+      },
+      {
+        "segment": "Institutionen",
+        "description": "Öffentliche Einrichtungen und Organisationen"
+      }
+    ],
+    "technologies": [
+      "Loxone",
+      "KNX",
+      "Glasfaser",
+      "Photovoltaik",
+      "Batteriespeicher",
+      "IT-Hilfsmittel"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Elektroplanung",
+      "Elektroinstallation",
+      "Alarmanlagen",
+      "Smart-Home",
+      "Photovoltaik",
+      "Batteriespeicher",
+      "Glasfasernetze",
+      "Multiroom-Systeme",
+      "Energieoptimierung",
+      "Facility Management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Loxone",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 12019
+}

@@ -1,0 +1,178 @@
+{
+  "uid": "CHE-146.005.557",
+  "website": "https://www.geissmann-arch.ch/",
+  "company": {
+    "uid": "CHE-146.005.557",
+    "name": "Jeannette Geissmann Architektur GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Davidstrasse 23",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Planung und Erstellung von Wohnhäusern, Geschäftshäusern, Industrie- und öffentlichen Bauten als Architekten, Generalplaner oder Generalunternehmer, Erbringung von Baumanagement- und Bauherrenberatungsaufgaben, Immobilienprojektentwicklung und Gesamtleitung von Bauten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.geissmann-arch.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Architectural Design",
+        "description": "Customized architectural design services for residential and commercial buildings",
+        "category": "service"
+      },
+      {
+        "name": "Building Renovation",
+        "description": "Renovation and restoration services for historic and modern buildings",
+        "category": "service"
+      },
+      {
+        "name": "Interior Design",
+        "description": "Interior design and decoration services for residential and commercial spaces",
+        "category": "service"
+      },
+      {
+        "name": "Project Management",
+        "description": "Comprehensive project management services for construction and renovation projects",
+        "category": "service"
+      },
+      {
+        "name": "Sustainable Building Solutions",
+        "description": "Energy-efficient and sustainable building solutions for residential and commercial buildings",
+        "category": "service"
+      },
+      {
+        "name": "Urban Planning",
+        "description": "Urban planning and development services for residential and commercial areas",
+        "category": "service"
+      },
+      {
+        "name": "Landscape Design",
+        "description": "Landscape design and gardening services for residential and commercial outdoor spaces",
+        "category": "service"
+      },
+      {
+        "name": "Construction Management",
+        "description": "Construction management services for residential and commercial building projects",
+        "category": "service"
+      },
+      {
+        "name": "Historic Building Restoration",
+        "description": "Restoration and preservation services for historic buildings and landmarks",
+        "category": "service"
+      },
+      {
+        "name": "Accessibility Solutions",
+        "description": "Accessibility solutions for residential and commercial buildings",
+        "category": "service"
+      },
+      {
+        "name": "Energy Efficiency Consulting",
+        "description": "Energy efficiency consulting services for residential and commercial buildings",
+        "category": "service"
+      },
+      {
+        "name": "Building Information Modeling (BIM)",
+        "description": "BIM services for architectural, engineering, and construction projects",
+        "category": "service"
+      },
+      {
+        "name": "Sustainable Materials Consulting",
+        "description": "Sustainable materials consulting services for residential and commercial building projects",
+        "category": "service"
+      },
+      {
+        "name": "Acoustic Design",
+        "description": "Acoustic design services for residential and commercial spaces",
+        "category": "service"
+      },
+      {
+        "name": "Lighting Design",
+        "description": "Lighting design services for residential and commercial spaces",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Residential",
+        "description": "Homeowners and individuals seeking architectural and design services for their homes"
+      },
+      {
+        "segment": "Commercial",
+        "description": "Businesses and organizations seeking architectural and design services for their offices, retail spaces, and other commercial properties"
+      },
+      {
+        "segment": "Government",
+        "description": "Government agencies and institutions seeking architectural and design services for public buildings and infrastructure projects"
+      },
+      {
+        "segment": "Institutional",
+        "description": "Educational, healthcare, and other institutional organizations seeking architectural and design services for their facilities"
+      },
+      {
+        "segment": "Historic Preservation",
+        "description": "Individuals and organizations seeking restoration and preservation services for historic buildings and landmarks"
+      }
+    ],
+    "technologies": [
+      "Autodesk Revit",
+      "Graphisoft ArchiCAD",
+      "Trimble SketchUp",
+      "Building Information Modeling (BIM)",
+      "Computer-Aided Design (CAD)",
+      "3D Modeling",
+      "Energy Efficiency Simulation",
+      "Acoustic Simulation",
+      "Lighting Simulation"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "LEED AP",
+      "Passive House Certification",
+      "Minergie Certification"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Architectural Design",
+      "Building Renovation",
+      "Interior Design",
+      "Sustainable Building",
+      "Urban Planning",
+      "Landscape Design",
+      "Construction Management",
+      "Historic Preservation",
+      "Accessibility Solutions",
+      "Energy Efficiency",
+      "BIM",
+      "Sustainable Materials"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Borgogno Eggenberger + Partner AG",
+        "context": "partner"
+      },
+      {
+        "name": "Gloor Gottardo Baumanagement",
+        "context": "partner"
+      },
+      {
+        "name": "Schällibaum AG",
+        "context": "partner"
+      },
+      {
+        "name": "Luminati",
+        "context": "partner"
+      },
+      {
+        "name": "Taro Tsuruta Architects",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 11,
+  "content_chars": 11992
+}

@@ -1,0 +1,110 @@
+{
+  "uid": "CHE-359.078.035",
+  "website": "https://www.fs-reinigung.com/",
+  "company": {
+    "uid": "CHE-359.078.035",
+    "name": "FS Reinigung und Autohandel GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Friedhofstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich Immobilienunterhalt aller Art; insbesondere Reinigungs- und Reparaturunterhalt und Handel mit Reinigungsmaterialien. Des Weiteren befasst sich die Gesellschaft mit dem Handel von Neuwagen und Gebrauchtwagen, sowie deren Vermittlung und Serviceleistungen im Bereich Automobilhandel. Die Gesellschaft kann alle damit zusammenhängenden Tätigkeiten durchführen, sowohl im Inland als auch im Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.fs-reinigung.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Glas- und Fassadenreinigungen",
+        "description": "Reinigung von Glas und Fassaden",
+        "category": "service"
+      },
+      {
+        "name": "Staubwischen",
+        "description": "Entfernen von Staub",
+        "category": "service"
+      },
+      {
+        "name": "Staubsaugen",
+        "description": "Entfernen von Staub mit Sauggeräten",
+        "category": "service"
+      },
+      {
+        "name": "Nassreinigung von Foyers",
+        "description": "Reinigung von Eingangsbereichen mit Nassreinigungsmethoden",
+        "category": "service"
+      },
+      {
+        "name": "Nassreinigung von sanitären Anlagen",
+        "description": "Reinigung von Bädern und Toiletten",
+        "category": "service"
+      },
+      {
+        "name": "Entleeren von Abfall- und Papierkörben",
+        "description": "Entsorgen von Abfall und Papier",
+        "category": "service"
+      },
+      {
+        "name": "Grundreinigungen von Böden",
+        "description": "Intensive Reinigung von Böden aller Art",
+        "category": "service"
+      },
+      {
+        "name": "Unterhaltsreinigung",
+        "description": "Regelmäßige Pflege und Reinigung von Räumen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Opernhäuser",
+        "description": "Theater und Konzerthäuser"
+      },
+      {
+        "segment": "Schulen",
+        "description": "Bildungseinrichtungen"
+      },
+      {
+        "segment": "Soziale Einrichtungen",
+        "description": "Altenheime und Behinderteneinrichtungen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Reinigung",
+      "Glasreinigung",
+      "Fassadenreinigung",
+      "Staubwischen",
+      "Staubsaugen",
+      "Nassreinigung",
+      "Unterhaltsreinigung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Opernhaus Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "d'Insle Montessori-Schule AG",
+        "context": "customer"
+      },
+      {
+        "name": "Pro Senectute Kanton Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Goldesign",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 1560
+}

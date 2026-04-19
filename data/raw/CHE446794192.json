@@ -1,0 +1,103 @@
+{
+  "uid": "CHE-446.794.192",
+  "website": "https://autotransportjetoni.com/en/",
+  "company": {
+    "uid": "CHE-446.794.192",
+    "name": "Jetoni Autotransport GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Zürcher Strasse 187",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb von Autotransporten im In- und Ausland, die Überführung von Fahrzeugen, den Handel mit Fahrzeugen, einschliesslich An- und Verkauf, sowie den Import und Export von Fahrzeugen und Waren aller Art. Zudem erbringt sie Dienstleistungen im Bereich der Pannenhilfe und des Abschleppdienstes im In- und Ausland. Die Gesellschaft ist berechtigt, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland zu errichten, sich an anderen Unternehmen zu beteiligen und alle Geschäfte und Tätigkeiten auszuüben, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://autotransportjetoni.com/en/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Vehicle Transport",
+        "description": "Transportation of vehicles from one location to another",
+        "category": "service"
+      },
+      {
+        "name": "Car Shipping",
+        "description": "Shipping of cars to various destinations",
+        "category": "service"
+      },
+      {
+        "name": "Auto Transport",
+        "description": "Transportation of automobiles to desired locations",
+        "category": "service"
+      },
+      {
+        "name": "Logistics Services",
+        "description": "Management of the flow of goods and resources",
+        "category": "service"
+      },
+      {
+        "name": "Freight Shipping",
+        "description": "Transportation of goods and cargo",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "Private car owners who need to transport their vehicles"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies that require logistics and transportation services"
+      },
+      {
+        "segment": "Automotive Industry",
+        "description": "Car manufacturers and dealerships that need to transport vehicles"
+      }
+    ],
+    "technologies": [
+      "Standard Equipment",
+      "Transport Management System"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Vehicle Transport",
+      "Car Shipping",
+      "Auto Transport",
+      "Logistics Services",
+      "Freight Shipping",
+      "Transportation",
+      "Automotive",
+      "Logistics"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Traders Corp.",
+        "context": "customer"
+      },
+      {
+        "name": "Gotrans",
+        "context": "partner"
+      },
+      {
+        "name": "Freight Corp",
+        "context": "partner"
+      },
+      {
+        "name": "DHL",
+        "context": "partner"
+      },
+      {
+        "name": "FedX",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 22,
+  "content_chars": 11972
+}

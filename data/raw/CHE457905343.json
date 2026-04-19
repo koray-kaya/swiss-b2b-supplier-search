@@ -1,0 +1,119 @@
+{
+  "uid": "CHE-457.905.343",
+  "website": "https://www.aussem-gartenbau.com",
+  "company": {
+    "uid": "CHE-457.905.343",
+    "name": "Aussem Gartenbau GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Gatterstrasse 13",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Planung, Gestaltung, Bau und Pflege von Gärten und Ausanlagen sowie Handel mit Gartenartikeln und Pflanzen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, sofern die gesetzlichen Bestimmungen erfüllt sind, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.aussem-gartenbau.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Poolbau",
+        "description": "Construction of swimming pools",
+        "category": "product"
+      },
+      {
+        "name": "Gartenbau",
+        "description": "Garden construction and landscaping",
+        "category": "product"
+      },
+      {
+        "name": "Poolabdeckungen",
+        "description": "Swimming pool covers",
+        "category": "product"
+      },
+      {
+        "name": "Gegenstromanlagen",
+        "description": "Countercurrent systems for swimming pools",
+        "category": "product"
+      },
+      {
+        "name": "Heizungen",
+        "description": "Heating systems for swimming pools",
+        "category": "product"
+      },
+      {
+        "name": "Filtertechnik",
+        "description": "Filter technology for swimming pools",
+        "category": "product"
+      },
+      {
+        "name": "Treppen",
+        "description": "Stairs for gardens and swimming pools",
+        "category": "product"
+      },
+      {
+        "name": "Terrasse und Dachterrasse",
+        "description": "Terrace and roof terrace construction",
+        "category": "product"
+      },
+      {
+        "name": "Gartenplanung",
+        "description": "Garden planning and design",
+        "category": "service"
+      },
+      {
+        "name": "Gartengestaltung",
+        "description": "Garden landscaping and construction",
+        "category": "service"
+      },
+      {
+        "name": "Poolpflege",
+        "description": "Swimming pool maintenance and care",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private homeowners",
+        "description": "Individuals who own private homes with gardens and swimming pools"
+      },
+      {
+        "segment": "Commercial clients",
+        "description": "Companies and organizations that require garden and pool construction services"
+      }
+    ],
+    "technologies": [
+      "Polypropylen",
+      "Desjoyaux-Pool-System",
+      "Filterpumpe",
+      "Wärmepumpe",
+      "Geo-Thermie-System",
+      "Solarthermie-System"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Poolbau",
+      "Gartenbau",
+      "Swimmingpool",
+      "Garten",
+      "Landschaftsgestaltung",
+      "Terrasse",
+      "Dachterrasse",
+      "Treppen",
+      "Filtertechnik",
+      "Heizungen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Desjoyaux",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12037
+}

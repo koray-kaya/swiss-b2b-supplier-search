@@ -1,0 +1,31 @@
+{
+  "uid": "CHE-467.767.806",
+  "website": "https://dentaltec.ch",
+  "company": {
+    "uid": "CHE-467.767.806",
+    "name": "Dental T.E.C. GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Torstrasse 25",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Behandlungs-, Fortbildungs- und Beratungsdienstleistungen im Bereich Zahnmedizin. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://dentaltec.ch"
+  },
+  "extraction": {
+    "products_services": [],
+    "target_customers": [],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [],
+    "mentioned_companies": [],
+    "confidence": 0.0
+  },
+  "pages_scraped": 3,
+  "content_chars": 2281
+}

@@ -1,0 +1,163 @@
+{
+  "uid": "CHE-106.621.649",
+  "website": "https://www.confedes.ch/",
+  "company": {
+    "uid": "CHE-106.621.649",
+    "name": "Confedes Treuhand AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Teufenerstrasse 25",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Ausübung von Treuhand- und Beratungsgeschäften aller Art. Die Gesellschaft kann sich an anderen Unternehmungen beteiligen, sowie Liegenschaften erwerben oder veräussern. [Aufgrund geänderter Eintragungspraxis]",
+    "capital": 150000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.confedes.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Steuern",
+        "description": "Steuerplanung und Steueroptimierung für Geschäfts- und Privatkunden",
+        "category": "service"
+      },
+      {
+        "name": "Treuhand",
+        "description": "Begleitung von der Gründung Ihrer Unternehmung bis zur Aufgabe Ihrer Geschäftstätigkeit",
+        "category": "service"
+      },
+      {
+        "name": "Wirtschaftsprüfung",
+        "description": "Ordentliche und eingeschränkte Revisionen, Prüfung konsolidierter Jahresrechnungen",
+        "category": "service"
+      },
+      {
+        "name": "Steuererklärungen",
+        "description": "Erstellung von Steuererklärungen natürlicher und juristischer Personen",
+        "category": "service"
+      },
+      {
+        "name": "Mehrwertsteuerberatung",
+        "description": "Beratung im Bereich Mehrwertsteuer",
+        "category": "service"
+      },
+      {
+        "name": "Internationales Steuerrecht",
+        "description": "Ausarbeitung von Lösungen im internationalen Steuerrecht",
+        "category": "service"
+      },
+      {
+        "name": "Erbschaft- und Schenkungsteuer",
+        "description": "Beratung im Bereich Erbschaft- und Schenkungsteuer",
+        "category": "service"
+      },
+      {
+        "name": "Grundstückgewinnsteuer",
+        "description": "Unterstützung in Grundstückgewinnsteuer-Angelegenheiten",
+        "category": "service"
+      },
+      {
+        "name": "Ansiedlungen",
+        "description": "Unterstützung bei der Ansiedlung von Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Buchhaltung",
+        "description": "Führung der Buchhaltung für alle Betriebsgrössen und Rechtsformen",
+        "category": "service"
+      },
+      {
+        "name": "Personaladministration",
+        "description": "Entlastung bei der Personaladministration",
+        "category": "service"
+      },
+      {
+        "name": "Finanzierungen",
+        "description": "Unterstützung und Begleitung bei Finanzierungen",
+        "category": "service"
+      },
+      {
+        "name": "Betriebswirtschaftliche Beratung",
+        "description": "Betriebswirtschaftliche Beratung",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensbewertungen",
+        "description": "Durchführen von Unternehmensbewertungen",
+        "category": "service"
+      },
+      {
+        "name": "Businesspläne",
+        "description": "Ausarbeiten von Businessplänen",
+        "category": "service"
+      },
+      {
+        "name": "Umstrukturierungen",
+        "description": "Analyse und Unterstützung bei anstehenden Umstrukturierungen",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensnachfolge",
+        "description": "Planung und Abwicklung der Unternehmensnachfolge",
+        "category": "service"
+      },
+      {
+        "name": "Pensionierung",
+        "description": "Hilfe bei der Planung Ihrer Pensionierung",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Geschäfts- und Privatkunden",
+        "description": "Kunden aus verschiedenen Branchen und Größen"
+      },
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Unternehmen mit begrenzten Ressourcen und Bedarf an externer Unterstützung"
+      },
+      {
+        "segment": "Unternehmen in der Schweiz",
+        "description": "Unternehmen mit Sitz oder Niederlassung in der Schweiz"
+      }
+    ],
+    "technologies": [
+      "Steuersoftware",
+      "Rechnungswesen-Software",
+      "ERP-Systeme"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Steuern",
+      "Treuhand",
+      "Wirtschaftsprüfung",
+      "Steuerberatung",
+      "Rechnungswesen",
+      "Finanzierung",
+      "Unternehmensberatung",
+      "Betriebswirtschaft",
+      "Personaladministration",
+      "Finanzierungen",
+      "Unternehmensnachfolge"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Girsberger & Rütsche Treuhand AG",
+        "context": "Partnergesellschaft"
+      },
+      {
+        "name": "Trewitax St.",
+        "context": "Partnergesellschaft"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 12,
+  "content_chars": 9775
+}

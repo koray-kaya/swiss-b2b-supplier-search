@@ -1,0 +1,75 @@
+{
+  "uid": "CHE-106.089.507",
+  "website": "https://www.ftk.ch/",
+  "company": {
+    "uid": "CHE-106.089.507",
+    "name": "FTK Finanz- und Treuhandkanzlei AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 190",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Durchführung von Treuhandgeschäften, Liegenschaftsverwaltung, Vermittlung von Beteiligungen sowie Finanzierungen, Inkasso, Lizenzenverwertung, Factoring, Kreditvermittlung und Vermögensverwaltung. Die Gesellschaft kann sich an anderen Unternehmungen beteiligen, Finanzierungsgeschäfte aller Art tätigen, Liegenschaften erwerben, belasten, verwalten und veräussern, sich in beliebiger Form an anderen Unternehmungen beteiligen, die Fusion mit ihnen eingehen sowie solche Unternehmungen selbst gründen, erwerben, pachten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ftk.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Buchhaltungsmandate",
+        "description": "Führung von Buchhaltungsmandaten mit System ABACUS",
+        "category": "service"
+      },
+      {
+        "name": "Neugründung von Firmen",
+        "description": "Erstellung von Statuten und Sacheinlageverträgen für Neugründungen",
+        "category": "service"
+      },
+      {
+        "name": "Beratung in Versicherungsfragen",
+        "description": "Beratung in Versicherungsfragen für Unternehmen und Privatpersonen",
+        "category": "service"
+      },
+      {
+        "name": "Verwaltung von Liegenschaften",
+        "description": "Verwaltung von Immobilien und Liegenschaften",
+        "category": "service"
+      },
+      {
+        "name": "Verwaltung von Stockwerkeigentum",
+        "description": "Verwaltung von Stockwerkeigentum und Wohnungsverwaltung",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Unternehmen",
+        "description": "Unternehmen aller Branchen und Größen"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Privatpersonen mit Versicherungs- und Finanzbedürfnissen"
+      }
+    ],
+    "technologies": [
+      "ABACUS"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Buchhaltung",
+      "Finanzberatung",
+      "Versicherungsberatung",
+      "Liegenschaftsverwaltung",
+      "Stockwerkeigentum",
+      "Unternehmensgründung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 2028
+}

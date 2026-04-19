@@ -1,0 +1,137 @@
+{
+  "uid": "CHE-104.348.922",
+  "website": "https://www.blum-informatik.de",
+  "company": {
+    "uid": "CHE-104.348.922",
+    "name": "BLUM Informatik GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Wiesenstrasse 34",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Handel mit Informatikprodukten sowie Erbringung von technischen Dienstleistungen und Durchführung von Installations-, Programmierungs- und Wartungsarbeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.blum-informatik.de"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Software-Engineering",
+        "description": "Development of software solutions for automation technology and IT systems",
+        "category": "service"
+      },
+      {
+        "name": "Automatisierungstechnik",
+        "description": "Automation technology solutions for industrial processes",
+        "category": "product"
+      },
+      {
+        "name": "SPS-Programmierung",
+        "description": "Programming of programmable logic controllers (PLCs) for industrial automation",
+        "category": "service"
+      },
+      {
+        "name": "Robotik-Programmierung",
+        "description": "Programming of robots for industrial automation",
+        "category": "service"
+      },
+      {
+        "name": "Simulation",
+        "description": "Virtual commissioning and simulation of industrial processes",
+        "category": "service"
+      },
+      {
+        "name": "MES-Lösungen",
+        "description": "Manufacturing execution system (MES) solutions for industrial processes",
+        "category": "product"
+      },
+      {
+        "name": "Datenbanklösungen",
+        "description": "Database solutions for industrial processes, including SQL and NoSQL databases",
+        "category": "product"
+      },
+      {
+        "name": "Digitalisierung",
+        "description": "Digitalization of industrial processes and automation technology",
+        "category": "service"
+      },
+      {
+        "name": "Prozessautomatisierung",
+        "description": "Automation of industrial processes",
+        "category": "service"
+      },
+      {
+        "name": "IT-Dienstleistungen",
+        "description": "IT services, including software development, implementation, and maintenance",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Automotive-Branche",
+        "description": "Companies in the automotive industry"
+      },
+      {
+        "segment": "Verpackungsindustrie",
+        "description": "Companies in the packaging industry"
+      },
+      {
+        "segment": "Hersteller von Photovoltaikanlagen",
+        "description": "Manufacturers of photovoltaic systems"
+      },
+      {
+        "segment": "Sondermaschinenbau",
+        "description": "Companies in the special machine building industry"
+      },
+      {
+        "segment": "Electronic Components",
+        "description": "Companies in the electronic components industry"
+      },
+      {
+        "segment": "Energy Storage",
+        "description": "Companies in the energy storage industry"
+      },
+      {
+        "segment": "Consumer Electronics",
+        "description": "Companies in the consumer electronics industry"
+      }
+    ],
+    "technologies": [
+      "IEC 61131-3",
+      "TwinCAT",
+      "TwinSAFE",
+      "SQL",
+      "JSON",
+      "SCRUM",
+      " MES-Lösungen",
+      "SPS-Programmierung",
+      "Robotik-Programmierung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Automatisierungstechnik",
+      "Software-Engineering",
+      "SPS-Programmierung",
+      "Robotik-Programmierung",
+      "Simulation",
+      "Digitalisierung",
+      "Prozessautomatisierung",
+      "IT-Dienstleistungen",
+      " MES-Lösungen",
+      "Datenbanklösungen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Beckhoff Automation",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 14,
+  "content_chars": 7678
+}

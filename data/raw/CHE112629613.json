@@ -1,0 +1,67 @@
+{
+  "uid": "CHE-112.629.613",
+  "website": "https://www.saab-hirsch.ch/",
+  "company": {
+    "uid": "CHE-112.629.613",
+    "name": "Hirsch AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zürcherstrasse 202",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb von Autoreparaturwerkstätten und Handel mit Motorfahrzeugen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmungen beteiligen sowie Grundstücke erwerben, halten, veräussern und belasten.",
+    "capital": 120000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.saab-hirsch.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Saab Vehicle Sales",
+        "description": "Sales of new and used Saab vehicles",
+        "category": "product"
+      },
+      {
+        "name": "Saab Vehicle Service",
+        "description": "Maintenance and repair services for Saab vehicles",
+        "category": "service"
+      },
+      {
+        "name": "Saab Vehicle Veredelung",
+        "description": "Customization and upgrading of Saab vehicles",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Saab Vehicle Owners",
+        "description": "Individuals and companies owning Saab vehicles"
+      },
+      {
+        "segment": "Saab Enthusiasts",
+        "description": "Fans and enthusiasts of the Saab brand"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Saab",
+      "Vehicle Sales",
+      "Vehicle Service",
+      "Veredelung",
+      "World Class Dealer Club"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Saab",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 823
+}

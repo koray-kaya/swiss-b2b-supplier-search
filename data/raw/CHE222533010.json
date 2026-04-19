@@ -1,0 +1,133 @@
+{
+  "uid": "CHE-222.533.010",
+  "website": "https://www.law.ch",
+  "company": {
+    "uid": "CHE-222.533.010",
+    "name": "LAW TECH AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Kesslerstrasse 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erstellung, Betrieb, Unterhalt und Vermarktung von Internet-Plattformen und Software im Bereich Recht, Erbringung von damit zusammenhängenden Dienstleistungen im In- und Ausland, Erbringung von Beratungsdienstleistungen für Privatinvestoren, Finanzberatung, strategische Unternehmensberatung sowie Erbringung von Marketing-, Administrativ- und weiteren Support-Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten sowie Beteiligungen an anderen Unternehmen im In- und Ausland erwerben, verwalten und veräussern. Sie kann ferner Grundstücke erwerben, belehnen, veräussern und verwalten sowie sämtliche Geschäfte tätigen, die mit ihrem Zweck oder der Anlage ihrer Mittel direkt oder indirekt in Zusammenhang stehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.law.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Rechtsberatung",
+        "description": "Rechtliche Beratung und Vertretung in verschiedenen Rechtsgebieten",
+        "category": "service"
+      },
+      {
+        "name": "Wirtschaftsberatung",
+        "description": "Beratung in wirtschaftlichen Angelegenheiten",
+        "category": "service"
+      },
+      {
+        "name": "Steuerberatung",
+        "description": "Beratung in steuerlichen Angelegenheiten",
+        "category": "service"
+      },
+      {
+        "name": "Inkasso",
+        "description": "Einziehung von Forderungen",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienberatung und -verwaltung",
+        "description": "Beratung und Verwaltung von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Krisenmanagement",
+        "description": "Beratung und Unterstützung in Krisensituationen",
+        "category": "service"
+      },
+      {
+        "name": "Konkursverwaltung",
+        "description": "Verwaltung von Konkursen",
+        "category": "service"
+      },
+      {
+        "name": "Treuhandgeschäfte",
+        "description": "Durchführung von Treuhandgeschäften",
+        "category": "service"
+      },
+      {
+        "name": "Standort- und Marketingberatung",
+        "description": "Beratung in Standort- und Marketingangelegenheiten",
+        "category": "service"
+      },
+      {
+        "name": "Messe- und Seminarorganisation",
+        "description": "Organisation von Messen und Seminaren",
+        "category": "service"
+      },
+      {
+        "name": "Legal Auditing",
+        "description": "Prüfung der Einhaltung von Recht und Ordnung in Unternehmen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Unternehmen",
+        "description": "Unternehmen aller Branchen und Größen"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Privatpersonen mit rechtlichen Anliegen"
+      },
+      {
+        "segment": "Institutionen",
+        "description": "Institutionen und Organisationen mit rechtlichen Anliegen"
+      }
+    ],
+    "technologies": [
+      "Rechtsinformationssysteme",
+      "Steuersoftware",
+      "Wirtschaftssoftware",
+      "Immobilienverwaltungssoftware",
+      "Kommunikations- und PR-Tools"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Rechtsberatung",
+      "Wirtschaftsberatung",
+      "Steuerberatung",
+      "Immobilien",
+      "Krisenmanagement",
+      "Konkursverwaltung",
+      "Treuhand",
+      "Marketing",
+      "Recht",
+      "Wirtschaft"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Bürgi Nägeli Rechtsanwälte",
+        "context": "partner"
+      },
+      {
+        "name": "Qualifida AG",
+        "context": "partner"
+      },
+      {
+        "name": "F + W Communications",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 11983
+}

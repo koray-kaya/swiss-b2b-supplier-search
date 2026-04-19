@@ -1,0 +1,92 @@
+{
+  "uid": "CHE-270.160.609",
+  "website": "https://arztpraxis-blumenberg.ch/",
+  "company": {
+    "uid": "CHE-270.160.609",
+    "name": "Arztpraxis am Blumenberg Angelika Mandu-Widmer GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Blumenbergplatz 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines medizinischen Dienstleistungs- und Kompetenzzentrums für Allgemeinmedizin. Sie stellt zwecks Optimierung der Qualität und der Kosten der medizinischen Versorgung und Vorsorge der Bevölkerung die erforderliche Infrastruktur zu Verfügung und erbringt Dienstleistungen hinsichtlich Diagnostik unter Einsatz von zweckdienlichen technischen Mitteln und Therapien inkl. Medikamentenabgabe und Verwendung angezeigter Behandlungsmethoden sowie Beratung in medizinischen und verwandten Bereichen. Die Gesellschaft kann Zweigniederlassungen im In- und Ausland errichten und sich an anderen Unternehmen beteiligen. Die Gesellschaft kann Immobilien im In- und Ausland erwerben, verwalten und veräussern. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://arztpraxis-blumenberg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hausarztmedizin",
+        "description": "Ganzes Spektrum der Grundversorgung, inklusive kleinchirurgische Eingriffe",
+        "category": "service"
+      },
+      {
+        "name": "Impfberatung",
+        "description": "Beratung zu Impfungen",
+        "category": "service"
+      },
+      {
+        "name": "Hausbesuche und Heimbetreuung",
+        "description": "Betreuung von Patienten in ihrem eigenen Zuhause",
+        "category": "service"
+      },
+      {
+        "name": "Fahreignungsabklärung",
+        "description": "Abklärung der Fahreignung (MFK Stufe 1+2)",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschalldiagnostik",
+        "description": "Diagnostik mittels Ultraschall",
+        "category": "service"
+      },
+      {
+        "name": "Manuelle Medizin",
+        "description": "Behandlung mit manuellen Therapiemethoden",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatpatienten",
+        "description": "Patienten, die die Arztpraxis auf eigene Kosten besuchen"
+      },
+      {
+        "segment": "Kassenpatienten",
+        "description": "Patienten, die über eine Krankenkasse versichert sind"
+      }
+    ],
+    "technologies": [
+      "Ultraschalldiagnostik"
+    ],
+    "certifications": [
+      "FMH",
+      "SGAIM",
+      "SAMM"
+    ],
+    "employee_range": "1-9",
+    "keywords": [
+      "Hausarztmedizin",
+      "Innere Medizin",
+      "Manuelle Medizin",
+      "Impfberatung",
+      "Ultraschalldiagnostik"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Medix Säntis",
+        "context": "partner"
+      },
+      {
+        "name": "Kantonsspital St.Gallen",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 5959
+}

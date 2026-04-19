@@ -1,0 +1,121 @@
+{
+  "uid": "CHE-109.880.420",
+  "website": "https://www.bei-sg.ch/",
+  "company": {
+    "uid": "CHE-109.880.420",
+    "name": "Business Engineering Institute St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lukasstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Transfer wissenschaftlicher Erkenntnisse und praktischer Erfahrungen aus dem Fachgebiet des Business Engineering und angrenzender Fachgebiete in die wirtschaftliche Praxis. Die Gesellschaft kann Grundstücke erwerben, verwalten und veräussern, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten sowie sich an anderen Unternehmen im In- und Ausland beteiligen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bei-sg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Angewandte Forschung",
+        "description": "Applied research for innovative solutions in practice",
+        "category": "service"
+      },
+      {
+        "name": "Forschungsnahe Beratung",
+        "description": "Research-based consulting with proven methods and reference models",
+        "category": "service"
+      },
+      {
+        "name": "Competence Center Future Financial Services",
+        "description": "Competence center for future financial services",
+        "category": "product"
+      },
+      {
+        "name": "OpenBankingProject.ch",
+        "description": "Open banking project for the Swiss financial industry",
+        "category": "product"
+      },
+      {
+        "name": "Consulting",
+        "description": "Consulting services for the financial industry",
+        "category": "service"
+      },
+      {
+        "name": "Trendimpactradar",
+        "description": "Trend impact radar for the financial industry",
+        "category": "product"
+      },
+      {
+        "name": "AI-Radar",
+        "description": "AI radar for the financial industry",
+        "category": "product"
+      },
+      {
+        "name": "Radar für Geschäftsmodellinnovationen",
+        "description": "Radar for business model innovations",
+        "category": "product"
+      },
+      {
+        "name": "Markt- und Innovationsscreenings",
+        "description": "Market and innovation screenings for the financial industry",
+        "category": "service"
+      },
+      {
+        "name": "Blockchain Wiki",
+        "description": "Blockchain wiki for the financial industry",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Financial industry",
+        "description": "Banks, insurance companies, and other financial institutions"
+      },
+      {
+        "segment": "Fintech companies",
+        "description": "Companies that provide financial technology solutions"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies that need financial services and consulting"
+      }
+    ],
+    "technologies": [
+      "Blockchain",
+      "Artificial Intelligence (AI)",
+      "Internet of Things (IoT)",
+      "Web 3.0",
+      "Metaverse",
+      "Distributed Ledger Technology (DLT)"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Financial services",
+      "Banking",
+      "Insurance",
+      "Fintech",
+      "Blockchain",
+      "AI",
+      "Consulting",
+      "Research",
+      "Innovation"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Swisscom",
+        "context": "partner"
+      },
+      {
+        "name": "CC Future Financial Services",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 12068
+}

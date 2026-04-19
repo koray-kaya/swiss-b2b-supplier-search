@@ -1,0 +1,92 @@
+{
+  "uid": "CHE-110.117.294",
+  "website": "https://www.holzwerkstatt-faessler.ch/",
+  "company": {
+    "uid": "CHE-110.117.294",
+    "name": "Holzwerkstatt Stephan Fässler GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Tschudistrasse 69",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist der Betrieb einer Schreinerei sowie der Handel mit Möbel und Waren aller Art. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen beteiligen, andere Unternehmen erwerben oder erworbene Unternehmen verkaufen. Sie kann Liegenschaften und Wertschriften erwerben, verwalten und verkaufen. Die Gesellschaft kann im übrigen alle Geschäfte tätigen, die geeignet sind, die Entwicklung des Unternehmens und die Erreichung des Gesellschaftszweckes zu fördern. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.holzwerkstatt-faessler.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Möbel",
+        "description": "Herstellung von Möbeln nach individuellen Wünschen und Bedürfnissen",
+        "category": "product"
+      },
+      {
+        "name": "Innenausbau",
+        "description": "Innenausbau mit Isolation und anderen Dienstleistungen",
+        "category": "product"
+      },
+      {
+        "name": "Renovationen",
+        "description": "Renovationen und Totalrenovationen von Altbauten",
+        "category": "product"
+      },
+      {
+        "name": "Restaurationen",
+        "description": "Restauration von Antiquitäten und anderen Holzobjekten",
+        "category": "product"
+      },
+      {
+        "name": "Einzelanfertigungen",
+        "description": "Herstellung von Einzelstücken nach individuellen Wünschen und Bedürfnissen",
+        "category": "product"
+      },
+      {
+        "name": "Unterhaltsarbeiten",
+        "description": "Unterhaltsarbeiten und Reparaturen aller Art",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Individuelle Beratung und Planung von Innenausbau und Renovationen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatkunden",
+        "description": "Private Haushalte und Einzelpersonen"
+      },
+      {
+        "segment": "Liegenschaftsverwaltungen",
+        "description": "Verwaltungen von Immobilien und Liegenschaften"
+      },
+      {
+        "segment": "Genossenschaften",
+        "description": "Genossenschaften und andere Organisationen"
+      }
+    ],
+    "technologies": [
+      "Schreinerei",
+      "Möbelherstellung",
+      "Innenausbau",
+      "Renovation"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Schreinerei",
+      "Möbel",
+      "Innenausbau",
+      "Renovation",
+      "Restauration",
+      "Holzwerkstatt"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 4523
+}

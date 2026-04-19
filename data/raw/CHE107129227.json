@@ -1,0 +1,137 @@
+{
+  "uid": "CHE-107.129.227",
+  "website": "https://www.dag-daerme.ch/",
+  "company": {
+    "uid": "CHE-107.129.227",
+    "name": "Darmhandels AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Mövenstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit Schlachthausprodukten, insbesondere mit Därmen sowie mit anderen Metzgereibedarfsartikeln, sowie den Handel mit weiteren Produkten irgendwelcher Art. Ferner bezweckt die Gesellschaft die Vornahme von Handlungen und Geschäften irgendwelcher Art, welche direkt oder indirekt mit diesem Zweck im Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmungen beteiligen, gleichartige oder ähnliche Unternehmungen erwerben, errichten oder sich mit solchen zusammenschliessen, Grundstücke erwerben, verkaufen und belasten sowie alle Geschäfte tätigen, welche geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.dag-daerme.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Naturdärme",
+        "description": "Natural casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Kunstdärme",
+        "description": "Artificial casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Vakuumbeutel",
+        "description": "Vacuum bags for food packaging",
+        "category": "product"
+      },
+      {
+        "name": "Schrumpfbeutel",
+        "description": "Shrink bags for food packaging",
+        "category": "product"
+      },
+      {
+        "name": "Schafsaiten",
+        "description": "Sheep casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Schweinedärme",
+        "description": "Pig casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Rinderdärme",
+        "description": "Beef casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Pferdedärme",
+        "description": "Horse casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Eiweisssaitlinge",
+        "description": "Collagen casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Hautfaserdarm",
+        "description": "Cellulose casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Faserdarm",
+        "description": "Fiber casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Kunststoffdarm",
+        "description": "Plastic casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Cellulosedarm",
+        "description": "Cellulose casings for sausage production",
+        "category": "product"
+      },
+      {
+        "name": "Beratung",
+        "description": "Consulting services for sausage production",
+        "category": "service"
+      },
+      {
+        "name": "Verkauf",
+        "description": "Sales of natural and artificial casings",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Fleischindustrie",
+        "description": "Meat industry companies"
+      },
+      {
+        "segment": "Lebensmittelhersteller",
+        "description": "Food manufacturers"
+      },
+      {
+        "segment": "Wursthersteller",
+        "description": "Sausage manufacturers"
+      }
+    ],
+    "technologies": [
+      "HACCP-Konzept",
+      "Global Food Standard",
+      "FSSC 22000",
+      "BRC-Standart"
+    ],
+    "certifications": [
+      "FSSC 22000",
+      "BRC-Standart",
+      "Global Food Standard"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Därme",
+      "Kunstdärme",
+      "Vakuumbeutel",
+      "Schrumpfbeutel",
+      "Fleischindustrie",
+      "Lebensmittelhersteller",
+      "Wursthersteller"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 14,
+  "content_chars": 9516
+}

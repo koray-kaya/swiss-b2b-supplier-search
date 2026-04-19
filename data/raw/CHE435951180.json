@@ -1,0 +1,118 @@
+{
+  "uid": "CHE-435.951.180",
+  "website": "https://digitaltransformation.ch",
+  "company": {
+    "uid": "CHE-435.951.180",
+    "name": "Digital Transformation AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Dufourstrasse 150",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Halten und Verwalten von Beteiligungen, Erwerb und Veräusserung solcher Beteiligungen an Unternehmen jeglicher Art im In- und Ausland. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich im In- und Ausland an anderen Unternehmen beteiligen, solche erwerben oder mit solchen fusionieren, Finanzierungen für eigene oder fremde Rechnung vornehmen, Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen, im In- und Ausland Immobilien und Lizenzen erwerben, belasten, verwalten oder veräussern sowie in irgendeiner Form Patente, Marken, Designrechte, Urheberrechte sowie andere gewerbliche Schutzrechte erwerben, verwerten oder veräussern.",
+    "capital": 238310.0,
+    "capital_currency": "CHF",
+    "website_url": "https://digitaltransformation.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Microsoft Dynamics 365",
+        "description": "A business application platform that includes ERP and CRM in one",
+        "category": "product"
+      },
+      {
+        "name": "ADOIT",
+        "description": "An Enterprise Architecture Management tool",
+        "category": "product"
+      },
+      {
+        "name": "ArchiMate Poster",
+        "description": "A poster that visualizes all elements and relationships of the ArchiMate standard",
+        "category": "product"
+      },
+      {
+        "name": "Consulting Services",
+        "description": "IT consulting services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Project Management",
+        "description": "Project management services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Business Analysis",
+        "description": "Business analysis services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Agile Test Management",
+        "description": "Agile test management services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Cloud Services",
+        "description": "Cloud services for businesses, including Microsoft Azure Cloud",
+        "category": "service"
+      },
+      {
+        "name": "Academy Training",
+        "description": "Training and certification programs for businesses, including ArchiMate and BPMN",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Small and Medium-sized Enterprises (SMEs)",
+        "description": "Businesses with limited resources and budget"
+      },
+      {
+        "segment": "Large Enterprises",
+        "description": "Big companies with complex IT infrastructure"
+      },
+      {
+        "segment": "IT Departments",
+        "description": "Departments responsible for managing IT systems and infrastructure"
+      }
+    ],
+    "technologies": [
+      "Microsoft Dynamics 365",
+      "ADOIT",
+      "ArchiMate",
+      "Microsoft Azure Cloud",
+      "BPMN",
+      "TOGAF"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "IQnet"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Digital Transformation",
+      "Enterprise Architecture Management",
+      "IT Consulting",
+      "Cloud Services",
+      "Microsoft Dynamics 365",
+      "ArchiMate",
+      "BPMN",
+      "TOGAF"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Microsoft",
+        "context": "partner"
+      },
+      {
+        "name": "BOC",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11993
+}

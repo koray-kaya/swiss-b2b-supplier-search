@@ -1,0 +1,89 @@
+{
+  "uid": "CHE-142.000.236",
+  "website": "https://www.grindingexpert.de",
+  "company": {
+    "uid": "CHE-142.000.236",
+    "name": "Grindingexpert Consulting & Sales GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Schillerstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Beratung und Schulung im Bereich der Prozessoptimierung in der Präzisionsschleiferei sowie die Vermittlung sämtlicher damit zusammenhängender Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 50000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.grindingexpert.de"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Grindingexpert Freeversion",
+        "description": "A limited version of the Grindingexpert system for basic grinding process optimization",
+        "category": "product"
+      },
+      {
+        "name": "Grindingexpert Premiumversion",
+        "description": "An advanced version of the Grindingexpert system with extended material groups, workpiece selection, and optimization capabilities",
+        "category": "product"
+      },
+      {
+        "name": "Schleifprozessoptimierung",
+        "description": "Grinding process optimization service using the Grindingexpert system",
+        "category": "service"
+      },
+      {
+        "name": "Troubleshooting",
+        "description": "Troubleshooting service for grinding problems using the Grindingexpert system",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Metallindustrie",
+        "description": "Companies in the metal industry"
+      },
+      {
+        "segment": "Maschinenbau",
+        "description": "Companies in the mechanical engineering sector"
+      },
+      {
+        "segment": "Automobilindustrie",
+        "description": "Companies in the automotive industry"
+      },
+      {
+        "segment": "Luft- und Raumfahrt",
+        "description": "Companies in the aerospace industry"
+      },
+      {
+        "segment": "Werkzeugmaschinenbau",
+        "description": "Companies in the machine tool manufacturing sector"
+      }
+    ],
+    "technologies": [
+      "KI-gestützte Schleifoptimierung",
+      "Schleifprozesssimulation",
+      "Werkstoffauswahl",
+      "Schleifparameteroptimierung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Schleifprozessoptimierung",
+      "Grindingexpert",
+      "KI-gestützte Schleifoptimierung",
+      "Werkstoffauswahl",
+      "Schleifparameteroptimierung",
+      "Metallindustrie",
+      "Maschinenbau",
+      "Automobilindustrie",
+      "Luft- und Raumfahrt",
+      "Werkzeugmaschinenbau"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 2292
+}

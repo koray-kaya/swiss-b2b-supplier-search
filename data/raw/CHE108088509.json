@@ -1,0 +1,80 @@
+{
+  "uid": "CHE-108.088.509",
+  "website": "https://www.gastro-conform.ch",
+  "company": {
+    "uid": "CHE-108.088.509",
+    "name": "gastro-conform GmbH St. Gallen",
+    "website_url": "https://www.gastro-conform.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Bar-Anlagen",
+        "description": "Planning and construction of bars in existing gastronomy businesses",
+        "category": "product"
+      },
+      {
+        "name": "Grossküchen",
+        "description": "Conceptual planning of large kitchens for efficient daily operations",
+        "category": "product"
+      },
+      {
+        "name": "Buffet-Anlagen",
+        "description": "Design and construction of practical and visually appealing buffets",
+        "category": "product"
+      },
+      {
+        "name": "Take-Away",
+        "description": "Planning and construction of take-away facilities with inviting points of sale",
+        "category": "product"
+      },
+      {
+        "name": "Café-Patisserie",
+        "description": "Planning and construction of café and patisserie facilities",
+        "category": "product"
+      },
+      {
+        "name": "Kühlzellen",
+        "description": "Planning and construction of cooling cells for food storage",
+        "category": "product"
+      },
+      {
+        "name": "Planungen",
+        "description": "Planning services for gastronomy businesses",
+        "category": "service"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Construction management services for gastronomy businesses",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gastronomy businesses",
+        "description": "Restaurants, cafes, bars, and other food service providers"
+      },
+      {
+        "segment": "Food service industry",
+        "description": "Businesses that provide food services, including take-away and catering"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gastronomy",
+      "Bar planning",
+      "Kitchen design",
+      "Buffet construction",
+      "Take-away facilities",
+      "Café design",
+      "Food service",
+      "Restaurant planning"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 1,
+  "content_chars": 955
+}

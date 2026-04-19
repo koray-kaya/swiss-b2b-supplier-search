@@ -1,0 +1,40 @@
+{
+  "uid": "CHE-108.536.440",
+  "website": "https://www.ibf-ag.ch/",
+  "company": {
+    "uid": "CHE-108.536.440",
+    "name": "IBF Innovative Bio Fibre Corporation AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Industriestrasse 15",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Beratung, Verwertung von Lizenzen und weiteren Schutzrechten sowie Handel mit Saatgut, Maschinen, Anlagen und Fasern im Bereich nachwachsender und synthetischer Rohstoffe. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ibf-ag.ch/"
+  },
+  "extraction": {
+    "products_services": [],
+    "target_customers": [
+      {
+        "segment": "industrial production chains",
+        "description": "sustainably orientated companies"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "sustainable production",
+      "industrial supply chain",
+      "innovative management"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.2
+  },
+  "pages_scraped": 8,
+  "content_chars": 6369
+}

@@ -1,0 +1,146 @@
+{
+  "uid": "CHE-191.387.578",
+  "website": "https://www.gesys.ch",
+  "company": {
+    "uid": "CHE-191.387.578",
+    "name": "Grossenbacher Automation AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Spinnereistrasse 10",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Entwicklung, Herstellung und Vermarktung von Automationslösungen, Steuerungen und elektronischen Komponenten sowie Erbringung von Dienstleistungen im Bereich der industriellen Digitalisierung und Automation. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.gesys.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Controls & Displays",
+        "description": "Development and production of control and display systems",
+        "category": "product"
+      },
+      {
+        "name": "Medical Electronics",
+        "description": "Development and production of medical electronic devices",
+        "category": "product"
+      },
+      {
+        "name": "EEMS (Electronic Engineering and Manufacturing Services)",
+        "description": "Development, production, and manufacturing services for electronic systems",
+        "category": "service"
+      },
+      {
+        "name": "Customised Systems",
+        "description": "Development of customised electronic systems",
+        "category": "product"
+      },
+      {
+        "name": "SoM Carrier Boards",
+        "description": "Development and production of system-on-module carrier boards",
+        "category": "product"
+      },
+      {
+        "name": "Smart Panels",
+        "description": "Development and production of smart panels with ctrlX technology",
+        "category": "product"
+      },
+      {
+        "name": "Web Panels",
+        "description": "Development and production of web-based control panels",
+        "category": "product"
+      },
+      {
+        "name": "Universal Controller",
+        "description": "Development and production of universal control systems",
+        "category": "product"
+      },
+      {
+        "name": "Compact-IO",
+        "description": "Development and production of compact input/output systems",
+        "category": "product"
+      },
+      {
+        "name": "IoT-Gateways & Cloud",
+        "description": "Development and implementation of IoT gateways and cloud solutions",
+        "category": "service"
+      },
+      {
+        "name": "Embedded KI",
+        "description": "Development and implementation of embedded artificial intelligence solutions",
+        "category": "service"
+      },
+      {
+        "name": "Update Tool",
+        "description": "Development and production of software update tools",
+        "category": "product"
+      },
+      {
+        "name": "Mechanisches Design",
+        "description": "Mechanical design services for electronic systems",
+        "category": "service"
+      },
+      {
+        "name": "Testengineering",
+        "description": "Testing and validation services for electronic systems",
+        "category": "service"
+      },
+      {
+        "name": "Supply Chain Management",
+        "description": "Supply chain management services for electronic systems",
+        "category": "service"
+      },
+      {
+        "name": "Produktion & Lean Management",
+        "description": "Production and lean management services for electronic systems",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industrial automation",
+        "description": "Companies in the industrial automation sector"
+      },
+      {
+        "segment": "Medical technology",
+        "description": "Companies in the medical technology sector"
+      },
+      {
+        "segment": "Electronics manufacturing",
+        "description": "Companies in the electronics manufacturing sector"
+      }
+    ],
+    "technologies": [
+      "ctrlX",
+      "ARM",
+      "EPAM",
+      "Cloud",
+      "IoT",
+      "Embedded KI",
+      "SOM",
+      "Compact-IO"
+    ],
+    "certifications": [
+      "ISO 13485"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Electronic Engineering",
+      "Manufacturing Services",
+      "Medical Electronics",
+      "Controls & Displays",
+      "EEMS",
+      "Industrial Automation",
+      "Mechanical Design",
+      "Testengineering",
+      "Supply Chain Management"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 11656
+}

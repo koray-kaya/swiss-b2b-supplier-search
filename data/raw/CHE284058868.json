@@ -1,0 +1,217 @@
+{
+  "uid": "CHE-284.058.868",
+  "website": "https://www.boellepartner.ch/",
+  "company": {
+    "uid": "CHE-284.058.868",
+    "name": "BÖLLE & PARTNER AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Martinsbruggstrasse 65",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb einer Elektroplanungsunternehmung für die Projektierung, Ausführungsplanung und das Projektmanagement von Stark- und Schwachstromanlagen sowie Sicherheitsanlagen und Gebäudeautomationsanlagen in der Gebäudetechnik sowie Beratungen, Energiekonzepte und Situationsanalysen im Bereich von Elektroanlagen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmungen beteiligen, im In- und Ausland Lizenzen, Patente und andere materiellen Werte sowie Grundeigentum erwerben, halten, veräussern und verwalten sowie Finanzgeschäfte aller Art tätigen, Darlehen gewähren und Kredite aufnehmen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.boellepartner.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Elektroplanung",
+        "description": "Comprehensive electrical planning for buildings and facilities",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Consulting services for electrical and safety-related issues",
+        "category": "service"
+      },
+      {
+        "name": "Notstromversorgungen",
+        "description": "Emergency power supply systems",
+        "category": "product"
+      },
+      {
+        "name": "Beleuchtungstechnik",
+        "description": "Lighting technology solutions",
+        "category": "product"
+      },
+      {
+        "name": "Informations- und Kommunikationstechnik",
+        "description": "Information and communication technology solutions",
+        "category": "product"
+      },
+      {
+        "name": "Sicherheitstechnik",
+        "description": "Security technology solutions",
+        "category": "product"
+      },
+      {
+        "name": "Erarbeitung von Budgetzahlen",
+        "description": "Budget planning and analysis",
+        "category": "service"
+      },
+      {
+        "name": "Analysen Energieverbrauch und Vorschläge zur Energieoptimierung",
+        "description": "Energy consumption analysis and optimization suggestions",
+        "category": "service"
+      },
+      {
+        "name": "Beratung für Notstromkonzepte",
+        "description": "Consulting services for emergency power concepts",
+        "category": "service"
+      },
+      {
+        "name": "Planung und Durchführung von integralen Tests",
+        "description": "Planning and execution of integral tests",
+        "category": "service"
+      },
+      {
+        "name": "Expertisen",
+        "description": "Expert opinions and consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Machbarkeitsstudie und Konzepte",
+        "description": "Feasibility studies and concept development",
+        "category": "service"
+      },
+      {
+        "name": "Kostenanalysen und Kostenschätzungen",
+        "description": "Cost analysis and estimation services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gesundheit, Medizin und Freizeit",
+        "description": "Health, medicine, and leisure industry"
+      },
+      {
+        "segment": "Bildung",
+        "description": "Education sector"
+      },
+      {
+        "segment": "Detailhandel",
+        "description": "Retail industry"
+      },
+      {
+        "segment": "Sakrale Bauten",
+        "description": "Sacred buildings and institutions"
+      },
+      {
+        "segment": "Industrie / Gewerbe",
+        "description": "Industrial and commercial sector"
+      },
+      {
+        "segment": "Besondere Anlagen",
+        "description": "Specialized facilities and equipment"
+      },
+      {
+        "segment": "Energieversorgung",
+        "description": "Energy supply and distribution"
+      },
+      {
+        "segment": "Hotellerie / Wohnen",
+        "description": "Hospitality and residential sector"
+      },
+      {
+        "segment": "Dienstleistung / Verwaltung",
+        "description": "Service and administration sector"
+      }
+    ],
+    "technologies": [
+      "Elektroinstallation",
+      "Steuerungstechnik",
+      "Beleuchtungstechnik",
+      "Informationstechnik",
+      "Kommunikationstechnik",
+      "Sicherheitstechnik"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Elektroplanung",
+      "Beratung",
+      "Notstromversorgungen",
+      "Beleuchtungstechnik",
+      "Informationstechnik",
+      "Kommunikationstechnik",
+      "Sicherheitstechnik",
+      "Energieversorgung",
+      "Elektroinstallation",
+      "Steuerungstechnik"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "SRF – Schweizer Radio und Fernsehen",
+        "context": "customer"
+      },
+      {
+        "name": "Pfizer AG Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Stadt St. Gallen – Hochbauamt",
+        "context": "customer"
+      },
+      {
+        "name": "Evangelische Kirchgemeinde St. Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Altersheim Sömmerli St. Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Schulanlage Gringel Appenzell",
+        "context": "customer"
+      },
+      {
+        "name": "Stadt Gossau – Sanierung Schulanlage Haldenbüel",
+        "context": "customer"
+      },
+      {
+        "name": "Landwirtschaftsschule Salez SG",
+        "context": "customer"
+      },
+      {
+        "name": "Kantonsspital St. Gallen – Spital Rorschach",
+        "context": "customer"
+      },
+      {
+        "name": "Klinik am Rosenberg Heiden",
+        "context": "customer"
+      },
+      {
+        "name": "Genossenschaft Migros Ostschweiz",
+        "context": "customer"
+      },
+      {
+        "name": "WIPAG St. Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Valida",
+        "context": "customer"
+      },
+      {
+        "name": "Hotel Heiden",
+        "context": "customer"
+      },
+      {
+        "name": "MFH Engelburg",
+        "context": "customer"
+      },
+      {
+        "name": "Stadt Zürich – Immobilien",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 15,
+  "content_chars": 7713
+}

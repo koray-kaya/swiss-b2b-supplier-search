@@ -1,0 +1,136 @@
+{
+  "uid": "CHE-104.904.869",
+  "website": "https://gastro-conform.ch/",
+  "company": {
+    "uid": "CHE-104.904.869",
+    "name": "gastro-conform GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Zürcherstrasse 293",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Planung, Entwicklung, Ausführung und Vermittlung von sowie Handel mit Einrichtungen für den Innenausbau von gastronomischen Anlagen, Erbringung von technischen, kommerziellen und finanziellen Dienstleistungen, welche sich aus den vorerwähnten Aktivitäten der Gesellschaft ergeben können. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen beteiligen sowie Liegenschaften erwerben.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://gastro-conform.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Bar-Anlagen",
+        "description": "Gastro-Conform offers bar planning and construction services for gastronomy businesses.",
+        "category": "product"
+      },
+      {
+        "name": "Grossküchen",
+        "description": "The company provides conceptual planning for large kitchens to ensure efficient workflow and functionality.",
+        "category": "product"
+      },
+      {
+        "name": "Buffet-Anlagen",
+        "description": "Gastro-Conform designs and builds buffets that are both visually appealing and practical.",
+        "category": "product"
+      },
+      {
+        "name": "Take-Away",
+        "description": "The company offers planning and construction services for take-away establishments.",
+        "category": "product"
+      },
+      {
+        "name": "Café-Patisserie",
+        "description": "Gastro-Conform helps create unique and charming café and patisserie concepts.",
+        "category": "product"
+      },
+      {
+        "name": "Kühlzellen",
+        "description": "The company provides customized cooling cells for various industries, covering a wide range of temperature requirements.",
+        "category": "product"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Gastro-Conform offers construction management services to ensure smooth project realization.",
+        "category": "service"
+      },
+      {
+        "name": "Planung von Betrieben und Küchen",
+        "description": "The company provides planning services for businesses and kitchens, including concept development and implementation.",
+        "category": "service"
+      },
+      {
+        "name": "Sonderplanungen",
+        "description": "Gastro-Conform offers special planning services, including functional optimization of room programs and detailed planning for restaurants and kitchens.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gastronomy businesses",
+        "description": "Restaurants, bars, cafes, and other food service establishments"
+      },
+      {
+        "segment": "Hotels",
+        "description": "Hotel industry, including kitchen and bar planning"
+      },
+      {
+        "segment": "Food retailers",
+        "description": "Supermarkets, take-away establishments, and other food retailers"
+      }
+    ],
+    "technologies": [
+      "CAD planning",
+      "3D technology"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gastronomy planning",
+      "Kitchen design",
+      "Bar construction",
+      "Buffet planning",
+      "Take-away solutions",
+      "Café and patisserie concepts",
+      "Cooling cells",
+      "Construction management",
+      "Business planning"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Institut Am Rosenberg, St. Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Café Uetli AG",
+        "context": "customer"
+      },
+      {
+        "name": "Hotel Rotes Kreuz",
+        "context": "customer"
+      },
+      {
+        "name": "New Point Witikon",
+        "context": "customer"
+      },
+      {
+        "name": "Restaurant Cameleon",
+        "context": "customer"
+      },
+      {
+        "name": "Bistro Take-Away in Zug",
+        "context": "customer"
+      },
+      {
+        "name": "City Beck AG",
+        "context": "customer"
+      },
+      {
+        "name": "Mesut Shisha Bar, Dübendorf",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 15,
+  "content_chars": 6631
+}

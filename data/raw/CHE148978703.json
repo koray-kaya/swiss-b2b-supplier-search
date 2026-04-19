@@ -1,0 +1,125 @@
+{
+  "uid": "CHE-148.978.703",
+  "website": "https://www.eastsidestgallen.ch/",
+  "company": {
+    "uid": "CHE-148.978.703",
+    "name": "Eastside St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Langgasse 151",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Erwerb, Verkauf, Betrieb, die Pacht, Miete, Verpachtung und Vermietung von Hotelliegenschaften, Hotels, Restaurants und weiteren Nebenbetrieben sowie das Erbringen damit verbundener Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.eastsidestgallen.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Salate",
+        "description": "Various salads served with a choice of salad sauce",
+        "category": "product"
+      },
+      {
+        "name": "Vorspeise",
+        "description": "Appetizers such as Vegi Pattys and Vegi Rolls",
+        "category": "product"
+      },
+      {
+        "name": "Piccata",
+        "description": "Breaded and fried cutlets made with pork or chicken",
+        "category": "product"
+      },
+      {
+        "name": "Cordon Bleus",
+        "description": "Stuffed meat dishes with fillings such as Appenzeller cheese",
+        "category": "product"
+      },
+      {
+        "name": "Gerichte mit Fleisch",
+        "description": "Meat dishes such as Lamm Rolls and paniertes Poulet Schnitzel",
+        "category": "product"
+      },
+      {
+        "name": "Vegetarische, indische Gerichte",
+        "description": "Vegetarian Indian dishes such as Channa Masala and Paneer Tikka Masala",
+        "category": "product"
+      },
+      {
+        "name": "Indische Gerichte mit Poulet",
+        "description": "Indian chicken dishes such as Chicken Tikka Masala and Chicken Goa",
+        "category": "product"
+      },
+      {
+        "name": "Indische Gerichte mit Fisch",
+        "description": "Indian fish dishes such as Schrimps Tikka Masala",
+        "category": "product"
+      },
+      {
+        "name": "Desserts",
+        "description": "Sweet dishes such as Mousse au Chocolat and Gulab Jamun",
+        "category": "product"
+      },
+      {
+        "name": "Alkoholfreie Getränke",
+        "description": "Soft drinks such as Coca-Cola and Fanta",
+        "category": "product"
+      },
+      {
+        "name": "Alkoholische Getränke",
+        "description": "Alcoholic beverages such as Sommersby and Erdinger",
+        "category": "product"
+      },
+      {
+        "name": "Lieferdienst",
+        "description": "Food delivery service",
+        "category": "service"
+      },
+      {
+        "name": "Abholung",
+        "description": "Food pickup service",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "People ordering food for personal consumption"
+      },
+      {
+        "segment": "Families",
+        "description": "Families ordering food for home consumption"
+      },
+      {
+        "segment": "Foodies",
+        "description": "People interested in trying new and exotic foods"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Restaurant",
+      "Food delivery",
+      "Indian cuisine",
+      "Swiss cuisine",
+      "Takeaway",
+      "Food pickup",
+      "Alcoholic beverages",
+      "Soft drinks",
+      "Desserts"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "JUST EAT",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 12142
+}

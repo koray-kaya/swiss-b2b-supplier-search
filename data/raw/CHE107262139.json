@@ -1,0 +1,118 @@
+{
+  "uid": "CHE-107.262.139",
+  "website": "https://www.autobaumgartner.ch/",
+  "company": {
+    "uid": "CHE-107.262.139",
+    "name": "Baumgartner Martinsbrugg-Garage AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Martinsbruggstrasse 107",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den An- und Verkauf von Automobilen und den Betrieb einer Automobil-Garage mit Reparaturwerkstätte, das Erbringen der damit zusammenhängenden Beratungen und Dienstleistungen sowie den Handel mit Waren aller Art. Die Gesellschaft kann alle Geschäfte tätigen, die irgendwie mit ihrem Gegenstand und Zweck in Zusammenhang stehen oder die geeignet sind, diesen Gegenstand und Zweck zu fördern. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.autobaumgartner.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Mazda Neuwagen",
+        "description": "Verkauf von neuen Mazda-Fahrzeugen",
+        "category": "product"
+      },
+      {
+        "name": "Gebrauchtwagen",
+        "description": "Verkauf von gebrauchten Fahrzeugen aller Marken",
+        "category": "product"
+      },
+      {
+        "name": "Mazda Ersatzteillager",
+        "description": "Verkauf von Ersatzteilen für Mazda-Fahrzeuge",
+        "category": "product"
+      },
+      {
+        "name": "Pneudiscount",
+        "description": "Verkauf von Reifen zu günstigen Preisen",
+        "category": "product"
+      },
+      {
+        "name": "Mazda-Boutique",
+        "description": "Verkauf von Mazda-Zubehör und Accessoires",
+        "category": "product"
+      },
+      {
+        "name": "Werkstatt",
+        "description": "Fahrzeugreparaturen und -wartungen",
+        "category": "service"
+      },
+      {
+        "name": "Fahrzeug-Checks",
+        "description": "Regelmäßige Fahrzeug-Checks für Mazda-Fahrzeuge",
+        "category": "service"
+      },
+      {
+        "name": "Tuning",
+        "description": "Individuelle Fahrzeuganpassungen",
+        "category": "service"
+      },
+      {
+        "name": "Garantieverlängerung",
+        "description": "Verlängerung der Herstellergarantie für Mazda-Fahrzeuge",
+        "category": "service"
+      },
+      {
+        "name": "Ersatzwagen",
+        "description": "Vermietung von Ersatzfahrzeugen während der Reparatur",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatkunden",
+        "description": "Einzelkäufer von Neuwagen und Gebrauchtwagen"
+      },
+      {
+        "segment": "Firmenkunden",
+        "description": "Unternehmen, die Fahrzeuge für ihre Mitarbeiter oder Flotten benötigen"
+      }
+    ],
+    "technologies": [
+      "Mazda-Diagnosegeräte",
+      "Reifenwechsel-Anlagen",
+      "Fahrzeuglackier-Anlagen"
+    ],
+    "certifications": [
+      "Mazda-Vertragspartner",
+      "ISO 9001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Mazda",
+      "Neuwagen",
+      "Gebrauchtwagen",
+      "Werkstatt",
+      "Fahrzeugreparatur",
+      "Tuning",
+      "Garantieverlängerung",
+      "Ersatzwagen",
+      "Pneudiscount",
+      "Mazda-Boutique"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Mazda",
+        "context": "Hersteller von Fahrzeugen, die von Baumgartner Martinsbrugg Garage AG verkauft werden"
+      },
+      {
+        "name": "Google",
+        "context": "Anbieter von Analyse-Tools für die Website von Baumgartner Martinsbrugg Garage AG"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 12016
+}

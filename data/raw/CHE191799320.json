@@ -1,0 +1,105 @@
+{
+  "uid": "CHE-191.799.320",
+  "website": "https://augenarztpraxis-abraham.ch",
+  "company": {
+    "uid": "CHE-191.799.320",
+    "name": "Augenarztpraxis Rolf Abraham AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 150",
+    "address_city": "St. Gallen",
+    "address_zip": "9006",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Arztpraxis für Augenheilkunde. Die Gesellschaft kann alle Geschäfte tätigen und Massnahmen ergreifen, die geeignet sind, den Gesellschaftszweck direkt oder indirekt zu fördern, wie beispielsweise im In- und Ausland Unternehmungen aller Art, Grundstücke und Immaterialgüterrechte erwerben, verwalten, nutzen, belasten und veräussern sowie Zweigniederlassungen und Tochtergesellschaften errichten. Die Gesellschaft kann Dritten oder Gesellschaften, an denen sie direkt oder indirekt beteiligt ist, sowie direkten oder indirekten Aktionären oder Gesellschaften, an denen solche direkt oder indirekt beteiligt sind, direkte oder indirekte Finanzierungen gewähren, sei es mittels Darlehen oder anderen Finanzierungen, einschliesslich im Rahmen von Cash Pooling Vereinbarungen, ob gegen Entgelt oder nicht. Die Gesellschaft kann für ihre eigenen Verbindlichkeiten oder die Verbindlichkeiten der vorgenannten Gesellschaften oder Personen Sicherheiten jeglicher Art bestellen, einschliesslich mittels Pfandrechten, Abtretungen, fiduziarischen Übereignungen oder Garantien jeglicher Art, ob gegen Entgelt oder nicht. Die Gesellschaft kann solche Finanzierungen gewähren oder Sicherheiten bestellen, auch wenn diese im ausschliesslichen Interesse von Dritten oder Gesellschaften, an denen sie direkt oder indirekt beteiligt ist, oder von direkten oder indirekten Aktionären oder Gesellschaften, an denen solche direkt oder indirekt beteiligt sind, liegen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://augenarztpraxis-abraham.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Augenärztliche Untersuchung",
+        "description": "Umfasst die Untersuchung und Diagnose von Augenerkrankungen",
+        "category": "service"
+      },
+      {
+        "name": "Behandlung von Augenerkrankungen",
+        "description": "Umfasst die Behandlung von Augenerkrankungen wie Glaukom, Grauer Star und Netzhauterkrankungen",
+        "category": "service"
+      },
+      {
+        "name": "Operationen",
+        "description": "Umfasst operative Eingriffe wie die Entfernung der getrübten Linse und den Ersatz durch eine Kunstlinse",
+        "category": "service"
+      },
+      {
+        "name": "Vorsorgeuntersuchungen",
+        "description": "Umfasst regelmäßige Untersuchungen zur Früherkennung von Augenerkrankungen",
+        "category": "service"
+      },
+      {
+        "name": "Diagnostik",
+        "description": "Umfasst die Verwendung von Techniken wie Tonometrie, Tonografie, Gonioskopie und OCT",
+        "category": "service"
+      },
+      {
+        "name": "Therapieplanung",
+        "description": "Umfasst die Erstellung von individuellen Therapieplänen für Patienten",
+        "category": "service"
+      },
+      {
+        "name": "Verlaufs- und Therapiekontrolle",
+        "description": "Umfasst die regelmäßige Kontrolle des Behandlungsverlaufs und der Therapie",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patienten mit Augenerkrankungen",
+        "description": "Personen, die an Augenerkrankungen leiden oder eine Vorsorgeuntersuchung benötigen"
+      },
+      {
+        "segment": "Ältere Menschen",
+        "description": "Menschen im höheren Lebensalter, die eine höhere Wahrscheinlichkeit haben, an Augenerkrankungen zu leiden"
+      },
+      {
+        "segment": "Kinder und Jugendliche",
+        "description": "Junge Menschen, die eine Vorsorgeuntersuchung oder eine Behandlung für Augenerkrankungen benötigen"
+      }
+    ],
+    "technologies": [
+      "Tonometrie",
+      "Tonografie",
+      "Gonioskopie",
+      "OCT (Optische Coherenz Tomografie)",
+      "Laserscanningverfahren"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Augenheilkunde",
+      "Augenerkrankungen",
+      "Glaukom",
+      "Grauer Star",
+      "Netzhauterkrankungen",
+      "Vorsorgeuntersuchungen",
+      "Operationen",
+      "Diagnostik",
+      "Therapieplanung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Augenärzte St.Gallen - Zentrum Multergasse",
+        "context": "Partner"
+      },
+      {
+        "name": "Augenklinik Kantonsspital St.Gallen",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 11772
+}

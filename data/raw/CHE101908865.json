@@ -1,0 +1,139 @@
+{
+  "uid": "CHE-101.908.865",
+  "website": "https://gysi.swiss",
+  "company": {
+    "uid": "CHE-101.908.865",
+    "name": "Gysi & Partner AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bachstrasse 19",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Erwerb und die Veräusserung von Grundstücken und Liegenschaften. Die Gesellschaft kann sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann Grundstücke und Liegenschaften vermitteln, erstellen und umbauen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://gysi.swiss"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Laserschneiden",
+        "description": "Schneiden von Metallen und anderen Materialien mit Laser-Technologie",
+        "category": "product"
+      },
+      {
+        "name": "Stanzen",
+        "description": "Stanzen von Metallen und anderen Materialien",
+        "category": "product"
+      },
+      {
+        "name": "Weiterbearbeitung",
+        "description": "Weiterverarbeitung von bearbeiteten Materialien",
+        "category": "service"
+      },
+      {
+        "name": "Konstruktions-Schweissen",
+        "description": "Schweissen von Konstruktionen und Baugruppen",
+        "category": "service"
+      },
+      {
+        "name": "Hochpräzisions-Drehen und -Fräsen",
+        "description": "Präzise Dreh- und Fräsarbeiten an Metallen und anderen Materialien",
+        "category": "product"
+      },
+      {
+        "name": "Grossteilbearbeitung",
+        "description": "Bearbeitung von großen Teilen und Baugruppen",
+        "category": "product"
+      },
+      {
+        "name": "Messtechnik und Qualitätssicherung",
+        "description": "Mess- und Prüfdienstleistungen für die Qualitätssicherung",
+        "category": "service"
+      },
+      {
+        "name": "Hochdruck-Wasserstrahlschneiden",
+        "description": "Schneiden von Materialien mit Hochdruck-Wasserstrahlen",
+        "category": "product"
+      },
+      {
+        "name": "Entgraten und Verrunden",
+        "description": "Entgraten und Verrunden von Kanten und Oberflächen",
+        "category": "service"
+      },
+      {
+        "name": "Richtwalzen",
+        "description": "Richtwalzen von Platten und Blechen",
+        "category": "service"
+      },
+      {
+        "name": "Gravieren und Markieren",
+        "description": "Gravieren und Markieren von Oberflächen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Maschinenbau",
+        "description": "Hersteller von Maschinen und Anlagen"
+      },
+      {
+        "segment": "Automobilindustrie",
+        "description": "Hersteller von Fahrzeugen und Fahrzeugteilen"
+      },
+      {
+        "segment": "Luft- und Raumfahrt",
+        "description": "Hersteller von Flugzeugen und Raumfahrzeugen"
+      },
+      {
+        "segment": "Medizintechnik",
+        "description": "Hersteller von Medizinprodukten und -geräten"
+      },
+      {
+        "segment": "Energie- und Umwelttechnik",
+        "description": "Hersteller von Anlagen und Geräten für die Energie- und Umwelttechnik"
+      }
+    ],
+    "technologies": [
+      "CNC-Drehen",
+      "CNC-Fräsen",
+      "Laser-Schneiden",
+      "Stanzen",
+      "Wasserstrahlschneiden",
+      "Schweissen",
+      "3D-Drucken",
+      "Gravieren",
+      "Markieren"
+    ],
+    "certifications": [
+      "EN 15085-2:CL1",
+      "EN 1090-1",
+      "EN 1090-2",
+      "EN 1090-3"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Laserschneiden",
+      "Stanzen",
+      "Weiterbearbeitung",
+      "Konstruktions-Schweissen",
+      "Hochpräzisions-Drehen",
+      "Hochpräzisions-Fräsen",
+      "Grossteilbearbeitung",
+      "Messtechnik",
+      "Qualitätssicherung",
+      "Hochdruck-Wasserstrahlschneiden"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "PLANZER",
+        "context": "Logistik-Partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 10,
+  "content_chars": 11645
+}

@@ -1,0 +1,116 @@
+{
+  "uid": "CHE-107.045.872",
+  "website": "https://www.gerevini.ch",
+  "company": {
+    "uid": "CHE-107.045.872",
+    "name": "Puratos AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bodenackerstrasse 67",
+    "address_city": "Dulliken",
+    "address_zip": "4657",
+    "address_canton": "SO",
+    "registration_date": null,
+    "purpose": "Herstellung von Halbfabrikaten für Bäckereien und Konditoreien sowie von Nahrungsmitteln aller Art und Handel mit solchen Produkten, Erwerb, Verwaltung und Veräusserung sowie Finanzierung von Beteiligungen an Unternehmen im In- und Ausland. Kann Immobilien erwerben, veräussern, belasten und verwalten, ferner Dienstleistungen im Zusammenhang mit Handels- und Finanzgeschäften bereitstellen, Handel mit Waren aller Art betreiben, Wertschriften und Schutzrechte aller Art erwerben, verwalten und veräussern sowie Treuhandgeschäfte und damit zusammenhängende Dienstleistungen tätigen.",
+    "capital": 151000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.gerevini.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Tragwerksplanung",
+        "description": "Planung von Tragwerken für Hochbauten aller Art",
+        "category": "product"
+      },
+      {
+        "name": "Bauphysik",
+        "description": "Beratung und Planung aller Fragen zu Wärme-, Schall- und Feuchteschutz",
+        "category": "product"
+      },
+      {
+        "name": "Akustik",
+        "description": "Raumakustik und industrielle Raumakustik",
+        "category": "product"
+      },
+      {
+        "name": "Gutachten",
+        "description": "Bauschadensanalyse und Messungen in den Bereichen des Tragwerkes und der Bauphysik",
+        "category": "service"
+      },
+      {
+        "name": "Bauschadensanalyse und -sanierung",
+        "description": "Untersuchung und Beurteilung von Schimmelpilzbildung und Tauwasserschäden",
+        "category": "service"
+      },
+      {
+        "name": "Akustische Messungen",
+        "description": "Luftschallmessungen, Trittschallmessungen und Raumakustische Messungen",
+        "category": "service"
+      },
+      {
+        "name": "Bauphysikalische Messungen",
+        "description": "Temperatur- und Feuchtemessungen, Thermographieaufnahmen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Architekten",
+        "description": "Planung und Beratung für Architekten"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Planung und Beratung für Bauherren"
+      },
+      {
+        "segment": "Ingenieurbüros",
+        "description": "Zusammenarbeit mit Ingenieurbüros"
+      }
+    ],
+    "technologies": [
+      "Tragwerksplanung",
+      "Bauphysik",
+      "Akustik",
+      "Minergie",
+      "Passivhauskonzepte"
+    ],
+    "certifications": [
+      "SIA",
+      "Minergie",
+      "Passivhaus"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Tragwerksplanung",
+      "Bauphysik",
+      "Akustik",
+      "Minergie",
+      "Passivhaus",
+      "Ingenieurbüro",
+      "Architekten",
+      "Bauherren"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Ruch und Partner Architekten AG",
+        "context": "partner"
+      },
+      {
+        "name": "Just International AG",
+        "context": "customer"
+      },
+      {
+        "name": "IBG Engineering AG",
+        "context": "partner"
+      },
+      {
+        "name": "RhV Elektronik AG",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 47,
+  "content_chars": 12145
+}

@@ -1,0 +1,156 @@
+{
+  "uid": "CHE-143.723.455",
+  "website": "https://www.cinematicforest.ch",
+  "company": {
+    "uid": "CHE-143.723.455",
+    "name": "Cinematic Forest GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Zürcher Strasse 45",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Beratung, Konzeption, Realisation und Vertrieb von audiovisuellen Projekten, insbesondere in den Bereichen Film, Video, Foto, Musik und digital Marketing. Ausserdem bezweckt die Gesellschaft die Erbringung von Beratungs- und Programmierungsdienstleistungen im Bereich Informatik. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.cinematicforest.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Architektur Videoproduktion",
+        "description": "Erstellung von hochwertigen Videos für Architektur und Innenarchitektur",
+        "category": "service"
+      },
+      {
+        "name": "Imagefilm Produktion",
+        "description": "Erstellung von Imagefilmen für Unternehmen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Werbeproduktion",
+        "description": "Erstellung von Werbevideos und -spots",
+        "category": "service"
+      },
+      {
+        "name": "Musikvideo Produktion",
+        "description": "Erstellung von Musikvideos für Künstler und Bands",
+        "category": "service"
+      },
+      {
+        "name": "Portraitfotografie",
+        "description": "Erstellung von Porträtfotos für Personen und Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Digital Twin Erstellung",
+        "description": "Erstellung von Digital Twins für Unternehmen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Bildwelt Erstellung",
+        "description": "Erstellung von Bildwelten für Unternehmen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Drohnenaufnahmen",
+        "description": "Erstellung von Drohnenaufnahmen für Unternehmen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Tonstudio",
+        "description": "Angebot von Tonstudio-Dienstleistungen für Musik und Video",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Architekturbüros",
+        "description": "Architekturbüros und Planungsbüros"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Unternehmen und Organisationen aus verschiedenen Branchen"
+      },
+      {
+        "segment": "Künstler und Bands",
+        "description": "Künstler und Bands aus der Musikbranche"
+      },
+      {
+        "segment": "NGOs",
+        "description": "Nichtregierungsorganisationen und gemeinnützige Organisationen"
+      },
+      {
+        "segment": "Kliniken und Gesundheitsorganisationen",
+        "description": "Kliniken und Gesundheitsorganisationen"
+      }
+    ],
+    "technologies": [
+      "4K-Aufnahmetechnik",
+      "Drohnen",
+      "Tonstudio-Ausstattung",
+      "Video-Editing-Software",
+      "Color-Grading-Software"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Architektur",
+      "Videoproduktion",
+      "Imagefilm",
+      "Werbeproduktion",
+      "Musikvideo",
+      "Portraitfotografie",
+      "Digital Twin",
+      "Bildwelt",
+      "Drohnenaufnahmen",
+      "Tonstudio"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Netframe Studios",
+        "context": "partner"
+      },
+      {
+        "name": "Skat Foundation",
+        "context": "kunde"
+      },
+      {
+        "name": "Nägele Capaul",
+        "context": "kunde"
+      },
+      {
+        "name": "Kliniken Valens",
+        "context": "kunde"
+      },
+      {
+        "name": "Ferrovac AG",
+        "context": "kunde"
+      },
+      {
+        "name": "Kummler+Matter",
+        "context": "kunde"
+      },
+      {
+        "name": "Nera Technologies",
+        "context": "kunde"
+      },
+      {
+        "name": "STS Sensortechnik",
+        "context": "kunde"
+      },
+      {
+        "name": "Raiffeisen Sirnach",
+        "context": "kunde"
+      },
+      {
+        "name": "Micasa",
+        "context": "kunde"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 35,
+  "content_chars": 6190
+}

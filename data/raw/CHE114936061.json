@@ -1,0 +1,99 @@
+{
+  "uid": "CHE-114.936.061",
+  "website": "https://www.orthopaedie-am-park.ch/",
+  "company": {
+    "uid": "CHE-114.936.061",
+    "name": "Orthopädie am Park Boos GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 19",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb einer Praxis für orthopädische Chirurgie.  Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.orthopaedie-am-park.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Minimalinvasiver Gelenkersatz",
+        "description": "Hüftendoprothesen in gewebeschonender vorderer AMIS-Technik, Knieendoprothesen und Schulterprothesen",
+        "category": "service"
+      },
+      {
+        "name": "Spezielle arthroskopische Gelenkchirurgie",
+        "description": "Stabilisation, Sehnenrekonstruktion, Meniskusnaht, Knorpelregeneration an Schulter und Knie",
+        "category": "service"
+      },
+      {
+        "name": "Fusschirurgie",
+        "description": "Halluxkorrektur, Achillessehnenrekonstruktion",
+        "category": "service"
+      },
+      {
+        "name": "Unfallchirurgische Versorgung",
+        "description": "Behandlung von Unfallverletzungen des Bewegungsapparates",
+        "category": "service"
+      },
+      {
+        "name": "Rheumachirurgie",
+        "description": "Frühsynovektomie",
+        "category": "service"
+      },
+      {
+        "name": "Stosswellentherapie",
+        "description": "Fokussierte ESWT bei Sehnenentzündungen und Knochenbruchheilungsstörungen",
+        "category": "service"
+      },
+      {
+        "name": "Konservative Therapie",
+        "description": "Behandlung von Enthesiopathien und degenerativer Erkrankungen des Bewegungsapparates",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patienten mit Erkrankungen des Bewegungsapparates",
+        "description": "Personen mit orthopädischen Problemen wie Gelenkbeschwerden, Unfallverletzungen oder degenerativen Erkrankungen"
+      },
+      {
+        "segment": "Patienten mit Versicherung",
+        "description": "Personen mit allgemeiner, halbprivater, privater oder UVG-Versicherung"
+      }
+    ],
+    "technologies": [
+      "AMIS-Technik",
+      "Arthroskopie",
+      "ESWT",
+      "PRP"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Orthopädie",
+      "Chirurgie",
+      "Traumatologie",
+      "Gelenkersatz",
+      "Arthroskopie",
+      "Unfallchirurgie",
+      "Rheumachirurgie",
+      "Stosswellentherapie"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Berit Klinik",
+        "context": "Partner"
+      },
+      {
+        "name": "Citymed Verlag Magewski",
+        "context": "Realisator der Website"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 5908
+}

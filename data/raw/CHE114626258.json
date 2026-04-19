@@ -1,0 +1,196 @@
+{
+  "uid": "CHE-114.626.258",
+  "website": "https://arztpraxis.ch",
+  "company": {
+    "uid": "CHE-114.626.258",
+    "name": "Arztpraxis St. Georgen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Demutstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines medizinischen Dienstleistungszentrums; stellt zwecks Optimierung der Qualität und der Kosten der medizinischen Versorgung der Bevölkerung die erforderliche Infrastruktur zu Verfügung und erbringt Dienstleistungen hinsichtlich Diagnostik unter Einsatz der zweckdienlichen technischen Mitteln und Therapien inkl. Medikamentenabgabe und Verwendung angezeigter Behandlungsmethoden sowie Beratung in medizinischen und verwandten Bereichen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://arztpraxis.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Akupunktur",
+        "description": "Medical treatment using acupuncture techniques",
+        "category": "service"
+      },
+      {
+        "name": "Allergologie",
+        "description": "Medical treatment for allergies",
+        "category": "service"
+      },
+      {
+        "name": "Allgemeinmedizin",
+        "description": "General medical practice",
+        "category": "service"
+      },
+      {
+        "name": "Angiologie",
+        "description": "Medical treatment for blood vessel disorders",
+        "category": "service"
+      },
+      {
+        "name": "Augenheilkunde",
+        "description": "Medical treatment for eye disorders",
+        "category": "service"
+      },
+      {
+        "name": "Chirurgie",
+        "description": "Surgical operations",
+        "category": "service"
+      },
+      {
+        "name": "Diabetologie",
+        "description": "Medical treatment for diabetes",
+        "category": "service"
+      },
+      {
+        "name": "Gynäkologie",
+        "description": "Medical treatment for women's health issues",
+        "category": "service"
+      },
+      {
+        "name": "Hautheilkunde",
+        "description": "Medical treatment for skin disorders",
+        "category": "service"
+      },
+      {
+        "name": "Herz-Kreislauf-Medizin",
+        "description": "Medical treatment for heart and circulatory disorders",
+        "category": "service"
+      },
+      {
+        "name": "Homöopathie",
+        "description": "Alternative medical treatment using homeopathy",
+        "category": "service"
+      },
+      {
+        "name": "Kieferorthopädie",
+        "description": "Dental treatment for orthodontic issues",
+        "category": "service"
+      },
+      {
+        "name": "Kinder- und Jugendpsychiatrie",
+        "description": "Medical treatment for children's and adolescents' mental health issues",
+        "category": "service"
+      },
+      {
+        "name": "Krebsbehandlung",
+        "description": "Medical treatment for cancer",
+        "category": "service"
+      },
+      {
+        "name": "Lungenheilkunde",
+        "description": "Medical treatment for lung disorders",
+        "category": "service"
+      },
+      {
+        "name": "Magen-Darm-Erkrankungen",
+        "description": "Medical treatment for stomach and intestinal disorders",
+        "category": "service"
+      },
+      {
+        "name": "Neurologie",
+        "description": "Medical treatment for nervous system disorders",
+        "category": "service"
+      },
+      {
+        "name": "Ohrenheilkunde",
+        "description": "Medical treatment for ear disorders",
+        "category": "service"
+      },
+      {
+        "name": "Orthopädie",
+        "description": "Medical treatment for musculoskeletal disorders",
+        "category": "service"
+      },
+      {
+        "name": "Psychiatrie",
+        "description": "Medical treatment for mental health issues",
+        "category": "service"
+      },
+      {
+        "name": "Reisemedizin",
+        "description": "Medical treatment for travel-related health issues",
+        "category": "service"
+      },
+      {
+        "name": "Rheumatologie",
+        "description": "Medical treatment for rheumatic disorders",
+        "category": "service"
+      },
+      {
+        "name": "Schönheitschirurgie",
+        "description": "Cosmetic surgery",
+        "category": "service"
+      },
+      {
+        "name": "Urologie",
+        "description": "Medical treatment for urinary tract disorders",
+        "category": "service"
+      },
+      {
+        "name": "Zahnheilkunde",
+        "description": "Dental treatment",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private patients",
+        "description": "Individuals seeking medical treatment"
+      },
+      {
+        "segment": "Health insurance companies",
+        "description": "Organizations providing health insurance coverage"
+      },
+      {
+        "segment": "Hospitals and clinics",
+        "description": "Medical institutions seeking specialized treatment services"
+      }
+    ],
+    "technologies": [
+      "Electronic health records (EHRs)",
+      "Telemedicine platforms",
+      "Medical imaging technologies (e.g. MRI, CT scans)"
+    ],
+    "certifications": [
+      "ISO 9001:2015 (quality management)",
+      "ISO 14001:2015 (environmental management)"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Medizin",
+      "Gesundheit",
+      "Krankenversicherung",
+      "Ärzte",
+      "Kliniken",
+      "Spitäler",
+      "Schweiz",
+      "Healthcare",
+      "Medical treatment",
+      "Insurance",
+      "Physicians",
+      "Hospitals",
+      "Switzerland"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "doktor.ch",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 5109
+}

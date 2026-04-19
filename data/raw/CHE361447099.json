@@ -1,0 +1,113 @@
+{
+  "uid": "CHE-361.447.099",
+  "website": "https://www.back2health.net",
+  "company": {
+    "uid": "CHE-361.447.099",
+    "name": "Back2Health GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rosenbergstrasse 50",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich muskuloskelettaler Rehabilitation sowie das Anbieten von Online-Kursen zu diesem Thema. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.back2health.net"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Chiropractic Care",
+        "description": "Gentle, focused chiropractic care for overall wellness and peak performance",
+        "category": "service"
+      },
+      {
+        "name": "Sports Chiropractic",
+        "description": "Care to optimize performance and speed recovery for athletes of all levels",
+        "category": "service"
+      },
+      {
+        "name": "Spinal Decompression Therapy",
+        "description": "Non-invasive treatment for spinal conditions, including cervical disc problems and lumbar disc issues",
+        "category": "service"
+      },
+      {
+        "name": "Extra Corporal Magneto Transduction Therapy (EMTT)",
+        "description": "Innovative treatment to stimulate the body's natural healing processes",
+        "category": "service"
+      },
+      {
+        "name": "Shockwave Therapy",
+        "description": "Treatment to stimulate the body's natural healing processes, effective for conditions like tendinitis and plantar fasciitis",
+        "category": "service"
+      },
+      {
+        "name": "Pregnancy Chiropractic",
+        "description": "Care to manage and prevent discomfort during pregnancy, from conception to postpartum",
+        "category": "service"
+      },
+      {
+        "name": "Pediatric Chiropractic",
+        "description": "Care to help children grow and develop without interference to their nervous system",
+        "category": "service"
+      },
+      {
+        "name": "Wellness Care",
+        "description": "Care to maintain overall wellness and prevent future health issues",
+        "category": "service"
+      },
+      {
+        "name": "Metabolic Health",
+        "description": "Care to support weight loss and metabolic health goals",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Expectant mothers",
+        "description": "Women in all stages of pregnancy, from conception to postpartum"
+      },
+      {
+        "segment": "Athletes",
+        "description": "Athletes of all levels, from little league players to professionals"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children, including infants and adolescents"
+      },
+      {
+        "segment": "Individuals with spinal conditions",
+        "description": "People suffering from spinal conditions, including cervical disc problems and lumbar disc issues"
+      },
+      {
+        "segment": "Individuals seeking wellness care",
+        "description": "People looking to maintain overall wellness and prevent future health issues"
+      }
+    ],
+    "technologies": [
+      "Spinal Decompression Therapy",
+      "Extra Corporal Magneto Transduction Therapy (EMTT)",
+      "Shockwave Therapy",
+      "Chiropractic adjustments"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "chiropractic care",
+      "sports chiropractic",
+      "spinal decompression",
+      "pregnancy chiropractic",
+      "pediatric chiropractic",
+      "wellness care",
+      "metabolic health",
+      "EMTT",
+      "Shockwave Therapy"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 19,
+  "content_chars": 12123
+}

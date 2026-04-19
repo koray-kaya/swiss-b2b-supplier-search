@@ -1,0 +1,102 @@
+{
+  "uid": "CHE-114.012.435",
+  "website": "https://altor.ch/",
+  "company": {
+    "uid": "CHE-114.012.435",
+    "name": "ALTOR Vermögensverwaltung AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "St. Leonhard-Strasse 12",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt im Sinne von Art. 17 Abs. 1 des Bundesgesetzes über die Finanzinstitute den Betrieb eines Vermögensverwalters. Zu ihrem Geschäftskreis gehört insbesondere die Vermögensverwaltung und die Anlageberatung sowie alle damit zusammenhängenden Dienstleistungen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten und sich an gleichartigen oder verwandten Unternehmungen beteiligen, solche erwerben oder errichten. Sie kann alle kommerziellen, finanziellen oder anderen Transaktionen tätigen, welche mit dem Gesellschaftszweck im Zusammenhang stehen. Dies gilt insbesondere auch für die Gewährung von Darlehen, Krediten und Sicherheiten zugunsten von nahe stehenden Gesellschaften oder Aktionären im gesetzlich zulässigen Rahmen. Sie kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://altor.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Vermögensverwaltung",
+        "description": "Langfristige Vermögensverwaltung und -beratung für private und institutionelle Kunden",
+        "category": "service"
+      },
+      {
+        "name": "Anlageberatung",
+        "description": "Individuelle Anlagestrategie und -beratung für Kunden",
+        "category": "service"
+      },
+      {
+        "name": "Depotbanken",
+        "description": "Angebot von sieben Banken als Depotstelle für Kundenvermögen",
+        "category": "product"
+      },
+      {
+        "name": "Finanzberatung",
+        "description": "Persönliche und individuelle Finanzberatung für Kunden",
+        "category": "service"
+      },
+      {
+        "name": "Portfoliomanagement",
+        "description": "Aktive Verwaltung von Kundenportfolios",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Kunden",
+        "description": "Individuelle Vermögensverwaltung und -beratung für private Kunden"
+      },
+      {
+        "segment": "Institutionelle Kunden",
+        "description": "Vermögensverwaltung und -beratung für institutionelle Kunden wie Stiftungen und Unternehmen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [
+      "FINMA-Lizenz",
+      "FINcontrol Suisse AG"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Vermögensverwaltung",
+      "Anlageberatung",
+      "Finanzberatung",
+      "Depotbanken",
+      "Portfoliomanagement",
+      "Private Banking",
+      "Institutionelle Kunden"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "UBS AG",
+        "context": "partner"
+      },
+      {
+        "name": "Wegelin & Co.",
+        "context": "partner"
+      },
+      {
+        "name": "Notenstein La Roche Privatbank",
+        "context": "partner"
+      },
+      {
+        "name": "Credit Suisse",
+        "context": "partner"
+      },
+      {
+        "name": "FINcontrol Suisse AG",
+        "context": "regulator"
+      },
+      {
+        "name": "Ombud Finanzen Schweiz (OFS)",
+        "context": "ombudsman"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 9647
+}

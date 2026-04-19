@@ -1,0 +1,194 @@
+{
+  "uid": "CHE-450.508.981",
+  "website": "https://bewehrungstechnik.ch",
+  "company": {
+    "uid": "CHE-450.508.981",
+    "name": "Debrunner Bewehrungstechnik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Raiffeisenplatz 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist die Entwicklung, Beratung, Produktion und der Verkauf von Bewehrungstechnikprodukten und hochwertigen Bewehrungsstählen. Bewehrungstechnikprodukte sind technische Produkte zur tragfähigen Durchbildung von Stahlbetonbauteilen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen. Die Gesellschaft kann Grundstücke erwerben, übertragen, verwalten und belasten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://bewehrungstechnik.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "ACINOXplus",
+        "description": "Consoles isolantes pour solettes a sbalzo",
+        "category": "product"
+      },
+      {
+        "name": "BARTEC",
+        "description": "Liaisons d’armature par filetage",
+        "category": "product"
+      },
+      {
+        "name": "ACITOP",
+        "description": "Fers de reprise",
+        "category": "product"
+      },
+      {
+        "name": "ACIDORN",
+        "description": "Goujons de reprise de charges transversales",
+        "category": "product"
+      },
+      {
+        "name": "PYRABAR",
+        "description": "Fers de reprise vissables",
+        "category": "product"
+      },
+      {
+        "name": "PYRATOP",
+        "description": "Fers de reprise",
+        "category": "product"
+      },
+      {
+        "name": "PYRAFLEX",
+        "description": "Tôle d’arrêt de bétonnage",
+        "category": "product"
+      },
+      {
+        "name": "PYRAPAN",
+        "description": "Paniers d’arrêt et de bétonnage",
+        "category": "product"
+      },
+      {
+        "name": "B500B et B500C",
+        "description": "Aciers d’armature",
+        "category": "product"
+      },
+      {
+        "name": "Top700",
+        "description": "Acier d’armature à résistance accrue",
+        "category": "product"
+      },
+      {
+        "name": "Top12",
+        "description": "Acier d’armature inoxydable",
+        "category": "product"
+      },
+      {
+        "name": "ACIGRIP 362 / ACIGRIP 462",
+        "description": "Aciers d’armature inoxydables",
+        "category": "product"
+      },
+      {
+        "name": "PREZINC 500",
+        "description": "Acier d’armature galvanisé",
+        "category": "product"
+      },
+      {
+        "name": "MAGEX",
+        "description": "Acier d’armature démagnétisé",
+        "category": "product"
+      },
+      {
+        "name": "Treillis de stock",
+        "description": "Treillis de stock pour béton armé",
+        "category": "product"
+      },
+      {
+        "name": "Treillis spéciaux",
+        "description": "Treillis spéciaux pour béton armé",
+        "category": "product"
+      },
+      {
+        "name": "Paniers de support et accessoires",
+        "description": "Paniers de support et accessoires pour béton armé",
+        "category": "product"
+      },
+      {
+        "name": "forwa 2000",
+        "description": "Systèmes de raccordement pour béton armé",
+        "category": "product"
+      },
+      {
+        "name": "Nexigen B500B",
+        "description": "Acier d’armature de haute qualité",
+        "category": "product"
+      },
+      {
+        "name": "BAMTEC",
+        "description": "Tecnologia d'armatura pour béton armé",
+        "category": "product"
+      },
+      {
+        "name": "anchorX",
+        "description": "Système d’ancrage pour géotechnique",
+        "category": "product"
+      },
+      {
+        "name": "Engineering",
+        "description": "Services d’ingénierie pour béton armé",
+        "category": "service"
+      },
+      {
+        "name": "Instructions de mise en œuvre",
+        "description": "Instructions pour la pose correcte des produits",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Construction",
+        "description": "Entreprises de construction et de génie civil"
+      },
+      {
+        "segment": "Génie civil",
+        "description": "Entreprises de génie civil et de construction"
+      },
+      {
+        "segment": "Industrie",
+        "description": "Entreprises industrielles utilisant des produits en béton armé"
+      },
+      {
+        "segment": "Géotechnique",
+        "description": "Entreprises de géotechnique et de fondation"
+      }
+    ],
+    "technologies": [
+      "CNC",
+      "SAP ERP",
+      "ACILIST",
+      "OCIMA",
+      "CADENAS",
+      "Partcommunity"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "béton armé",
+      "armature",
+      "construction",
+      "génie civil",
+      "géotechnique",
+      "acier d’armature",
+      "liaisons d’armature",
+      "consoles isolantes",
+      "treillis de stock"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Debrunner Koenig",
+        "context": "group_member"
+      },
+      {
+        "name": "Klöckner & Co SE",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11759
+}

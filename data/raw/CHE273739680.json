@@ -1,0 +1,113 @@
+{
+  "uid": "CHE-273.739.680",
+  "website": "https://alldesk.ch/",
+  "company": {
+    "uid": "CHE-273.739.680",
+    "name": "alldesk AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zürcher Strasse 204f",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich der Informations- und Kommunikationstechnologie (ICT) sowie Handel mit Waren aller Art, insbesondere mit Soft- und Hardware. Die Gesellschaft kann Rechte und Patente aller Art erwerben, die von ihr geschaffene oder unterhaltene Infrastruktur Dritten zur Verfügung stellen, Veranstaltungen jeder Art, welche mit ihrem Zweck im Zusammenhang stehen, fördern unterstützen oder selber durchführen, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für verbundene Gesellschaften und Dritte abgeben.",
+    "capital": 120000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://alldesk.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Managed Services",
+        "description": "IT management services for businesses, including network, firewall, server, and workplace management",
+        "category": "service"
+      },
+      {
+        "name": "Microsoft 365 Backup-Service",
+        "description": "Backup and recovery services for Microsoft 365 data",
+        "category": "service"
+      },
+      {
+        "name": "Inbetriebnahme",
+        "description": "Setup and implementation services for IT systems",
+        "category": "service"
+      },
+      {
+        "name": "Wartung und Support",
+        "description": "Maintenance and support services for hardware and software",
+        "category": "service"
+      },
+      {
+        "name": "Consulting",
+        "description": "IT consulting services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Service Desk",
+        "description": "IT service desk support for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Pikett",
+        "description": "On-call IT support services for businesses",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU's",
+        "description": "Small and medium-sized enterprises in Switzerland"
+      },
+      {
+        "segment": "Geschäftspartner",
+        "description": "Business partners and clients"
+      },
+      {
+        "segment": "Kunden",
+        "description": "Customers of alldesk AG"
+      },
+      {
+        "segment": "Lieferanten",
+        "description": "Suppliers and vendors"
+      },
+      {
+        "segment": "Mitarbeiter",
+        "description": "Employees of alldesk AG and its clients"
+      }
+    ],
+    "technologies": [
+      "Microsoft 365",
+      "IT-Systeme",
+      "Netzwerk",
+      "Firewall",
+      "Server",
+      "Workplace",
+      "Backup-Systeme"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "IT-Dienstleistungen",
+      "Managed Services",
+      "Microsoft 365",
+      "Backup-Service",
+      "IT-Beratung",
+      "Service Desk",
+      "Pikett",
+      "Netzwerk",
+      "Firewall",
+      "Server",
+      "Workplace"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Microsoft",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 11771
+}

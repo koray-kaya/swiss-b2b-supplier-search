@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-110.225.506",
+  "website": "https://www.biotta.ch",
+  "company": {
+    "uid": "CHE-110.225.506",
+    "name": "Biotta AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Pflanzbergstrasse 8",
+    "address_city": "Tägerwilen",
+    "address_zip": "8274",
+    "address_canton": "TG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Herstellung und Abfüllung von Getränken und ist im Weiteren in der Lebensmittelindustrie tätig. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und jede Art von Unternehmen erwerben, halten, veräussern oder finanzieren. Die Gesellschaft kann Grundstücke erwerben, halten und veräussern. Die Gesellschaft kann alle kommerziellen Tätigkeiten ausüben, welche direkt oder indirekt mit dem Zweck der Gesellschaft im Zusammenhang stehen, und alle Massnahmen ergreifen, die den Gesellschaftszweck angemessen zu fördern scheinen oder mit diesem im Zusammenhang stehen. Die Gesellschaft kann Dritten oder Gesellschaften, an denen sie direkt oder indirekt beteiligt ist, sowie direkten oder indirekten Aktionären oder Gesellschaften, an denen solche direkt oder indirekt beteiligt sind, direkte oder indirekte Finanzierungen gewähren, sei es mittels Darlehen und/oder anderen Finanzierungen. Die Gesellschaft kann für ihre eigenen Verbindlichkeiten oder die Verbindlichkeiten der vorgenannten Personen Sicherheiten jeglicher Art bestellen, einschliesslich mittels Pfandrechten, Abtretungen, fiduziarischen Übereignungen, Garantien jeglicher Art oder mittels Ausgleichsverpflichtungen, ob gegen Entgelt oder nicht, auch wenn solche Finanzierungen, Sicherheiten oder Garantien im ausschliesslichen Interesse von Dritten oder Gesellschaften, an denen sie direkt oder indirekt beteiligt ist, oder von direkten oder indirekten Aktionären oder Gesellschaften, an denen solche direkt oder indirekt beteiligt sind, liegen.",
+    "capital": 12000000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.biotta.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wellness Week",
+        "description": "A program for a new start, including a juice cleanse and a clean-eating program",
+        "category": "product"
+      },
+      {
+        "name": "Reset Week",
+        "description": "A clean-eating program for a new start",
+        "category": "product"
+      },
+      {
+        "name": "Functional juices",
+        "description": "Juices that provide natural support for the immune system, blood pressure, and cell protection",
+        "category": "product"
+      },
+      {
+        "name": "Organic juices",
+        "description": "Directly pressed juices of the best organic quality",
+        "category": "product"
+      },
+      {
+        "name": "Demeter juices",
+        "description": "Juices made with biodynamic ingredients",
+        "category": "product"
+      },
+      {
+        "name": "Saftkuren",
+        "description": "Juice cures for various health needs",
+        "category": "product"
+      },
+      {
+        "name": "Saftkreationen",
+        "description": "Unique juice creations",
+        "category": "product"
+      },
+      {
+        "name": "Consulting services",
+        "description": "Expert advice on health and nutrition",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Health-conscious individuals",
+        "description": "People looking for natural and organic products to support their health and wellbeing"
+      },
+      {
+        "segment": "Environmentally aware consumers",
+        "description": "People who prioritize sustainability and eco-friendliness in their purchasing decisions"
+      },
+      {
+        "segment": "Foodies",
+        "description": "People who appreciate high-quality and unique food and beverage products"
+      }
+    ],
+    "technologies": [
+      "Direct pressing",
+      "Biodynamic farming",
+      "Organic farming"
+    ],
+    "certifications": [
+      "FSSC 22000",
+      "ISO",
+      "Halal certification",
+      "V-Label"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "organic juices",
+      "biodynamic farming",
+      "health and wellness",
+      "sustainability",
+      "natural products",
+      "food and beverage",
+      "juice cleanse",
+      "clean-eating"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "ORIOR",
+        "context": "group member"
+      },
+      {
+        "name": "TikTok",
+        "context": "partner"
+      },
+      {
+        "name": "Google",
+        "context": "partner"
+      },
+      {
+        "name": "LinkedIn",
+        "context": "partner"
+      },
+      {
+        "name": "Facebook",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 49,
+  "content_chars": 12042
+}

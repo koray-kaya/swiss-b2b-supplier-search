@@ -1,0 +1,147 @@
+{
+  "uid": "CHE-105.920.836",
+  "website": "https://kuster-hager.ch/",
+  "company": {
+    "uid": "CHE-105.920.836",
+    "name": "Kuster + Hager Ingenieurbüro AG St. Gallen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Oberstrasse 222",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Ausführung sämtlicher Ingenieurarbeiten für den allgemeinen Hoch- und Tiefbau, insbesondere für Abwasserreinigungsalagen, Gewässerbau, Erschliessungen sowie Ver- und Entsorgungsanlagen von Siedlungen, allgemeine Bauingenieurarbeiten, Gutachten und Beratungen sowie damit im Zusammenhang stehende Dienstleistungen. Die Gesellschaft kann Ver- und Entsorgungsanlagen für Dritte betreiben, unterhalten oder verwalten, sich an anderen Unternehmen beteiligen, Filialbetriebe eröffnen, Verfahren, Lizenzen und Patente, die mit ihrem Zweck in Verbindung stehen, erwerben, verwerten und veräussern sowie Liegenschaften erwerben und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://kuster-hager.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Abwasserreinigungsanlagen",
+        "description": "Planung und Bau von Abwasserreinigungsanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Architektur",
+        "description": "Planung und Realisierung von Bauvorhaben",
+        "category": "service"
+      },
+      {
+        "name": "Bahnbau",
+        "description": "Planung und Bau von Bahninfrastrukturen",
+        "category": "product"
+      },
+      {
+        "name": "Baumanagement",
+        "description": "Steuerung und Überwachung von Bauvorhaben",
+        "category": "service"
+      },
+      {
+        "name": "Erschliessungsplanung",
+        "description": "Planung von Erschliessungsanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Generalunternehmung",
+        "description": "Übernahme von Gesamtaufträgen für Bauvorhaben",
+        "category": "service"
+      },
+      {
+        "name": "Grundbau und konstruktiver Ingenieurbau",
+        "description": "Planung und Bau von Grundbau- und konstruktiven Ingenieurbauwerken",
+        "category": "product"
+      },
+      {
+        "name": "Gutachten und Expertisen",
+        "description": "Erstellung von Gutachten und Expertisen für Bauvorhaben",
+        "category": "service"
+      },
+      {
+        "name": "Immobilien",
+        "description": "Verwaltung, Beratung und Verkauf von Immobilien",
+        "category": "product"
+      },
+      {
+        "name": "Siedlungsentwässerung",
+        "description": "Planung und Bau von Siedlungsentwässerungsanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Strassenbau",
+        "description": "Planung und Bau von Strassen und Verkehrsanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Tiefbau",
+        "description": "Planung und Bau von Tiefbauerwerken",
+        "category": "product"
+      },
+      {
+        "name": "Wasserversorgung",
+        "description": "Planung und Bau von Wasserversorgungsanlagen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauindustrie",
+        "description": "Bauunternehmen, Architekten, Ingenieure"
+      },
+      {
+        "segment": "Immobilienbranche",
+        "description": "Immobilienbesitzer, -verwalter und -entwickler"
+      },
+      {
+        "segment": "Öffentliche Verwaltung",
+        "description": "Kommunen, Kantone, Bund"
+      }
+    ],
+    "technologies": [
+      "Abwasserreinigungstechnik",
+      "Architektursoftware",
+      "Bauinformationssysteme",
+      "Geoinformationssysteme",
+      "Kläranlagentechnik",
+      "Strassenbautechnik",
+      "Tiefbautechnik",
+      "Wasserversorgungstechnik"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "SIA-Zertifizierung"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Abwasserreinigung",
+      "Architektur",
+      "Bauingenieurwesen",
+      "Generalunternehmung",
+      "Immobilien",
+      "Infrastruktur",
+      "Kläranlagen",
+      "Strassenbau",
+      "Tiefbau",
+      "Wasserversorgung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Nänny + Partner",
+        "context": "partner"
+      },
+      {
+        "name": "Vermoplan",
+        "context": "tochtergesellschaft"
+      },
+      {
+        "name": "WPK Bau",
+        "context": "tochtergesellschaft"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12009
+}

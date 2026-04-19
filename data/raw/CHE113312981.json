@@ -1,0 +1,114 @@
+{
+  "uid": "CHE-113.312.981",
+  "website": "https://arch-gross.ch/",
+  "company": {
+    "uid": "CHE-113.312.981",
+    "name": "Architektur Gross AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Dierauerstrasse 11",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Architekturbüros, Erbringung von Dienstleistungen im Rahmen der Bauherrenberatung sowie Durchführung von Schätzungen und Gutachten von Immobilien. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://arch-gross.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wohnen",
+        "description": "Design and construction of residential buildings",
+        "category": "product"
+      },
+      {
+        "name": "Gewerbe / Sport",
+        "description": "Design and construction of commercial and sports facilities",
+        "category": "product"
+      },
+      {
+        "name": "Kliniken / Arztpraxen",
+        "description": "Design and construction of clinics and medical practices",
+        "category": "product"
+      },
+      {
+        "name": "Umbau / Renovation",
+        "description": "Renovation and refurbishment of existing buildings",
+        "category": "service"
+      },
+      {
+        "name": "Innenausbau / Möbel",
+        "description": "Interior design and furniture construction",
+        "category": "service"
+      },
+      {
+        "name": "Architekturplanung",
+        "description": "Architectural planning and design",
+        "category": "service"
+      },
+      {
+        "name": "Bauüberwachung",
+        "description": "Construction supervision and management",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private homeowners",
+        "description": "Individuals seeking residential design and construction services"
+      },
+      {
+        "segment": "Commercial businesses",
+        "description": "Companies requiring design and construction of commercial facilities"
+      },
+      {
+        "segment": "Medical professionals",
+        "description": "Doctors, clinics, and medical practices needing design and construction services"
+      },
+      {
+        "segment": "Sports organizations",
+        "description": "Sports teams, clubs, and facilities requiring design and construction services"
+      }
+    ],
+    "technologies": [
+      "Computer-aided design (CAD)",
+      "Building information modeling (BIM)",
+      "Energy-efficient building design"
+    ],
+    "certifications": [
+      "Minergie",
+      "SNBS",
+      "ISO 9001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Architektur",
+      "Bauplanung",
+      "Innenausbau",
+      "Renovation",
+      "Energy efficiency",
+      "Sustainable building",
+      "Commercial design",
+      "Residential design"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FC St.Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Paracelsus Klinik",
+        "context": "customer"
+      },
+      {
+        "name": "Kybunpark",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 4881
+}

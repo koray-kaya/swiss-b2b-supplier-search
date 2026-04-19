@@ -1,0 +1,86 @@
+{
+  "uid": "CHE-109.035.258",
+  "website": "https://www.androll.ch/",
+  "company": {
+    "uid": "CHE-109.035.258",
+    "name": "androll consult GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Burgstrasse 87",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Beratung für Sonnenschutz-Systeme, betriebliche Gesundheitsförderung, Balanced Scorecard für Klein- und Mittelunternehmen und Arbeitssicherheit, Planung und Durchführung von Events sowie Handel mit Waren aller Art. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen beteiligen sowie Liegenschaften und Wertschriften erwerben, verwalten und verkaufen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.androll.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Führung",
+        "description": "Schulungen, Kaderworkshops, Coaching und Gesundheitsmanagement für Führungskräfte",
+        "category": "service"
+      },
+      {
+        "name": "Kommunikation",
+        "description": "Gesprächsführung, Krisenkommunikation und Medienarbeit für Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Strategie",
+        "description": "Entwicklung und Umsetzung von Strategien mit Balanced Scorecard und MIS",
+        "category": "service"
+      },
+      {
+        "name": "Coaching",
+        "description": "Individuelles Coaching für Führungskräfte und Mitarbeiter",
+        "category": "service"
+      },
+      {
+        "name": "Schulungen",
+        "description": "Schulungen und Workshops für Führungskräfte und Mitarbeiter",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Mittelstand",
+        "description": "Mittelständische Unternehmen in verschiedenen Branchen"
+      },
+      {
+        "segment": "KMU",
+        "description": "Kleine und mittelständische Unternehmen mit spezifischen Bedürfnissen"
+      },
+      {
+        "segment": "Führungskräfte",
+        "description": "Führungskräfte und Entscheider in Unternehmen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Führung",
+      "Kommunikation",
+      "Strategie",
+      "Coaching",
+      "Schulungen",
+      "Gesundheitsmanagement",
+      "Krisenkommunikation",
+      "Medienarbeit",
+      "Balanced Scorecard",
+      "MIS"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "EXPLORE",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 1057
+}

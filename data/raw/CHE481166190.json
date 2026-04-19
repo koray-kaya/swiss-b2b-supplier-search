@@ -1,0 +1,116 @@
+{
+  "uid": "CHE-481.166.190",
+  "website": "https://neurologieamrosenberg.ch",
+  "company": {
+    "uid": "CHE-481.166.190",
+    "name": "Komplementärmedizin am Rosenberg AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lerchentalstrasse 2a",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von medizinischen Dienstleistungen, insbesondere im Bereich Komplementärmedizin und zur funktionellen und regenerativen Behandlung für Schmerzpatienten unter ärztlicher Verantwortung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://neurologieamrosenberg.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Neurologische Untersuchungen",
+        "description": "Umfasst eine ausführliche Befragung der aktuellen Beschwerden, weiterer oder früherer Erkrankungen und die Erfassung eingenommener Medikamente",
+        "category": "service"
+      },
+      {
+        "name": "Elektroneuromyographie (ENMG)",
+        "description": "Untersucht die Funktionsweise der Nerven, der Muskeln oder der Signalübertragung von Nerv auf Muskel",
+        "category": "service"
+      },
+      {
+        "name": "Evozierte Potentiale (EP)",
+        "description": "Misst die Funktion des Sehnerven und der Sehbahn",
+        "category": "service"
+      },
+      {
+        "name": "Elektroencephalographie (EEG)",
+        "description": "Misst die elektrische Aktivität des Gehirns",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschall der hirnzuführenden Gefässe",
+        "description": "Untersucht die Gefässe, die für die Blutversorgung des Gehirns verantwortlich sind",
+        "category": "service"
+      },
+      {
+        "name": "Nerven- und Muskelultraschall",
+        "description": "Untersucht Nerven und Muskeln an Armen, Beinen und dem Hals",
+        "category": "service"
+      },
+      {
+        "name": "Botulinumtoxin-Behandlung",
+        "description": "Blockiert die Signalübertragung von Nerven auf Muskeln",
+        "category": "service"
+      },
+      {
+        "name": "Tiefe Hirnstimulation (DBS)",
+        "description": "Wird angewendet bei Morbus Parkinson, Tremor oder Dystonie",
+        "category": "service"
+      },
+      {
+        "name": "Komplementärmedizinische Beratung",
+        "description": "Informiert über komplementär- und alternativmedizinische Angebote",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patienten mit neurologischen Erkrankungen",
+        "description": "Personen, die an neurologischen Erkrankungen wie Kopfschmerzen, Migräne, Rückenschmerzen, Schwindel, Störungen peripherer Nerven, Schlaganfälle, Epilepsien, Demenzen, Parkinson-Krankheit und Multiple Sklerose leiden"
+      },
+      {
+        "segment": "Hausärzte und Fachärzte",
+        "description": "Ärzte, die Patienten mit neurologischen Erkrankungen überweisen oder gemeinsam mit der Neurologie am Rosenberg behandeln"
+      }
+    ],
+    "technologies": [
+      "Elektroneuromyographie (ENMG)",
+      "Evozierte Potentiale (EP)",
+      "Elektroencephalographie (EEG)",
+      "Ultraschall",
+      "Botulinumtoxin",
+      "Tiefe Hirnstimulation (DBS)"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Neurologie",
+      "Kopfschmerzen",
+      "Migräne",
+      "Rückenschmerzen",
+      "Schwindel",
+      "Störungen peripherer Nerven",
+      "Schlaganfälle",
+      "Epilepsien",
+      "Demenzen",
+      "Parkinson-Krankheit",
+      "Multiple Sklerose",
+      "Elektroneuromyographie (ENMG)",
+      "Evozierte Potentiale (EP)",
+      "Elektroencephalographie (EEG)",
+      "Ultraschall",
+      "Botulinumtoxin",
+      "Tiefe Hirnstimulation (DBS)"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Kantonsspital Frauenfeld",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 2,
+  "content_chars": 10723
+}

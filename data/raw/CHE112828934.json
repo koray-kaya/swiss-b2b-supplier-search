@@ -1,0 +1,200 @@
+{
+  "uid": "CHE-112.828.934",
+  "website": "https://www.abacus.ch",
+  "company": {
+    "uid": "CHE-112.828.934",
+    "name": "Abacus Umantis AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Unterstrasse 11",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Herstellung, den Handel, den Betrieb, die Implementierung und die Wartung mit Software, den Handel mit Hardware, die betriebswirtschaftliche Beratung, die Durchführung von Organisationen und Schulungen und die Vergabe und Nutzung von Lizenzen. Sie kann weitere Tätigkeitsgebiete angliedern und sich ferner an anderen Unternehmen jeglicher Art beteiligen und solche übernehmen sowie Zweigniederlassungen und Tochtergesellschaften im ln- und Ausland errichten. Sie kann auch Liegenschaften erwerben und veräussern.",
+    "capital": 201898.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.abacus.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Financial Accounting",
+        "description": "Comprehensive financial accounting solution",
+        "category": "product"
+      },
+      {
+        "name": "Accounts Receivable",
+        "description": "Accounts receivable management system",
+        "category": "product"
+      },
+      {
+        "name": "Accounts Payable",
+        "description": "Accounts payable management system",
+        "category": "product"
+      },
+      {
+        "name": "Assets Accounting",
+        "description": "Assets accounting and management system",
+        "category": "product"
+      },
+      {
+        "name": "Electronic Banking",
+        "description": "Electronic banking and payment processing system",
+        "category": "product"
+      },
+      {
+        "name": "Human Resources",
+        "description": "Human resources management system",
+        "category": "product"
+      },
+      {
+        "name": "Payroll",
+        "description": "Payroll management and processing system",
+        "category": "product"
+      },
+      {
+        "name": "Time Recording",
+        "description": "Time recording and attendance tracking system",
+        "category": "product"
+      },
+      {
+        "name": "Expense Management",
+        "description": "Expense management and reporting system",
+        "category": "product"
+      },
+      {
+        "name": "Project Management",
+        "description": "Project management and planning system",
+        "category": "product"
+      },
+      {
+        "name": "CRM",
+        "description": "Customer relationship management system",
+        "category": "product"
+      },
+      {
+        "name": "Fleet Management",
+        "description": "Fleet management and vehicle tracking system",
+        "category": "product"
+      },
+      {
+        "name": "Archiving and Scanning",
+        "description": "Document archiving and scanning system",
+        "category": "product"
+      },
+      {
+        "name": "Procurement",
+        "description": "Procurement and purchasing management system",
+        "category": "product"
+      },
+      {
+        "name": "Production Planning & Control",
+        "description": "Production planning and control system",
+        "category": "product"
+      },
+      {
+        "name": "Stock Management",
+        "description": "Stock management and inventory control system",
+        "category": "product"
+      },
+      {
+        "name": "Sales",
+        "description": "Sales management and order processing system",
+        "category": "product"
+      },
+      {
+        "name": "E-Business & EDI",
+        "description": "E-business and electronic data interchange system",
+        "category": "product"
+      },
+      {
+        "name": "Service Management",
+        "description": "Service management and support system",
+        "category": "product"
+      },
+      {
+        "name": "Digital Signature",
+        "description": "Digital signature and document signing system",
+        "category": "product"
+      },
+      {
+        "name": "Secure Mail",
+        "description": "Secure email and communication system",
+        "category": "product"
+      },
+      {
+        "name": "Abacus Intelligence",
+        "description": "Business intelligence and analytics system",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Construction Industry",
+        "description": "Companies in the construction industry"
+      },
+      {
+        "segment": "Service Industry",
+        "description": "Companies in the service industry"
+      },
+      {
+        "segment": "Real Estate",
+        "description": "Companies in the real estate industry"
+      },
+      {
+        "segment": "Commerce & Production",
+        "description": "Companies in the commerce and production industry"
+      },
+      {
+        "segment": "Public Administration",
+        "description": "Government agencies and public institutions"
+      }
+    ],
+    "technologies": [
+      "ERP",
+      "CRM",
+      "Electronic Banking",
+      "Digital Signature",
+      "Secure Mail",
+      "Business Intelligence"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "ERP",
+      "CRM",
+      "Financial Accounting",
+      "Human Resources",
+      "Payroll",
+      "Time Recording",
+      "Expense Management",
+      "Project Management",
+      "Procurement",
+      "Production Planning",
+      "Stock Management",
+      "Sales",
+      "E-Business",
+      "EDI",
+      "Service Management",
+      "Digital Signature",
+      "Secure Mail"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Axept Business Software AG",
+        "context": "partner"
+      },
+      {
+        "name": "Fidigit (Schweiz) AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 11947
+}

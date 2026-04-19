@@ -1,0 +1,136 @@
+{
+  "uid": "CHE-432.709.553",
+  "website": "https://www.fiore.ch/de",
+  "company": {
+    "uid": "CHE-432.709.553",
+    "name": "fiore AG Fachinstitut für Reproduktionsmedizin",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 267",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich der Reproduktionsmedizin und reproduktiven Endokrinologie insbesondere die Applikation aller zulässigen Verfahren der medizinischen Fortpflanzung beim Menschen sowie damit verbundene Tätigkeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.fiore.ch/de"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Kinderwunschberatung",
+        "description": "Beratung und Begleitung für Paare mit unerfülltem Kinderwunsch",
+        "category": "service"
+      },
+      {
+        "name": "Unfruchtbarkeitsbehandlung",
+        "description": "Behandlung von Unfruchtbarkeit bei Frauen und Paaren",
+        "category": "service"
+      },
+      {
+        "name": "Hormonelle Stimulation der Eizellreifung",
+        "description": "Hormonelle Stimulation der Eizellreifung zur Unterstützung der Fortpflanzung",
+        "category": "service"
+      },
+      {
+        "name": "Endometriosebehandlung",
+        "description": "Behandlung von Endometriose bei Frauen",
+        "category": "service"
+      },
+      {
+        "name": "Fruchtbarkeitserhalt bei Krebstherapien",
+        "description": "Erhalt der Fruchtbarkeit bei Frauen mit Krebs",
+        "category": "service"
+      },
+      {
+        "name": "Wiederholte Fehlgeburten",
+        "description": "Untersuchung und Behandlung von wiederholten Fehlgeburten",
+        "category": "service"
+      },
+      {
+        "name": "Zyklusstörungen",
+        "description": "Diagnose und Behandlung von Zyklusstörungen bei Frauen",
+        "category": "service"
+      },
+      {
+        "name": "Psychologische Unterstützung und Beratung",
+        "description": "Psychologische Unterstützung und Beratung für Paare und Frauen",
+        "category": "service"
+      },
+      {
+        "name": "Vorzeitige Eierstockerschöpfung",
+        "description": "Diagnose und Behandlung von vorzeitiger Eierstockerschöpfung",
+        "category": "service"
+      },
+      {
+        "name": "Social Freezing",
+        "description": "Einfrieren von Eizellen für spätere Verwendung",
+        "category": "service"
+      },
+      {
+        "name": "Verhütungsberatung",
+        "description": "Beratung und Betreuung bei Verhütungsmethoden",
+        "category": "service"
+      },
+      {
+        "name": "Betreuung in den Wechseljahren",
+        "description": "Betreuung und Beratung für Frauen in den Wechseljahren",
+        "category": "service"
+      },
+      {
+        "name": "Hormonersatztherapie",
+        "description": "Hormonersatztherapie für Frauen in den Wechseljahren",
+        "category": "service"
+      },
+      {
+        "name": "Transgender-Sprechstunde",
+        "description": "Beratung und Begleitung für Menschen mit Genderinkongruenz",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Paare mit unerfülltem Kinderwunsch",
+        "description": "Paare, die Schwierigkeiten haben, ein Kind zu bekommen"
+      },
+      {
+        "segment": "Frauen mit hormonellen und gynäkologischen Fragestellungen",
+        "description": "Frauen mit hormonellen oder gynäkologischen Problemen"
+      },
+      {
+        "segment": "Frauen in den Wechseljahren",
+        "description": "Frauen, die in den Wechseljahren sind oder bald eintreten werden"
+      },
+      {
+        "segment": "Menschen mit Genderinkongruenz",
+        "description": "Menschen, die sich mit ihrer Geschlechtsidentität auseinandersetzen"
+      }
+    ],
+    "technologies": [
+      "In-Vitro-Fertilisation",
+      "Hormonelle Stimulation",
+      "Embryologische Untersuchungen",
+      "Ultraschall",
+      "Labordiagnostik"
+    ],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Reproduktionsmedizin",
+      "Gynäkologische Endokrinologie",
+      "Kinderwunsch",
+      "Unfruchtbarkeit",
+      "Hormonstörungen",
+      "Endometriose",
+      "Fruchtbarkeitserhalt",
+      "Psychologische Unterstützung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 10,
+  "content_chars": 9290
+}

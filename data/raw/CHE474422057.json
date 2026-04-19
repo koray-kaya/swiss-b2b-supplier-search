@@ -1,0 +1,122 @@
+{
+  "uid": "CHE-474.422.057",
+  "website": "https://clementproduction.com/",
+  "company": {
+    "uid": "CHE-474.422.057",
+    "name": "Clément Production GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Flüelistrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen in den Bereichen Live Communication, Events, Promotionen und Messebauten, entwickelt Konzepte, organisiert und führt eine ziel- und zeitgerechte Abwicklung sämtlicher darin enthaltenen Prozesse und sorgt für kosteneffiziente Gestaltung der entsprechenden Massnahmen. Die Gesellschaft stellt die reibungslose Umsetzung zwischen Auftraggebern und Lieferanten sicher. Die Gesellschaft kann andere Unternehmen gründen und Geschäfte aller Art betreiben, die bestimmt oder geeignet sind, die Entwicklung des Unternehmens und die Erreichung des Gesellschaftszweckes zu fördern oder zu erleichtern. Sie kann Zweigniederlassungen im In- und Ausland errichten. [Anpassung aufgrund geänderter Eintragungspraxis]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://clementproduction.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Event Planning",
+        "description": "Clément Production plans and executes events for various occasions, including corporate events, weddings, and children's parties.",
+        "category": "service"
+      },
+      {
+        "name": "Dekorationen",
+        "description": "The company offers decoration services for events, including custom designs and installations.",
+        "category": "service"
+      },
+      {
+        "name": "Themenevents",
+        "description": "Clément Production creates and hosts themed events, such as pirate, Indian, or fairy tale-themed parties.",
+        "category": "service"
+      },
+      {
+        "name": "Kinder Events",
+        "description": "The company organizes children's events, including parties, workshops, and activities.",
+        "category": "service"
+      },
+      {
+        "name": "Wedding Planning",
+        "description": "Clément Production offers wedding planning services, including venue selection, decoration, and entertainment.",
+        "category": "service"
+      },
+      {
+        "name": "Promotionen",
+        "description": "The company provides promotional services, including event marketing and product promotion.",
+        "category": "service"
+      },
+      {
+        "name": "Galerie Events",
+        "description": "Clément Production hosts and organizes events in their gallery space, including exhibitions and workshops.",
+        "category": "service"
+      },
+      {
+        "name": "Tuka-Spektakel",
+        "description": "The company offers a themed event program called Tuka-Spektakel, which includes activities, games, and entertainment for children.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Corporate Clients",
+        "description": "Companies looking for event planning and execution services for their corporate events."
+      },
+      {
+        "segment": "Private Individuals",
+        "description": "Individuals looking for event planning and execution services for their personal events, such as weddings and parties."
+      },
+      {
+        "segment": "Families with Children",
+        "description": "Families with children looking for entertainment and activity services for their kids."
+      },
+      {
+        "segment": "Tourism Industry",
+        "description": "Tourism companies and destinations looking for event planning and execution services to attract visitors."
+      },
+      {
+        "segment": "Shopping Centers",
+        "description": "Shopping centers looking for event planning and execution services to attract customers and create a engaging atmosphere."
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "Event Management Software",
+      "Marketing Automation Tools",
+      "Social Media Management Tools"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "Quality Management Certification"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Event Planning",
+      "Wedding Planning",
+      "Children's Events",
+      "Themed Events",
+      "Promotionen",
+      "Marketing",
+      "Entertainment",
+      "Tourism",
+      "Shopping Centers"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "City West",
+        "context": "customer"
+      },
+      {
+        "name": "Einkaufszentrum",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12102
+}

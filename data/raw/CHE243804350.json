@@ -1,0 +1,90 @@
+{
+  "uid": "CHE-243.804.350",
+  "website": "https://clinic.tools/",
+  "company": {
+    "uid": "CHE-243.804.350",
+    "name": "ClinicTools GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rosenbergstrasse 42",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erstellung, den Vertrieb sowie die Implementierung von Software für Einrichtungen des Gesundheitswesens und erbringt alle damit verbundenen Dienstleistungen. Die Gesellschaft kann alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen sowie Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://clinic.tools/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "portal",
+        "description": "A digital patient portal for hospitals",
+        "category": "product"
+      },
+      {
+        "name": "documents",
+        "description": "A web-based documentation solution for hospitals",
+        "category": "product"
+      },
+      {
+        "name": "answers",
+        "description": "A KI-based query and analysis tool for hospitals",
+        "category": "product"
+      },
+      {
+        "name": "Digitalisierung",
+        "description": "Digital transformation services for hospitals",
+        "category": "service"
+      },
+      {
+        "name": "IT-Beratung",
+        "description": "IT consulting services for hospitals",
+        "category": "service"
+      },
+      {
+        "name": "Systemintegration",
+        "description": "System integration services for hospitals",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Krankenhäuser",
+        "description": "Hospitals"
+      },
+      {
+        "segment": "Gesundheitseinrichtungen",
+        "description": "Healthcare facilities"
+      },
+      {
+        "segment": "Klinik-IT",
+        "description": "Hospital IT departments"
+      }
+    ],
+    "technologies": [
+      "KI-Technologie",
+      "Web-Technologien",
+      "SQL-Datenbanken",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Digitalisierung",
+      "Krankenhaus-IT",
+      "Patientenportal",
+      "Dokumentationslösung",
+      "KI-Analyse",
+      "Systemintegration",
+      "Gesundheitswesen"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 11897
+}

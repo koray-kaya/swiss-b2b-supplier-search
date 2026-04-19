@@ -1,0 +1,131 @@
+{
+  "uid": "CHE-180.617.774",
+  "website": "https://grecofinefood.ch",
+  "company": {
+    "uid": "CHE-180.617.774",
+    "name": "Greco Gastro St. Gallen GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Burggraben 22",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt Dienstleistungen im Bereich des Gastgewerbes, insbesondere das Führen eines Restaurants sowie Handel und Vertrieb. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://grecofinefood.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Gyros",
+        "description": "Traditional Greek dish made with meat and served in a pita bread",
+        "category": "product"
+      },
+      {
+        "name": "Salads",
+        "description": "Freshly prepared salads with various toppings",
+        "category": "product"
+      },
+      {
+        "name": "Pitas",
+        "description": "Pita bread filled with various ingredients such as meat, vegetables, and sauces",
+        "category": "product"
+      },
+      {
+        "name": "Halloumi",
+        "description": "Cypriot cheese dish often served as an appetizer",
+        "category": "product"
+      },
+      {
+        "name": "Delivery Service",
+        "description": "Food delivery service to customers' homes or offices",
+        "category": "service"
+      },
+      {
+        "name": "Take Away",
+        "description": "Food take away service for customers to pick up their orders",
+        "category": "service"
+      },
+      {
+        "name": "Restaurant Service",
+        "description": "Food and drink service in a restaurant setting",
+        "category": "service"
+      },
+      {
+        "name": "Catering",
+        "description": "Food and drink service for events and parties",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "People looking for a quick and delicious meal"
+      },
+      {
+        "segment": "Families",
+        "description": "Families looking for a casual dining experience"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies looking for catering services for events and meetings"
+      },
+      {
+        "segment": "Tourists",
+        "description": "Visitors to the area looking for a taste of traditional Greek cuisine"
+      }
+    ],
+    "technologies": [
+      "Online Ordering System",
+      "Payment Gateway",
+      "Restaurant Management Software",
+      "Social Media Marketing",
+      "Google Maps"
+    ],
+    "certifications": [
+      "HACCP",
+      "ISO 9001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Greek cuisine",
+      "Restaurant",
+      "Delivery",
+      "Take Away",
+      "Catering",
+      "Food",
+      "Drink",
+      "Traditional",
+      "Meditteranean",
+      "Fresh",
+      "Quality"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Facebook",
+        "context": "partner"
+      },
+      {
+        "name": "Google",
+        "context": "partner"
+      },
+      {
+        "name": "Twint",
+        "context": "partner"
+      },
+      {
+        "name": "PostFinance",
+        "context": "partner"
+      },
+      {
+        "name": "Stripe",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 12117
+}

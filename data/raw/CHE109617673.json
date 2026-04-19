@@ -1,0 +1,111 @@
+{
+  "uid": "CHE-109.617.673",
+  "website": "https://www.ec-immobilien.de/",
+  "company": {
+    "uid": "CHE-109.617.673",
+    "name": "EC-Immobilien GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Bachstrasse 19",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Erwerb und die Veräusserung von Grundstücken und Liegenschaften. Die Gesellschaft kann sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann Grundstücke und Liegenschaften vermitteln, erstellen und umbauen.",
+    "capital": 30000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ec-immobilien.de/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Off-Market-Immobilien",
+        "description": "Diskrete und effiziente Alternative zur klassischen Vermarktung",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienvermietung",
+        "description": "Umfassender Vermietungsservice für Eigentümer",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienkauf",
+        "description": "Unterstützung beim Kauf von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Finanzierungsvermittlung",
+        "description": "Vermittlung von Finanzierungspartnern für Immobilienkäufer",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienbewertung",
+        "description": "Ermittlung des Wertes von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Virtueller 360-Grad-Rundgang",
+        "description": "Präsentation von Immobilien durch virtuelle Rundgänge",
+        "category": "product"
+      },
+      {
+        "name": "Luftaufnahmen",
+        "description": "Umfassende Lageübersicht durch Luftbilder",
+        "category": "product"
+      },
+      {
+        "name": "Grundrisserstellung",
+        "description": "Erstellung von genauen Grundrissplänen",
+        "category": "product"
+      },
+      {
+        "name": "Energieausweiserstellung",
+        "description": "Erstellung von Energieausweisen für Immobilien",
+        "category": "product"
+      },
+      {
+        "name": "Flyer und Werbemittel",
+        "description": "Individuell gestaltete Flyer und Werbemittel für Immobilien",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Eigentümer",
+        "description": "Personen, die ihre Immobilie verkaufen oder vermieten möchten"
+      },
+      {
+        "segment": "Interessenten",
+        "description": "Personen, die eine Immobilie kaufen oder mieten möchten"
+      },
+      {
+        "segment": "Investoren",
+        "description": "Personen, die in Immobilien investieren möchten"
+      }
+    ],
+    "technologies": [
+      "360-Grad-Rundgang-Technologie",
+      "Luftbildaufnahmetechnologie",
+      "Grundrisserstellung-Software",
+      "Energieausweiserstellung-Software"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Off-Market-Immobilien",
+      "Immobilienvermietung",
+      "Immobilienkauf",
+      "Finanzierungsvermittlung",
+      "Immobilienbewertung",
+      "Virtueller 360-Grad-Rundgang",
+      "Luftaufnahmen",
+      "Grundrisserstellung",
+      "Energieausweiserstellung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 11969
+}

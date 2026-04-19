@@ -1,0 +1,118 @@
+{
+  "uid": "CHE-418.485.490",
+  "website": "https://www.hu-hu.ch/",
+  "company": {
+    "uid": "CHE-418.485.490",
+    "name": "Huser Haustechnik GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Furglerstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Planung und Montage von Heizungs- und Sanitäranlagen, sowie Service und Reparaturarbeiten und den Handel mit Sanitär- und Heizungsapparaten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hu-hu.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Heizung Planung",
+        "description": "Planung von Heizungsanlagen für Neubau und Sanierung",
+        "category": "service"
+      },
+      {
+        "name": "Heizung Installation",
+        "description": "Installation von Heizkörpern, Bodenheizungen und Heizungsanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Sanitär Planung",
+        "description": "Planung und Realisierung von Sanitäranlagen in Neubauten und bei Renovationen",
+        "category": "service"
+      },
+      {
+        "name": "Sanitär Installation",
+        "description": "Installation von Sanitäranlagen, inklusive Steamer, Geschirrspüler und Waschmaschinen",
+        "category": "service"
+      },
+      {
+        "name": "Wärmepumpen Installation",
+        "description": "Installation von Wärmepumpen und Wärmepumpenboilern",
+        "category": "service"
+      },
+      {
+        "name": "Stückholzanlagen Installation",
+        "description": "Installation von Stückholzanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Gasthermen Installation",
+        "description": "Installation von Gasthermen",
+        "category": "service"
+      },
+      {
+        "name": "Fernwärmeübergabestationen Installation",
+        "description": "Installation von Fernwärmeübergabestationen",
+        "category": "service"
+      },
+      {
+        "name": "Quooker-Hahn Verkauf und Installation",
+        "description": "Verkauf und Installation des Quooker-Hahns",
+        "category": "product"
+      },
+      {
+        "name": "Entkalkungsanlagen Installation",
+        "description": "Installation von Entkalkungsanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Sanitäranlagen Reparatur und Unterhalt",
+        "description": "Reparatur und Unterhalt von Sanitäranlagen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Eigentümer von Einfamilienhäusern und Wohnungen"
+      },
+      {
+        "segment": "Bauunternehmen",
+        "description": "Bauunternehmen, die Sanitär- und Heizungsanlagen in Neubauten und bei Renovationen installieren"
+      },
+      {
+        "segment": "Architekten und Planer",
+        "description": "Architekten und Planer, die Sanitär- und Heizungsanlagen in Neubauten und bei Renovationen planen"
+      }
+    ],
+    "technologies": [
+      "Wärmepumpen",
+      "Stückholzanlagen",
+      "Gasthermen",
+      "Fernwärmeübergabestationen",
+      "Quooker-Hahn",
+      "Entkalkungsanlagen"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Sanitär",
+      "Heizung",
+      "Wärmepumpen",
+      "Stückholzanlagen",
+      "Gasthermen",
+      "Fernwärmeübergabestationen",
+      "Quooker-Hahn",
+      "Entkalkungsanlagen",
+      "Badezimmer Umbau",
+      "Sanitäranlagen Installation"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 13,
+  "content_chars": 2295
+}

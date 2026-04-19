@@ -1,0 +1,191 @@
+{
+  "uid": "CHE-104.300.855",
+  "website": "https://www.contool.ch/",
+  "company": {
+    "uid": "CHE-104.300.855",
+    "name": "Contool St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Engelaustrasse 25",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt betriebswirtschaftliche Beratung, Schulung und Programmentwicklung mit Schwergewicht im Controlling und damit verbundenen Fachgebieten, insbesondere will die Gesellschaft Standard-Software für die Controller-Arbeit entwickeln, Management-Informationssysteme für individuelle Kundenbedürfnisse erstellen, Informatiklösungen konzipieren, Schulung im Bereich der Informatikanwendung betreiben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch und Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Kooperationsverträge, Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.contool.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Infor Business Intelligence",
+        "description": "A business intelligence platform for reporting and analysis",
+        "category": "product"
+      },
+      {
+        "name": "Controlling-Beratung",
+        "description": "Consulting services for controlling and financial management",
+        "category": "service"
+      },
+      {
+        "name": "Software",
+        "description": "Software solutions for business intelligence and controlling",
+        "category": "product"
+      },
+      {
+        "name": "Training und Seminare",
+        "description": "Training and seminars for controlling and business intelligence",
+        "category": "service"
+      },
+      {
+        "name": "Inhouse-Workshop",
+        "description": "In-house workshops for controlling and business intelligence",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Consulting services for business intelligence and controlling",
+        "category": "service"
+      },
+      {
+        "name": "Controllerdienst",
+        "description": "Controller services for financial management and controlling",
+        "category": "service"
+      },
+      {
+        "name": "Planungs- und Steuerungssysteme",
+        "description": "Planning and control systems for businesses",
+        "category": "product"
+      },
+      {
+        "name": "MIS Management Informationssysteme",
+        "description": "Management information systems for businesses",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Anlagenbauer",
+        "description": "Plant engineers and manufacturers"
+      },
+      {
+        "segment": "Banknahe Organisationen",
+        "description": "Banking and financial institutions"
+      },
+      {
+        "segment": "Bauindustrie",
+        "description": "Construction industry"
+      },
+      {
+        "segment": "Energie",
+        "description": "Energy sector"
+      },
+      {
+        "segment": "Getränkeindustrie",
+        "description": "Beverage industry"
+      },
+      {
+        "segment": "Handelsunternehmen",
+        "description": "Trading companies"
+      },
+      {
+        "segment": "IT-Unternehmen",
+        "description": "IT companies"
+      },
+      {
+        "segment": "Krankenversicherer",
+        "description": "Health insurance companies"
+      },
+      {
+        "segment": "Öffentliche Verwaltung",
+        "description": "Public administration"
+      },
+      {
+        "segment": "Pharma+Chemie",
+        "description": "Pharmaceutical and chemical industry"
+      },
+      {
+        "segment": "Telecom und Medien",
+        "description": "Telecommunications and media industry"
+      }
+    ],
+    "technologies": [
+      "Infor Business Intelligence",
+      "Microsoft SQL Server Reporting Services",
+      "Data Warehouse",
+      "Cubeware",
+      "Excel",
+      "SAP"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Business Intelligence",
+      "Controlling",
+      "Financial Management",
+      "Reporting",
+      "Analysis",
+      "Planning",
+      "Control",
+      "MIS",
+      "Management Information Systems"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Infor",
+        "context": "partner"
+      },
+      {
+        "name": "Cubeware",
+        "context": "partner"
+      },
+      {
+        "name": "Microsoft",
+        "context": "technology provider"
+      },
+      {
+        "name": "SAP",
+        "context": "technology provider"
+      },
+      {
+        "name": "Globetrotter Travel Service AG",
+        "context": "customer"
+      },
+      {
+        "name": "Merck KGaA",
+        "context": "customer"
+      },
+      {
+        "name": "Vollers Group GmbH",
+        "context": "customer"
+      },
+      {
+        "name": "Meraxo AG",
+        "context": "customer"
+      },
+      {
+        "name": "seca GmbH & co.",
+        "context": "customer"
+      },
+      {
+        "name": "LK International AG",
+        "context": "customer"
+      },
+      {
+        "name": "Hilcona AG",
+        "context": "customer"
+      },
+      {
+        "name": "Stadt Zürich Entsorgung + Recycling",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 22,
+  "content_chars": 12050
+}

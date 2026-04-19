@@ -1,0 +1,178 @@
+{
+  "uid": "CHE-140.706.845",
+  "website": "https://feiler.ch/",
+  "company": {
+    "uid": "CHE-140.706.845",
+    "name": "Feiler Ingenieurbüro GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Hüttenwiesstrasse 16",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Ingenieurbüros für Brandschutz, Hochbau sowie Tiefbau; kann sich an anderen Gesellschaften im In- und Ausland beteiligen sowie Grundeigentum erwerben, veräussern und verwalten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://feiler.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Brandschutzplanung",
+        "description": "Frühe Berücksichtigung des Brandschutz in der Planung ermöglicht kostengünstige Lösungen",
+        "category": "service"
+      },
+      {
+        "name": "Brandschutzkonzepte",
+        "description": "Erstellung von Brandschutzkonzepten für Neu- und Umbauten",
+        "category": "service"
+      },
+      {
+        "name": "Entrauchungskonzepte",
+        "description": "Erstellung von Entrauchungskonzepten für Gebäude",
+        "category": "service"
+      },
+      {
+        "name": "Fluchtwegekonzepte",
+        "description": "Erstellung von Fluchtwegekonzepten für Gebäude",
+        "category": "service"
+      },
+      {
+        "name": "Fluchtweg- und Feuerwehreinsatzpläne",
+        "description": "Erstellung von Fluchtweg- und Feuerwehreinsatzplänen für Gebäude",
+        "category": "service"
+      },
+      {
+        "name": "Nachweise mit Ingenieurmethoden",
+        "description": "Durchführung von Nachweisen mit Ingenieurmethoden für Brandschutz",
+        "category": "service"
+      },
+      {
+        "name": "Qualitätssicherung Brandschutz",
+        "description": "Übernahme von Teilbereichen oder dem kompletten Aufgabenspektrum des Qualitätsverantwortlichen Brandschutz",
+        "category": "service"
+      },
+      {
+        "name": "Hochbau",
+        "description": "Projektierung und Realisierung im Bereich Massiv- und Stahlbau",
+        "category": "service"
+      },
+      {
+        "name": "Tiefbau",
+        "description": "Planung von Gründungen und Baugrubenabschlüssen",
+        "category": "service"
+      },
+      {
+        "name": "Spezielles",
+        "description": "Nachweise von Bauteilen unter Temperatureinfluss, Erdbebennachweise und Schutzraumstatik",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauherrn",
+        "description": "Bauherren von Neu- und Umbauten"
+      },
+      {
+        "segment": "Architekten",
+        "description": "Architekten und Fachplaner"
+      },
+      {
+        "segment": "Fachplaner",
+        "description": "Fachplaner und Ingenieure"
+      },
+      {
+        "segment": "Immobilienbesitzer",
+        "description": "Immobilienbesitzer und -verwalter"
+      },
+      {
+        "segment": "Industrieunternehmen",
+        "description": "Industrieunternehmen und Gewerbebetriebe"
+      }
+    ],
+    "technologies": [
+      "Ingenieurmethoden",
+      "Brandschutzsimulation",
+      "EFH",
+      "MFH",
+      "Massivbau",
+      "Stahlbau",
+      "Flachgründungen",
+      "Pfahlgründungen",
+      "Rühlwände",
+      "Bohrpfahlwände",
+      "Spundwände",
+      "Böschungen"
+    ],
+    "certifications": [
+      "QS-Stufen"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Brandschutz",
+      "Brandschutzplanung",
+      "Ingenieurmethoden",
+      "Hochbau",
+      "Tiefbau",
+      "Qualitätssicherung",
+      "Bauherrn",
+      "Architekten",
+      "Fachplaner",
+      "Immobilienbesitzer"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Kitag Kino Theater AG",
+        "context": "customer"
+      },
+      {
+        "name": "Feuerwehr und Zivilschutz Stadt St.Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Sika Automotive AG",
+        "context": "customer"
+      },
+      {
+        "name": "Fischer Altbau AG",
+        "context": "customer"
+      },
+      {
+        "name": "Bergbahnen Disentis",
+        "context": "customer"
+      },
+      {
+        "name": "Nolato Treff AG Degersheim",
+        "context": "customer"
+      },
+      {
+        "name": "konzeptS GmbH",
+        "context": "partner"
+      },
+      {
+        "name": "Zimmer Schmidt Architekten",
+        "context": "partner"
+      },
+      {
+        "name": "Schertennleib Baumanagement GmbH",
+        "context": "partner"
+      },
+      {
+        "name": "niggli + zbinden architekten",
+        "context": "partner"
+      },
+      {
+        "name": "Trunz & Wirth AG",
+        "context": "partner"
+      },
+      {
+        "name": "Immobilien Aargau",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 4302
+}

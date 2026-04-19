@@ -1,0 +1,106 @@
+{
+  "uid": "CHE-367.283.873",
+  "website": "https://fam.ch",
+  "company": {
+    "uid": "CHE-367.283.873",
+    "name": "Fam. Fuster Gastro GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Scheitlinsbüchelweg 10",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Führen von Gastronomiebetrieben sowie die Erbringung damit zusammenhängender Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://fam.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wandelanleihen",
+        "description": "Investment in Wandelanleihen als widerstandsfähige und renditestarke Anlageklasse",
+        "category": "product"
+      },
+      {
+        "name": "Unternehmensanleihen",
+        "description": "Investment in Unternehmensanleihen in den Segmenten Investment Grade, High Yield und Emerging Markets",
+        "category": "product"
+      },
+      {
+        "name": "Multi-Asset-Lösungen",
+        "description": "Investment in Multi-Asset-Lösungen für eine breite Diversifikation",
+        "category": "product"
+      },
+      {
+        "name": "Fonds",
+        "description": "Angebot von verschiedenen Fonds wie z.B. FISCH Convex Innovation Fund und FISCH Convertible Global Defensive Fund",
+        "category": "product"
+      },
+      {
+        "name": "Mandate und Spezialfondslösungen",
+        "description": "Angebot von Mandaten und Spezialfondslösungen für institutionelle Anleger",
+        "category": "service"
+      },
+      {
+        "name": "Investmentberatung",
+        "description": "Beratung bei der Auswahl von Investments und die Entwicklung von Anlagestrategien",
+        "category": "service"
+      },
+      {
+        "name": "Portfolioverwaltung",
+        "description": "Verwaltung von Portfolios für institutionelle und private Anleger",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Institutionelle Anleger",
+        "description": "Pensionskassen, Versicherungen, Banken und andere institutionelle Anleger"
+      },
+      {
+        "segment": "Private Anleger",
+        "description": "High-Net-Worth-Individuen und Familien"
+      }
+    ],
+    "technologies": [
+      "Portfolio-Management-System",
+      "Cloud-Infrastruktur-Lösung"
+    ],
+    "certifications": [
+      "UN Global Compact",
+      "SFDR"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Wandelanleihen",
+      "Unternehmensanleihen",
+      "Multi-Asset-Lösungen",
+      "Fonds",
+      "Mandate",
+      "Spezialfondslösungen",
+      "Investmentberatung",
+      "Portfolioverwaltung",
+      "ESG",
+      "Nachhaltigkeit"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "First Independent Fund Services AG",
+        "context": "Partner"
+      },
+      {
+        "name": "Bank Julius Bär & Co AG",
+        "context": "Partner"
+      },
+      {
+        "name": "RBC Investor Services Bank S.A.",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 11948
+}

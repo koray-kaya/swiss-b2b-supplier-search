@@ -1,0 +1,131 @@
+{
+  "uid": "CHE-222.945.192",
+  "website": "https://www.maxdent.ch",
+  "company": {
+    "uid": "CHE-222.945.192",
+    "name": "Maxdent GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Multergasse 10",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Betreiben von Arzt- und Zahnarztpraxen. Erbringung von Dienstleistungen in den Bereichen Schönheit, Wohlbefinden und Ästhetik. Erbringung von Beratungsdienstleistungen im Bereich der ästhetischen und medizinischen Körperbehandlung, der Schönheitspflege und der Gesichtsbehandlung sowie Handel und Vermarktung von Kosmetik-, Schönheits- und Pflegeprodukten im In- und Ausland. Erbringung von Therapien und Ausbildungen in den vorgenannten Bereichen. Die Gesellschaft kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.maxdent.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Allgemeine Zahnmedizin",
+        "description": "Umfasst verschiedene zahnmedizinische Leistungen wie Routineuntersuchungen und Behandlungen",
+        "category": "service"
+      },
+      {
+        "name": "Zahnimplantate",
+        "description": "Künstliche Zahnwurzeln aus Titan oder Keramik, die fehlende Zähne ersetzen",
+        "category": "product"
+      },
+      {
+        "name": "Aligner-Therapie",
+        "description": "Unsichtbare, komfortable Aligner für ein natürliches, schönes Lächeln",
+        "category": "service"
+      },
+      {
+        "name": "Zahnersatz",
+        "description": "Hochwertiger Zahnersatz, der Funktion und Ästhetik perfekt vereint",
+        "category": "product"
+      },
+      {
+        "name": "Kinderzahnmedizin",
+        "description": "Zahnmedizinische Leistungen speziell für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Seniorenzahnmedizin",
+        "description": "Zahnmedizinische Leistungen speziell für Senioren",
+        "category": "service"
+      },
+      {
+        "name": "Kiefergelenktherapie (TMJ)",
+        "description": "Behandlung von Kiefergelenksstörungen mit modernen, individuell abgestimmten Konzepten",
+        "category": "service"
+      },
+      {
+        "name": "Restaurative Zahnmedizin",
+        "description": "Wiederherstellung geschädigter oder fehlender Zähne",
+        "category": "service"
+      },
+      {
+        "name": "Prothetik",
+        "description": "Herstellung von künstlichen Zähnen und Zahnersatz",
+        "category": "product"
+      },
+      {
+        "name": "Ästhetische Zahnmedizin",
+        "description": "Zahnmedizinische Leistungen zur Verbesserung des Äußeren",
+        "category": "service"
+      },
+      {
+        "name": "Professionelle Zahnreinigung",
+        "description": "Gründliche Reinigung der Zähne",
+        "category": "service"
+      },
+      {
+        "name": "Kronen & Brücken",
+        "description": "Herstellung von künstlichen Zahnkronen und -brücken",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatpatienten",
+        "description": "Individuelle Patienten, die zahnmedizinische Leistungen in Anspruch nehmen"
+      },
+      {
+        "segment": "Familien",
+        "description": "Familien mit Kindern, die zahnmedizinische Leistungen in Anspruch nehmen"
+      },
+      {
+        "segment": "Senioren",
+        "description": "Ältere Menschen, die zahnmedizinische Leistungen in Anspruch nehmen"
+      },
+      {
+        "segment": "Patienten mit Zahnarztangst",
+        "description": "Patienten, die Angst vor zahnmedizinischen Behandlungen haben"
+      }
+    ],
+    "technologies": [
+      "Digitale Scans",
+      "Intraorales Röntgengerät",
+      "Thermodesinfektor",
+      "Autoklav",
+      "Aligner-Systeme",
+      "Radiofrequenzgerät"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Zahnmedizin",
+      "Zahnimplantate",
+      "Aligner-Therapie",
+      "Zahnersatz",
+      "Kiefergelenktherapie",
+      "Restaurative Zahnmedizin",
+      "Prothetik",
+      "Ästhetische Zahnmedizin",
+      "Professionelle Zahnreinigung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "TQG (Top Quality Group Italy)",
+        "context": "Lieferant von Radiofrequenzgeräten"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12090
+}

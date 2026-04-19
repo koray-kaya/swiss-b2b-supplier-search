@@ -1,0 +1,127 @@
+{
+  "uid": "CHE-274.775.224",
+  "website": "https://www.amphiro.com/",
+  "company": {
+    "uid": "CHE-274.775.224",
+    "name": "Amphoris AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lerchentalstrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erwerb, Halten, Verwalten und Verkauf von Beteiligungen, Beratung beim Erwerb, Halten, Verwalten und Verkauf von Beteiligungen, allgemeine Beratung in finanziellen und betriebswirtschaftlichen Belangen sowie Handel mit Waren aller Art. Die Gesellschaft kann Tochtergesellschaften gründen und erwerben sowie Liegenschaften erwerben, belasten, überbauen und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.amphiro.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Digital Hand Shower",
+        "description": "A smart shower system providing real-time feedback on water and energy consumption",
+        "category": "product"
+      },
+      {
+        "name": "Smart Faucets",
+        "description": "Intelligent devices providing insight into water consumption and enabling tailored usage",
+        "category": "product"
+      },
+      {
+        "name": "Digital Services",
+        "description": "A comprehensive water management system offering real-time data and remote control",
+        "category": "service"
+      },
+      {
+        "name": "Water Management Solutions",
+        "description": "Solutions for optimizing water usage and streamlining processes",
+        "category": "service"
+      },
+      {
+        "name": "Legionella Prevention",
+        "description": "Services for preventing legionella outbreaks and ensuring water safety",
+        "category": "service"
+      },
+      {
+        "name": "Energy Efficiency Solutions",
+        "description": "Solutions for reducing energy consumption and costs",
+        "category": "service"
+      },
+      {
+        "name": "Compliance and Automation",
+        "description": "Services for automating water safety plans and ensuring compliance",
+        "category": "service"
+      },
+      {
+        "name": "Remote Monitoring and Control",
+        "description": "Services for remotely monitoring and controlling water systems",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Hotels",
+        "description": "Hotels and hospitality industry"
+      },
+      {
+        "segment": "Hospitals",
+        "description": "Hospitals and healthcare industry"
+      },
+      {
+        "segment": "Airports",
+        "description": "Airports and transportation industry"
+      },
+      {
+        "segment": "Public and Semi-Public Buildings",
+        "description": "Public and semi-public buildings, such as offices and schools"
+      },
+      {
+        "segment": "Building Operators",
+        "description": "Building operators and facilities managers"
+      }
+    ],
+    "technologies": [
+      "Smart Faucet Technology",
+      "Digital Water Management",
+      "Real-Time Feedback Systems",
+      "Remote Monitoring and Control",
+      "Energy Efficiency Technologies",
+      "Water Conservation Technologies"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "European CSR Directive"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Water Management",
+      "Energy Efficiency",
+      "Legionella Prevention",
+      "Smart Faucets",
+      "Digital Services",
+      "Sustainability",
+      "Water Conservation",
+      "Remote Monitoring",
+      "Compliance Automation"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Oras Group",
+        "context": "group_member"
+      },
+      {
+        "name": "ETH Zurich",
+        "context": "partner"
+      },
+      {
+        "name": "University of Lausanne",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 8717
+}

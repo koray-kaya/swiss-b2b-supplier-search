@@ -1,0 +1,142 @@
+{
+  "uid": "CHE-105.782.149",
+  "website": "http://www.koepp.ch/",
+  "company": {
+    "uid": "CHE-105.782.149",
+    "name": "Köpp AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Fürstenlandstrasse 109",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Ausführung, Reparatur und Sanierung von Heizungsanlagen, Ölfeuerungen und Sanitärinstallationen. Die Gesellschaft kann sich an anderen Unternehmungen beteiligen, Zweigniederlassungen errichten sowie Liegenschaften erwerben, verwerten und veräussern.",
+    "capital": 180000.0,
+    "capital_currency": "CHF",
+    "website_url": "http://www.koepp.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Sanitäre Anlagen",
+        "description": "Planung, Installation und Wartung von sanitären Anlagen",
+        "category": "product"
+      },
+      {
+        "name": "Vorfabrikation",
+        "description": "Vorfertigung von Installations-elementen für Bauprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Sanierungs-Programm",
+        "description": "Sanierung und Erneuerung von Wohnbauten und Bädern",
+        "category": "service"
+      },
+      {
+        "name": "Befestigungstechnik",
+        "description": "Entkoppelung von Installationen vom Baukörper",
+        "category": "product"
+      },
+      {
+        "name": "Apparatemontage",
+        "description": "Montage, Inbetriebnahme und Einregulierung von sanitären Apparaten",
+        "category": "service"
+      },
+      {
+        "name": "Deckeneinlagen in Betondecken",
+        "description": "Einbau von Installationen in Betondecken",
+        "category": "service"
+      },
+      {
+        "name": "Konventionelle Bauweise",
+        "description": "Planung und Installation von sanitären Anlagen in konventionell gebauten Gebäuden",
+        "category": "service"
+      },
+      {
+        "name": "Minergie",
+        "description": "Planung und Installation von sanitären Anlagen für Minergie-Gebäude",
+        "category": "service"
+      },
+      {
+        "name": "Holzbauweise",
+        "description": "Planung und Installation von sanitären Anlagen für Holzbauten",
+        "category": "service"
+      },
+      {
+        "name": "Wohnüberbauungen",
+        "description": "Sanierung und Erneuerung von Wohnbauten",
+        "category": "service"
+      },
+      {
+        "name": "Lofts",
+        "description": "Sanierung und Erneuerung von Lofts",
+        "category": "service"
+      },
+      {
+        "name": "Individuelle Bäder",
+        "description": "Planung und Installation von individuellen Bädern",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Wohnungseigentümer",
+        "description": "Eigentümer von Wohnungen und Häusern"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Bauherren von Neubauten und Sanierungsprojekten"
+      },
+      {
+        "segment": "Architekten",
+        "description": "Architekten und Planer von Bauvorhaben"
+      },
+      {
+        "segment": "Bauführer",
+        "description": "Bauführer und Projektmanager von Bauvorhaben"
+      }
+    ],
+    "technologies": [
+      "CNC-Vorfabrikation",
+      "3D-Planung",
+      "Sanitärplanung",
+      "Schallschutz",
+      "Brandschutz",
+      "Minergie-Technologie"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "Minergie-Zertifizierung"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Sanitäre Anlagen",
+      "Vorfabrikation",
+      "Sanierungs-Programm",
+      "Befestigungstechnik",
+      "Apparatemontage",
+      "Deckeneinlagen",
+      "Konventionelle Bauweise",
+      "Minergie",
+      "Holzbauweise",
+      "Wohnüberbauungen",
+      "Lofts",
+      "Individuelle Bäder"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Suissetec",
+        "context": "Partner"
+      },
+      {
+        "name": "Architekten- und Ingenieurverband",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 10,
+  "content_chars": 12081
+}

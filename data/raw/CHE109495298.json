@@ -1,0 +1,145 @@
+{
+  "uid": "CHE-109.495.298",
+  "website": "https://www.kmu.admin.ch/",
+  "company": {
+    "uid": "CHE-109.495.298",
+    "name": "KMU Portal GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 150",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Erbringen von Treuhand-Dienstleistungen, insbesondere für kleine und mittlere Unternehmen (KMU). Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann Grundstücke erwerben, halten und veräussern. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.kmu.admin.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Aussenhandel",
+        "description": "Import and export services for small and medium-sized enterprises (SMEs)",
+        "category": "service"
+      },
+      {
+        "name": "Exportförderung",
+        "description": "Export promotion services for SMEs",
+        "category": "service"
+      },
+      {
+        "name": "Standortförderung",
+        "description": "Location promotion services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "KMU-Forum",
+        "description": "Forum for small and medium-sized enterprises (SMEs)",
+        "category": "service"
+      },
+      {
+        "name": "E-Government für KMU",
+        "description": "E-government services for SMEs",
+        "category": "service"
+      },
+      {
+        "name": "Finanzierung der KMU",
+        "description": "Financing services for SMEs",
+        "category": "service"
+      },
+      {
+        "name": "Bürgschaften für KMU",
+        "description": "Guarantees for SMEs",
+        "category": "service"
+      },
+      {
+        "name": "Steuererleichterungen",
+        "description": "Tax relief services for SMEs",
+        "category": "service"
+      },
+      {
+        "name": "Administrative Entlastung",
+        "description": "Administrative relief services for SMEs",
+        "category": "service"
+      },
+      {
+        "name": "Innotour",
+        "description": "Innovation tour services for tourism businesses",
+        "category": "service"
+      },
+      {
+        "name": "Tourismusstrategie",
+        "description": "Tourism strategy development services",
+        "category": "service"
+      },
+      {
+        "name": "Tourismus Forum Schweiz",
+        "description": "Tourism forum services for Switzerland",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "SMEs",
+        "description": "Small and medium-sized enterprises in Switzerland"
+      },
+      {
+        "segment": "Tourism businesses",
+        "description": "Tourism businesses in Switzerland"
+      },
+      {
+        "segment": "Export-oriented businesses",
+        "description": "Businesses in Switzerland that export goods and services"
+      },
+      {
+        "segment": "Import-oriented businesses",
+        "description": "Businesses in Switzerland that import goods and services"
+      }
+    ],
+    "technologies": [
+      "Digitalisierung",
+      "E-Procurement",
+      "E-Services",
+      "HERMES Projektmanagement",
+      "Cloud",
+      "Informatikcontrolling"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Aussenhandel",
+      "Exportförderung",
+      "Standortförderung",
+      "KMU-Forum",
+      "E-Government",
+      "Finanzierung",
+      "Bürgschaften",
+      "Steuererleichterungen",
+      "Administrative Entlastung",
+      "Tourismusstrategie",
+      "Digitalisierung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Switzerland Global Enterprise (SGE)",
+        "context": "partner"
+      },
+      {
+        "name": "Innosuisse",
+        "context": "partner"
+      },
+      {
+        "name": "ETH-Bereich",
+        "context": "partner"
+      },
+      {
+        "name": "Eidgenössische Hochschule für Berufsbildung EHB",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11926
+}

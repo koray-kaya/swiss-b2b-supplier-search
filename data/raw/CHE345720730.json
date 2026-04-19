@@ -1,0 +1,174 @@
+{
+  "uid": "CHE-345.720.730",
+  "website": "https://www.xn--hberlin-engineering-gwb.ch/",
+  "company": {
+    "uid": "CHE-345.720.730",
+    "name": "Häberlin Engineering GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Fürstenlandstrasse 96",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Planungs- und Beratungsdienstleistungen im Gebäudetechniksektor wie Sanitär-, Heizungs-, Klima- und Lüftungsingenieurleistungen sowie Gesamtengineering Gebäudetechnik. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen, Liegenschaften, Wertschriften, Immaterialgüterrechte und andere Rechte aller Art erwerben, halten, verwalten und verkaufen, Darlehen aufnehmen und gewähren sowie Garantien und Sicherheiten stellen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.xn--hberlin-engineering-gwb.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Gebäudetechnik-Planung",
+        "description": "Planning and consulting services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Heizung, Lüftung, Klima, Sanitär (HLKS) Planung",
+        "description": "Planning and consulting services for heating, ventilation, air conditioning, and sanitation systems",
+        "category": "service"
+      },
+      {
+        "name": "Sprinkleranlagen Planung",
+        "description": "Planning and consulting services for sprinkler systems",
+        "category": "service"
+      },
+      {
+        "name": "Machbarkeitsstudien",
+        "description": "Feasibility studies for building technology projects",
+        "category": "service"
+      },
+      {
+        "name": "Expertisen",
+        "description": "Expert opinions and consulting services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Zustandsanalysen",
+        "description": "Condition analyses for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Betriebsoptimierungen",
+        "description": "Operational optimization services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Messkonzepte",
+        "description": "Measurement concepts and services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Energie-Lösungen",
+        "description": "Energy solutions and consulting services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Energienachweise",
+        "description": "Energy certificates and consulting services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Minergie, Minergie-P, -A, -Eco",
+        "description": "Minergie certification and consulting services for building technology systems",
+        "category": "service"
+      },
+      {
+        "name": "Thermografie",
+        "description": "Thermographic services for building technology systems",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauherr",
+        "description": "Building owners and investors"
+      },
+      {
+        "segment": "Architekt",
+        "description": "Architects and architectural firms"
+      },
+      {
+        "segment": "Generalunternehmer",
+        "description": "General contractors and construction companies"
+      },
+      {
+        "segment": "Immobilienentwickler",
+        "description": "Real estate developers and property managers"
+      },
+      {
+        "segment": "Öffentliche Einrichtungen",
+        "description": "Public institutions and government agencies"
+      }
+    ],
+    "technologies": [
+      "Heizung",
+      "Lüftung",
+      "Klima",
+      "Sanitär",
+      "Sprinkleranlagen",
+      "Minergie",
+      "Thermografie",
+      "Energienachweise"
+    ],
+    "certifications": [
+      "Minergie",
+      "Minergie-P",
+      "Minergie-A",
+      "Minergie-Eco"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gebäudetechnik",
+      "HLKS",
+      "Heizung",
+      "Lüftung",
+      "Klima",
+      "Sanitär",
+      "Energie-Lösungen",
+      "Minergie",
+      "Thermografie"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Mettler2Invest AG",
+        "context": "customer"
+      },
+      {
+        "name": "A4 Prime Properties AG",
+        "context": "customer"
+      },
+      {
+        "name": "Peter Lüchinger Architektur",
+        "context": "partner"
+      },
+      {
+        "name": "Michael Meier Marius Hug Architekten AG",
+        "context": "partner"
+      },
+      {
+        "name": "Frei & Gmünder AG",
+        "context": "partner"
+      },
+      {
+        "name": "Hotel Bad Horn",
+        "context": "customer"
+      },
+      {
+        "name": "Orthopädie Rheintal AG",
+        "context": "customer"
+      },
+      {
+        "name": "DESARC AG",
+        "context": "partner"
+      },
+      {
+        "name": "Wick Projektentwicklung AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 4073
+}

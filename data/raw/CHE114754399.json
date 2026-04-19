@@ -1,0 +1,129 @@
+{
+  "uid": "CHE-114.754.399",
+  "website": "https://www.foracare.ch/",
+  "company": {
+    "uid": "CHE-114.754.399",
+    "name": "ForaCare Suisse AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Neugasse 55",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Vertrieb und Handel von medizinischen Geräten und Dienstleistungen aller Art sowie sämtliche Tätigkeiten im Telemedicine Bereich im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten.",
+    "capital": 2000000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.foracare.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Diabetes Care",
+        "description": "Blood glucose monitoring systems for diabetes management",
+        "category": "product"
+      },
+      {
+        "name": "Hypertension Care",
+        "description": "Blood pressure monitoring systems for hypertension management",
+        "category": "product"
+      },
+      {
+        "name": "Fever Care",
+        "description": "Digital and infrared thermometers for fever management",
+        "category": "product"
+      },
+      {
+        "name": "Weight Care",
+        "description": "Weight scales for weight management",
+        "category": "product"
+      },
+      {
+        "name": "Pulse Oximetry",
+        "description": "Fingertip pulse oximeter for oxygen saturation monitoring",
+        "category": "product"
+      },
+      {
+        "name": "Multi-Parameter Monitoring System",
+        "description": "FORA 6 GTel system for multi-parameter testing",
+        "category": "product"
+      },
+      {
+        "name": "Telehealth System",
+        "description": "Remote healthcare system for patient monitoring and management",
+        "category": "service"
+      },
+      {
+        "name": "iFORA Apps",
+        "description": "Mobile apps for diabetes management and remote monitoring",
+        "category": "product"
+      },
+      {
+        "name": "FORA Telehealth Software",
+        "description": "Software for healthcare professionals to manage patient data and provide care",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Healthcare professionals",
+        "description": "Doctors, nurses, and other medical staff who use ForaCare products and services"
+      },
+      {
+        "segment": "Patients with chronic diseases",
+        "description": "Individuals with diabetes, hypertension, and other chronic conditions who use ForaCare products and services"
+      },
+      {
+        "segment": "Hospitals and clinics",
+        "description": "Medical institutions that use ForaCare products and services for patient care"
+      },
+      {
+        "segment": "Home care providers",
+        "description": "Individuals and organizations that provide care to patients in their homes"
+      }
+    ],
+    "technologies": [
+      "Bluetooth",
+      "Cellular connectivity",
+      "iOS",
+      "Android",
+      "Auscultatory Mode",
+      "AVG Technology",
+      "IST Technology (GDH-FAD)"
+    ],
+    "certifications": [
+      "ISO 15197:2013",
+      "EN ISO 15197:2015",
+      "EN ISO 13485:2016"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "diabetes care",
+      "hypertension care",
+      "telehealth",
+      "remote monitoring",
+      "blood glucose monitoring",
+      "blood pressure monitoring",
+      "pulse oximetry",
+      "weight management",
+      "fever management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "ForaCare Suisse AG",
+        "context": "group_member"
+      },
+      {
+        "name": "International Organization for Standardization (ISO)",
+        "context": "standardization_body"
+      },
+      {
+        "name": "European Committee for Standardization",
+        "context": "standardization_body"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 16,
+  "content_chars": 11989
+}

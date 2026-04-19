@@ -1,0 +1,99 @@
+{
+  "uid": "CHE-106.023.000",
+  "website": "https://zotti-heizungen.ch/",
+  "company": {
+    "uid": "CHE-106.023.000",
+    "name": "Gebrüder Zotti GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Buchstrasse 39",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Planung, die Ausführung, die Installation und den Unterhalt von Heizungs- und Klimaanlagen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen des In- und Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder errichten sowie Liegenschaften und Wertschriften erwerben, verwalten oder veräussern.",
+    "capital": 60000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://zotti-heizungen.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Heizungssysteme",
+        "description": "Bivalent, fossile und umweltschonende Heizungssysteme",
+        "category": "product"
+      },
+      {
+        "name": "Lüftungsanlagen",
+        "description": "Lüftungsanlagen für verbesserte Raumluftqualität",
+        "category": "product"
+      },
+      {
+        "name": "Solaranlagen",
+        "description": "Thermische Solaranlagen für Warmwasser und Heizung",
+        "category": "product"
+      },
+      {
+        "name": "Wärmepumpen",
+        "description": "Elektrisch betriebene Wärmepumpen für Heizung und Kühlung",
+        "category": "product"
+      },
+      {
+        "name": "Holzheizungen",
+        "description": "Heizungen mit Holz als nachwachsender Rohstoff",
+        "category": "product"
+      },
+      {
+        "name": "Kälteanlagen",
+        "description": "Kälteanlagen für Kühlung und Klimatisierung",
+        "category": "product"
+      },
+      {
+        "name": "Beratung und Planung",
+        "description": "Beratung und Planung für Heizung, Lüftung und Solaranlagen",
+        "category": "service"
+      },
+      {
+        "name": "Wartung und Instandhaltung",
+        "description": "Wartung und Instandhaltung von Heizung, Lüftung und Solaranlagen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Eigentümer von Einfamilienhäusern und Wohnungen"
+      },
+      {
+        "segment": "Gewerbe und Industrie",
+        "description": "Unternehmen und Institutionen mit Heizungs- und Lüftungsbedarf"
+      }
+    ],
+    "technologies": [
+      "CNC-gesteuerte Fertigung",
+      "SAP ERP",
+      "Wärmepumpentechnologie",
+      "Solartechnologie",
+      "Holzheiztechnologie"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Heizung",
+      "Lüftung",
+      "Solarenergie",
+      "Wärmepumpen",
+      "Holzheizung",
+      "Kälteanlagen",
+      "Energieeffizienz",
+      "Umweltschutz"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 11,
+  "content_chars": 5043
+}

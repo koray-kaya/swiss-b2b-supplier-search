@@ -1,0 +1,108 @@
+{
+  "uid": "CHE-110.044.347",
+  "website": "https://eiko-sg.ch/",
+  "company": {
+    "uid": "CHE-110.044.347",
+    "name": "Eiko Verwaltungs AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Heiligkreuzstrasse 5",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Immobilientreuhandfunktionen, insbesondere Verwaltung und Vermietung von Grundstücken. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen beteiligen sowie Grundstücke erwerben, verkaufen und belasten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://eiko-sg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Verwaltung und Bewirtschaftung",
+        "description": "Verwaltung und Bewirtschaftung von Immobilien, einschließlich Liegenschaftsbuchhaltung und Korrespondenz mit Mietern",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Beratung in Immobilienfragen, einschließlich Vertragsrecht, Familien- und Erbrecht sowie Steuer- und Versicherungsfragen",
+        "category": "service"
+      },
+      {
+        "name": "Verkauf",
+        "description": "Verkauf von Immobilien, einschließlich Vermarktung und Abwicklung des Verkaufsprozesses",
+        "category": "service"
+      },
+      {
+        "name": "Investment und Finanzierung",
+        "description": "Suche und Betreuung von Immobilien-Anlagen, Ausarbeitung von Konzepten für innovative Investitions-Lösungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatanleger",
+        "description": "Private Investoren, die in Immobilien investieren möchten"
+      },
+      {
+        "segment": "Pensionskassen",
+        "description": "Pensionskassen, die in Immobilien investieren möchten"
+      },
+      {
+        "segment": "Immobilien-Anlagenfonds (REITs)",
+        "description": "Immobilien-Anlagenfonds, die in Immobilien investieren möchten"
+      },
+      {
+        "segment": "Versicherungsgesellschaften",
+        "description": "Versicherungsgesellschaften, die in Immobilien investieren möchten"
+      }
+    ],
+    "technologies": [],
+    "certifications": [
+      "SVIT (Schweizerischer Verband der Immobilienwirtschaft)"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Verwaltung",
+      "Bewirtschaftung",
+      "Beratung",
+      "Verkauf",
+      "Investment",
+      "Finanzierung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Polysupport AG",
+        "context": "partner"
+      },
+      {
+        "name": "EIKO Immobilien AG",
+        "context": "group_member"
+      },
+      {
+        "name": "Helvetica Property Investors AG",
+        "context": "partner"
+      },
+      {
+        "name": "Nova Property Fund Management AG",
+        "context": "partner"
+      },
+      {
+        "name": "LIVIT AG",
+        "context": "partner"
+      },
+      {
+        "name": "Immoconnect",
+        "context": "partner"
+      },
+      {
+        "name": "Joy Bächle Immobilien",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 21,
+  "content_chars": 12084
+}

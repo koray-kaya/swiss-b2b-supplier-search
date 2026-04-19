@@ -1,0 +1,143 @@
+{
+  "uid": "CHE-100.356.704",
+  "website": "https://all4labels.ch/en/home/",
+  "company": {
+    "uid": "CHE-100.356.704",
+    "name": "All4Labels Schweiz AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Martinsbruggstrasse 85",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Herstellung, den Handel und den Verkauf von und mit Etiketten, Tubenlaminaten, Shrink Sleeves und flexiblen Verpackungen aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://all4labels.ch/en/home/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Decorative labels",
+        "description": "Labels designed to promote products and stand out on shelves",
+        "category": "product"
+      },
+      {
+        "name": "Multilayer labels",
+        "description": "Labels with multiple layers for added functionality and design",
+        "category": "product"
+      },
+      {
+        "name": "Tamper evident labels",
+        "description": "Labels that indicate if a product has been tampered with",
+        "category": "product"
+      },
+      {
+        "name": "Reclosable labels",
+        "description": "Labels that can be opened and closed multiple times",
+        "category": "product"
+      },
+      {
+        "name": "Banderoles",
+        "description": "Decorative labels or ribbons used for packaging and promotion",
+        "category": "product"
+      },
+      {
+        "name": "Mono and laminated films",
+        "description": "Flexible packaging materials for various industries",
+        "category": "product"
+      },
+      {
+        "name": "Packaging solutions",
+        "description": "Customized packaging services for various industries",
+        "category": "service"
+      },
+      {
+        "name": "Label printing",
+        "description": "Printing services for labels using various techniques",
+        "category": "service"
+      },
+      {
+        "name": "Die-cutting",
+        "description": "Cutting services for labels and packaging materials",
+        "category": "service"
+      },
+      {
+        "name": "Finishing",
+        "description": "Additional processing services for labels and packaging materials",
+        "category": "service"
+      },
+      {
+        "name": "Prepress",
+        "description": "Preparation services for printing, including design and plate-making",
+        "category": "service"
+      },
+      {
+        "name": "Training and education",
+        "description": "Training programs for employees in the packaging and labeling industry",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Food industry",
+        "description": "Companies involved in the production, processing, and distribution of food products"
+      },
+      {
+        "segment": "Personal Care industry",
+        "description": "Companies involved in the production and distribution of personal care products"
+      },
+      {
+        "segment": "Home Care industry",
+        "description": "Companies involved in the production and distribution of home care products"
+      },
+      {
+        "segment": "Industrial industry",
+        "description": "Companies involved in the production and distribution of industrial products"
+      },
+      {
+        "segment": "Pharmaceutical industry",
+        "description": "Companies involved in the production and distribution of pharmaceutical products"
+      }
+    ],
+    "technologies": [
+      "UV flexographic printing",
+      "Digital printing",
+      "HP Indigo",
+      "Screen printing",
+      "Die-cutting",
+      "Computer to plate",
+      "Digital photopolymer printing plates"
+    ],
+    "certifications": [
+      "ISO 9001:2015",
+      "FSSC 22000",
+      "FSC-COC"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "labels",
+      "packaging",
+      "printing",
+      "flexographic printing",
+      "digital printing",
+      "sustainable",
+      "recyclable",
+      "adhesive technology"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Olympus Print Group Ltd",
+        "context": "group_member"
+      },
+      {
+        "name": "swisswebXperts GmbH",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 9,
+  "content_chars": 9514
+}

@@ -1,0 +1,115 @@
+{
+  "uid": "CHE-108.638.253",
+  "website": "https://www.emweaving.com/",
+  "company": {
+    "uid": "CHE-108.638.253",
+    "name": "E & M Manufacturing GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Pestalozzistrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit Gütern aller Art, insbesondere Textilien, Webmaschinen, deren Ersatzteile sowie Zubehör und die Produktion von Textilien. Die Gesellschaft kann darüber hinaus alle kommerziellen und finanziellen Transaktionen durchführen, die der Verwirklichung ihres Zwecks direkt oder indirekt förderlich sein können. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen beteiligen, sowie andere Unternehmungen erwerben oder erworbene Unternehmungen verkaufen. Sie kann Liegenschaften und Wertschriften erwerben, verwalten und verkaufen, sofern die dafür allenfalls notwendigen Bewilligungen vorliegen. Die Gesellschaft kann Darlehen aufnehmen und gewähren, Garantien und andere Sicherheiten stellen, Immaterialgüterrechte erwerben, verwalten und verwerten. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.emweaving.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Burnout Arabian head shawl",
+        "description": "A 100% top Swiss fabric head shawl with customizable designs and names",
+        "category": "product"
+      },
+      {
+        "name": "Voile Yashmagh Fancy Ghutra Red/White",
+        "description": "A 100% Swiss fabric Yashmagh with a signature white finish and luster",
+        "category": "product"
+      },
+      {
+        "name": "Emma Cloth",
+        "description": "A 100% Giza long staple cotton cloth with a signature white finish and Moiré effect",
+        "category": "product"
+      },
+      {
+        "name": "Quattro Ghutra",
+        "description": "A Ghutra made from Swiss fabrics",
+        "category": "product"
+      },
+      {
+        "name": "Ghutra",
+        "description": "A traditional Middle Eastern headscarf made from Swiss fabrics",
+        "category": "product"
+      },
+      {
+        "name": "Yashmagh manufacturing",
+        "description": "Custom manufacturing of Yashmaghs",
+        "category": "service"
+      },
+      {
+        "name": "Fabric weaving",
+        "description": "Weaving of fabrics with various yarn counts and weft densities",
+        "category": "service"
+      },
+      {
+        "name": "Custom fabric design",
+        "description": "Custom design and production of fabrics according to customer requirements",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Middle Eastern market",
+        "description": "Customers from the Middle East who require traditional headscarves and fabrics"
+      },
+      {
+        "segment": "Fashion industry",
+        "description": "Fashion designers and manufacturers who require high-quality fabrics and customization options"
+      },
+      {
+        "segment": "Textile industry",
+        "description": "Textile manufacturers and suppliers who require weaving and fabric production services"
+      }
+    ],
+    "technologies": [
+      "CNC weaving",
+      "High-tech dyeing machines",
+      "Auxiliary dobby machines",
+      "Dobby machines"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "Country-specific certifications and documentation"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Swiss fabrics",
+      "Yashmagh",
+      "Ghutra",
+      "Fabric weaving",
+      "Custom manufacturing",
+      "Textile industry",
+      "Middle Eastern market",
+      " Fashion industry"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "SAYYAR",
+        "context": "customer"
+      },
+      {
+        "name": "Creo Design",
+        "context": "partner"
+      },
+      {
+        "name": "Solutions On Demand Group",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 9438
+}

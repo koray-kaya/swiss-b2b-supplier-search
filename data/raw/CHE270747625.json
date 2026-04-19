@@ -1,0 +1,103 @@
+{
+  "uid": "CHE-270.747.625",
+  "website": "https://www.kepifinanz.ch",
+  "company": {
+    "uid": "CHE-270.747.625",
+    "name": "Kepi Finanz GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 150",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringen von Beratungsdienstleistungen im Bereich Versicherungs- und Finanzdienstleistungen, Handel mit Produkten von Versicherungen und Finanzdienstleistern, Erbringung von Beratungsdienstleistungen bezüglich Krediten, Hypotheken, Versicherungen sowie Vermittlung von Versicherungsverträgen, Krediten und anderen Finanzprodukten. Die Gesellschaft kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.kepifinanz.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Steuerplanung und -optimierung",
+        "description": "Kepi Finanz bietet Steuerplanung und -optimierung als erfahrenes Beratungsunternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Versicherungsberatung",
+        "description": "Kepi Finanz bietet unabhängige Versicherungsberatung für verschiedene Versicherungslösungen",
+        "category": "service"
+      },
+      {
+        "name": "Kreditlösungen",
+        "description": "Kepi Finanz bietet massgeschneiderte Kreditlösungen für verschiedene Projekte",
+        "category": "product"
+      },
+      {
+        "name": "Lebensversicherung",
+        "description": "Kepi Finanz bietet Lebensversicherungen für finanzielle Sicherheit im Alter",
+        "category": "product"
+      },
+      {
+        "name": "Krankenversicherung",
+        "description": "Kepi Finanz bietet Krankenversicherungen für die Schweiz",
+        "category": "product"
+      },
+      {
+        "name": "Hausratversicherung",
+        "description": "Kepi Finanz bietet Hausratversicherungen für optimalen Schutz",
+        "category": "product"
+      },
+      {
+        "name": "Motorfahrzeugversicherung",
+        "description": "Kepi Finanz bietet Motorfahrzeugversicherungen für den modernen Strassenverkehr",
+        "category": "product"
+      },
+      {
+        "name": "Sachversicherung",
+        "description": "Kepi Finanz bietet Sachversicherungen für Schutz gegen finanzielle Risiken",
+        "category": "product"
+      },
+      {
+        "name": "Sozialversicherungen",
+        "description": "Kepi Finanz bietet Beratung und Lösungen für Sozialversicherungen in der Schweiz",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatpersonen",
+        "description": "Kepi Finanz bietet Lösungen für Privatpersonen"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Kepi Finanz bietet Lösungen für Unternehmen"
+      },
+      {
+        "segment": "Selbstständige",
+        "description": "Kepi Finanz bietet Lösungen für Selbstständige"
+      }
+    ],
+    "technologies": [],
+    "certifications": [
+      "FINMA",
+      "Cicero"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Steuerplanung",
+      "Versicherungsberatung",
+      "Kreditlösungen",
+      "Lebensversicherung",
+      "Krankenversicherung",
+      "Hausratversicherung",
+      "Motorfahrzeugversicherung",
+      "Sachversicherung",
+      "Sozialversicherungen"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 14,
+  "content_chars": 12014
+}

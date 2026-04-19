@@ -1,0 +1,155 @@
+{
+  "uid": "CHE-293.513.736",
+  "website": "https://www.tmh.swiss/metropol/",
+  "company": {
+    "uid": "CHE-293.513.736",
+    "name": "Hotel Metropol St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bahnhofplatz 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck Die Gesellschaft bezweckt den Betrieb von Hotels, insbesondere des Hotels Metropol in St. Gallen, sowie von Gastronomiebetrieben. Sie kann Caterings und die Produktion und den Vertrieb von Lebensmitteln vornehmen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen, solche erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte tätigen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien Bürgschaften und andere Sicherheiten zugunsten von Konzerngesellschaften und Dritten zur Verfügung stellen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.tmh.swiss/metropol/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hotel Rooms",
+        "description": "Modern and comfortable rooms with various amenities",
+        "category": "product"
+      },
+      {
+        "name": "Restaurants",
+        "description": "On-site restaurants with various cuisine options",
+        "category": "product"
+      },
+      {
+        "name": "Meeting and Event Spaces",
+        "description": "Spaces for meetings, events, and conferences",
+        "category": "product"
+      },
+      {
+        "name": "Wellness and Fitness",
+        "description": "Fitness center and wellness services",
+        "category": "product"
+      },
+      {
+        "name": "Parking",
+        "description": "Paid parking options near the hotel",
+        "category": "product"
+      },
+      {
+        "name": "Room Service",
+        "description": "Food and beverage service in the comfort of your room",
+        "category": "service"
+      },
+      {
+        "name": "Concierge Service",
+        "description": "Personalized assistance with activities and reservations",
+        "category": "service"
+      },
+      {
+        "name": "Tourist Information",
+        "description": "Help with planning and booking local activities and tours",
+        "category": "service"
+      },
+      {
+        "name": "Laundry and Dry Cleaning",
+        "description": "Convenient laundry and dry cleaning services",
+        "category": "service"
+      },
+      {
+        "name": "Wake-up Call",
+        "description": "Scheduled wake-up calls for guests",
+        "category": "service"
+      },
+      {
+        "name": "24/7 Self-Check-in",
+        "description": "Automated check-in and check-out system",
+        "category": "service"
+      },
+      {
+        "name": "Digital Payment",
+        "description": "Contactless payment options for guests",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Leisure Travelers",
+        "description": "Individuals on vacation or weekend getaways"
+      },
+      {
+        "segment": "Business Travelers",
+        "description": "Professionals attending meetings, conferences, or working in the area"
+      },
+      {
+        "segment": "Couples",
+        "description": "Romantic getaways and honeymoons"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children looking for a comfortable and convenient stay"
+      },
+      {
+        "segment": "Groups and Events",
+        "description": "Weddings, meetings, and other group events"
+      }
+    ],
+    "technologies": [
+      "Highspeed-WLAN",
+      "HD TV",
+      "USB-Steckdosen",
+      "Automatisiertes Self Check-in & Check-out",
+      "Digitales Bezahlen"
+    ],
+    "certifications": [
+      "Max Havelaar Fairtrade"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Hotel",
+      "Accommodation",
+      "Restaurant",
+      "Meeting",
+      "Event",
+      "Wellness",
+      "Fitness",
+      "Parking",
+      "Room Service",
+      "Concierge",
+      "Tourist Information",
+      "Laundry",
+      "Dry Cleaning",
+      "Wake-up Call",
+      "Self-Check-in",
+      "Digital Payment"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Schatz AG",
+        "context": "service partner"
+      },
+      {
+        "name": "Violetta Digital Craft",
+        "context": "web design and development partner"
+      },
+      {
+        "name": "Tailormade Hotels",
+        "context": "group member"
+      },
+      {
+        "name": "TYPO3",
+        "context": "web agency"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 43,
+  "content_chars": 12079
+}

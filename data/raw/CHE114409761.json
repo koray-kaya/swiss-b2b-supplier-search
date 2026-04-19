@@ -1,0 +1,117 @@
+{
+  "uid": "CHE-114.409.761",
+  "website": "https://www.allinone-personal.ch",
+  "company": {
+    "uid": "CHE-114.409.761",
+    "name": "All in One Personal AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schuppisstrasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen und Beratungen im Personalbereich; Arbeitsvermittlung und Personalverleih im Bereich Temporär- und Feststellen. Die Gesellschaft kann ferner im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie solche Unternehmen erwerben und finanzieren. Im Weiteren kann die Gesellschaft im In- und Ausland Grundstücke erwerben, belasten, veräussern und verwalten sowie alle Geschäfte tätigen, die geeignet sein können, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit in Zusammenhang stehen.",
+    "capital": 196000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.allinone-personal.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Temporärarbeit",
+        "description": "Zeitersparnis und höhere Flexibilität durch temporäre Arbeitskräfte",
+        "category": "service"
+      },
+      {
+        "name": "Try & Hire",
+        "description": "Lösung zur besseren Entscheidungsfindung bei der Einstellung von Mitarbeitern",
+        "category": "service"
+      },
+      {
+        "name": "Executive Search",
+        "description": "Massgeschneiderte Lösung für gezielte Bedürfnisse bei der Suche nach Fachkräften",
+        "category": "service"
+      },
+      {
+        "name": "Outsourcing/Payrolling",
+        "description": "Übernahme des Lohnwesens und der Vertragsverwaltung von Temporärmitarbeitern",
+        "category": "service"
+      },
+      {
+        "name": "Dauerstellenvermittlung",
+        "description": "Vermittlung von Mitarbeitern für Dauerstellen",
+        "category": "service"
+      },
+      {
+        "name": "Personaldienstleistungen",
+        "description": "Bedürfnisorientierte und kompetente Personaldienstleistungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Baugewerbe",
+        "description": "Unternehmen aus dem Baugewerbe"
+      },
+      {
+        "segment": "Dienstleistungen allgemein",
+        "description": "Unternehmen aus dem Dienstleistungssektor"
+      },
+      {
+        "segment": "Elektro-/Gebäudetechnik",
+        "description": "Unternehmen aus der Elektro- und Gebäudetechnikbranche"
+      },
+      {
+        "segment": "Gesundheitswesen",
+        "description": "Unternehmen aus dem Gesundheitswesen"
+      },
+      {
+        "segment": "Gewerbe/Handwerk allgemein",
+        "description": "Unternehmen aus dem Gewerbe und Handwerk"
+      },
+      {
+        "segment": "Industrie diverse",
+        "description": "Unternehmen aus verschiedenen Industriezweigen"
+      },
+      {
+        "segment": "Informatik/Telekommunikation",
+        "description": "Unternehmen aus der Informatik und Telekommunikationsbranche"
+      },
+      {
+        "segment": "Transport/Logistik",
+        "description": "Unternehmen aus dem Transport und Logistiksektor"
+      },
+      {
+        "segment": "Versicherungen",
+        "description": "Versicherungsunternehmen"
+      },
+      {
+        "segment": "Maschinen-/Anlagenbau",
+        "description": "Unternehmen aus dem Maschinen- und Anlagenbau"
+      }
+    ],
+    "technologies": [
+      "CNC-Bearbeitungszentren",
+      "Bearbeitungsmaschinen",
+      "Abkantpressen"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Personaldienstleistungen",
+      "Temporärarbeit",
+      "Try & Hire",
+      "Executive Search",
+      "Outsourcing",
+      "Payrolling",
+      "Dauerstellenvermittlung",
+      "Recruitment",
+      "Headhunting"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 6293
+}

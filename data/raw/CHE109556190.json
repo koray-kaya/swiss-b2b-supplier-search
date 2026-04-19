@@ -1,0 +1,163 @@
+{
+  "uid": "CHE-109.556.190",
+  "website": "https://intep.com/",
+  "company": {
+    "uid": "CHE-109.556.190",
+    "name": "Intep Integrale Planung (St. Gallen) GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Bahnhofstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen auf dem Gebiet der Bauplanung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://intep.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Sustainability Consulting",
+        "description": "Intep provides consulting services for sustainable development and environmental protection",
+        "category": "service"
+      },
+      {
+        "name": "Climate Change Adaptation",
+        "description": "Intep advises on climate change adaptation and mitigation strategies",
+        "category": "service"
+      },
+      {
+        "name": "Energy Efficiency",
+        "description": "Intep helps clients to reduce energy consumption and greenhouse gas emissions",
+        "category": "service"
+      },
+      {
+        "name": "Sustainable Mobility",
+        "description": "Intep develops sustainable mobility concepts for companies and municipalities",
+        "category": "service"
+      },
+      {
+        "name": "Green Building",
+        "description": "Intep advises on sustainable building and renovation projects",
+        "category": "service"
+      },
+      {
+        "name": "Facility Management",
+        "description": "Intep provides facility management services for sustainable buildings",
+        "category": "service"
+      },
+      {
+        "name": "Environmental Impact Assessment",
+        "description": "Intep conducts environmental impact assessments for companies and projects",
+        "category": "service"
+      },
+      {
+        "name": "Sustainability Reporting",
+        "description": "Intep helps clients to develop sustainability reports and communicate their environmental performance",
+        "category": "service"
+      },
+      {
+        "name": "Emission Tracking",
+        "description": "Intep provides emission tracking and reduction services for companies",
+        "category": "service"
+      },
+      {
+        "name": "Circular Economy Consulting",
+        "description": "Intep advises on circular economy strategies and implementation",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Companies",
+        "description": "Intep serves companies from various industries, including real estate, construction, and manufacturing"
+      },
+      {
+        "segment": "Municipalities",
+        "description": "Intep advises municipalities on sustainable development and environmental protection"
+      },
+      {
+        "segment": "Public Institutions",
+        "description": "Intep works with public institutions to develop sustainable strategies and implement environmental projects"
+      }
+    ],
+    "technologies": [
+      "GHG Protocol",
+      "Minergie",
+      "LEED",
+      "Emission Tracking",
+      "Circular Economy",
+      "Green Building",
+      "Facility Management"
+    ],
+    "certifications": [
+      "Minergie-P-ECO",
+      "ISO 14001",
+      "EcoVadis"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Sustainability",
+      "Environmental Protection",
+      "Climate Change",
+      "Energy Efficiency",
+      "Green Building",
+      "Facility Management",
+      "Circular Economy",
+      "GHG Protocol",
+      "Minergie",
+      "LEED"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Migros",
+        "context": "customer"
+      },
+      {
+        "name": "Florin AG",
+        "context": "customer"
+      },
+      {
+        "name": "Bigler AG",
+        "context": "customer"
+      },
+      {
+        "name": "IWB",
+        "context": "customer"
+      },
+      {
+        "name": "Alpiq",
+        "context": "customer"
+      },
+      {
+        "name": "Schweizerische Post",
+        "context": "customer"
+      },
+      {
+        "name": "Geberit",
+        "context": "customer"
+      },
+      {
+        "name": "SR-Technics",
+        "context": "customer"
+      },
+      {
+        "name": "Stöckli",
+        "context": "customer"
+      },
+      {
+        "name": "Allreal",
+        "context": "customer"
+      },
+      {
+        "name": "Hotelplan",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 16,
+  "content_chars": 12031
+}

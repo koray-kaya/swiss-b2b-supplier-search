@@ -1,0 +1,95 @@
+{
+  "uid": "CHE-479.411.150",
+  "website": "https://home-care24.ch/",
+  "company": {
+    "uid": "CHE-479.411.150",
+    "name": "homecare24 GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Martinsbruggstrasse 85",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von professionellen Spitex-Dienstleistungen (KLV-Leistungen), insbesondere Beratung und Betreuung in pflegerischen und medizinischen Belangen, Grund- und Behandlungspflege, Palliative Care, hauswirtschaftliche und soziale Unterstützung sowie alle damit zusammenhängenden Dienstleistungen. Zudem bietet die Gesellschaft Transportdienste und den Handel mit Waren im Pflege- und Gesundheitsbereich an. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum, Urheberrechte, Patente und Lizenzen erwerben, belasten, veräussern und verwalten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://home-care24.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Abklärung & Beratung KLV A",
+        "description": "Personalized consultation and assessment of care needs",
+        "category": "service"
+      },
+      {
+        "name": "Behandlungspflege KLV B",
+        "description": "Medical treatment and care services",
+        "category": "service"
+      },
+      {
+        "name": "Grundpflege KLV C",
+        "description": "Basic care services for daily living",
+        "category": "service"
+      },
+      {
+        "name": "Palliative Care",
+        "description": "Comprehensive care for terminally ill patients",
+        "category": "service"
+      },
+      {
+        "name": "Akut- und Übergangspflege (AÜP)",
+        "description": "Short-term care after hospitalization",
+        "category": "service"
+      },
+      {
+        "name": "Haushaltshilfe",
+        "description": "Household assistance and organization",
+        "category": "service"
+      },
+      {
+        "name": "Pflegende Angehörige",
+        "description": "Support and compensation for family caregivers",
+        "category": "service"
+      },
+      {
+        "name": "Tarife & Kosten",
+        "description": "Transparent pricing and cost information",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "People in need of care and support in their daily lives"
+      },
+      {
+        "segment": "Families",
+        "description": "Family members caring for loved ones"
+      },
+      {
+        "segment": "Healthcare professionals",
+        "description": "Doctors, hospitals, and other healthcare providers"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Pflege",
+      "Spitex",
+      "Homecare",
+      "Palliative Care",
+      "Grundpflege",
+      "Behandlungspflege",
+      "Abklärung & Beratung",
+      "Haushaltshilfe",
+      "Pflegende Angehörige"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 12083
+}

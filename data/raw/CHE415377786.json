@@ -1,0 +1,90 @@
+{
+  "uid": "CHE-415.377.786",
+  "website": "https://www.weisseskreuz-sg.ch/",
+  "company": {
+    "uid": "CHE-415.377.786",
+    "name": "Hotel Weisses Kreuz St. Gallen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Engelgasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Führen eines Hotel-, Restaurations- und Barbetriebes. Die Gesellschaft ist berechtigt, Finanzierungsgeschäfte zu tätigen sowie Immaterialgüterrechte zu erwerben, zu verwalten und zu veräussern. Zudem kann sie Grundstücke erwerben, verkaufen und belasten sowie alle Geschäfte tätigen, welche geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.weisseskreuz-sg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hotel Rooms",
+        "description": "The hotel offers various rooms with TV and free WiFi",
+        "category": "product"
+      },
+      {
+        "name": "Bistro",
+        "description": "A popular venue serving wine, beer, coffee, and cappuccino",
+        "category": "service"
+      },
+      {
+        "name": "Mobility Ticket",
+        "description": "A ticket allowing guests to use public transportation for free",
+        "category": "service"
+      },
+      {
+        "name": "Breakfast",
+        "description": "Not included in the room price, but available as an extra service",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "International Guests",
+        "description": "Guests from around the world"
+      },
+      {
+        "segment": "University Students",
+        "description": "Students from the local university"
+      },
+      {
+        "segment": "Musicians",
+        "description": "Musicians and music enthusiasts"
+      },
+      {
+        "segment": "Young and Old",
+        "description": "Guests of all ages"
+      }
+    ],
+    "technologies": [
+      "TV",
+      "WiFi",
+      "Credit Card Processing"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Hotel",
+      "Accommodation",
+      "St.Gallen",
+      "Switzerland",
+      "Bistro",
+      "Mobility Ticket",
+      "Public Transportation"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Geiger Technical Product Management",
+        "context": "partner"
+      },
+      {
+        "name": "OSTWIND",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 67,
+  "content_chars": 12050
+}

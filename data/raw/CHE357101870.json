@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-357.101.870",
+  "website": "https://www.azado.ch",
+  "company": {
+    "uid": "CHE-357.101.870",
+    "name": "azado AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Kolumbanstrasse 82",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Produktenentwicklungs-, Metall- und Maschinenbau-, Konstruktions- und Handels-Unternehmung im Bereich Grill-Geräte (Kohle, Gas, Elektro, Holz) und Zubehör. Weiter erbringt die Gesellschaft Dienstleistungen in den erwähnten Bereichen, Grillservice, Grillcatering, Verleasen und Vermieten von Grillgeräten sowie den Handel mit Waren, welche mit dem Thema Grillieren zusammen hängen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern sowie verwalten. Die Gesellschaft kann Rechte, Patente und Lizenzen erwerben und veräussern. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 106400.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.azado.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Grills",
+        "description": "High-quality grills with innovative features like gas ignition and adjustable grill grates",
+        "category": "product"
+      },
+      {
+        "name": "Aussenküchen",
+        "description": "Outdoor kitchens designed to provide a seamless cooking experience",
+        "category": "product"
+      },
+      {
+        "name": "Service",
+        "description": "Maintenance and repair services for grills and outdoor kitchens",
+        "category": "service"
+      },
+      {
+        "name": "Zubehör",
+        "description": "Accessories for grills and outdoor kitchens, such as utensils and cookware",
+        "category": "product"
+      },
+      {
+        "name": "Geschenke",
+        "description": "Gift items, such as grill-themed accessories and gourmet food baskets",
+        "category": "product"
+      },
+      {
+        "name": "Azado Selection",
+        "description": "Curated selection of high-quality products for outdoor cooking and entertaining",
+        "category": "product"
+      },
+      {
+        "name": "Grilltesten",
+        "description": "Grill testing and demonstration services",
+        "category": "service"
+      },
+      {
+        "name": "Catering",
+        "description": "Catering services for events, including firmenessen and grill parties",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Homeowners",
+        "description": "Individuals who own homes and are interested in outdoor cooking and entertaining"
+      },
+      {
+        "segment": "Restaurants and bars",
+        "description": "Establishments that serve food and drinks and are interested in high-quality grills and outdoor kitchens"
+      },
+      {
+        "segment": "Event planners",
+        "description": "Professionals who organize events, such as weddings and corporate parties, and are interested in catering services"
+      }
+    ],
+    "technologies": [
+      "Gas ignition",
+      "Adjustable grill grates",
+      "High-quality materials, such as Chromstahl and Armaturen",
+      "Innovative design and engineering"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Grills",
+      "Outdoor kitchens",
+      "Catering",
+      "Event planning",
+      "High-quality materials",
+      "Innovative design",
+      "Gas ignition",
+      "Adjustable grill grates"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Lusso Outdoor",
+        "context": "partner"
+      },
+      {
+        "name": "Cubic Outdoor Living",
+        "context": "partner"
+      },
+      {
+        "name": "Orea",
+        "context": "partner"
+      },
+      {
+        "name": "Inalco",
+        "context": "partner"
+      },
+      {
+        "name": "Hugentobler Schweizer Kochsystem AG",
+        "context": "partner"
+      },
+      {
+        "name": "Theiss by Lynx Group",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 11398
+}

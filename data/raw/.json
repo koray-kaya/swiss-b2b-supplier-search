@@ -1,0 +1,115 @@
+{
+  "uid": "CHE-..",
+  "website": "http://www.heer-verpackungen.ch/",
+  "company": {
+    "uid": "CHE-..",
+    "name": "B. Heer AG, Verpackungen St. Gallen",
+    "website_url": "http://www.heer-verpackungen.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Holzverpackungen",
+        "description": "Individually tailored wooden packaging solutions",
+        "category": "product"
+      },
+      {
+        "name": "Wellpappe-Verpackungen",
+        "description": "Customized corrugated cardboard packaging solutions",
+        "category": "product"
+      },
+      {
+        "name": "Systemverpackungen",
+        "description": "Combination of wooden and corrugated cardboard packaging solutions",
+        "category": "product"
+      },
+      {
+        "name": "Verpackungslogistik",
+        "description": "Packaging logistics services for efficient transportation",
+        "category": "service"
+      },
+      {
+        "name": "Entwicklung",
+        "description": "Development of customized packaging solutions",
+        "category": "service"
+      },
+      {
+        "name": "Nachhaltigkeit",
+        "description": "Sustainable packaging solutions with minimal environmental impact",
+        "category": "service"
+      },
+      {
+        "name": "Mehrweg- / Messe-Verpackungen",
+        "description": "Reusable and exhibition packaging solutions",
+        "category": "product"
+      },
+      {
+        "name": "Schwergut-Verpackung",
+        "description": "Heavy goods packaging solutions for weights between 2-80 tons",
+        "category": "product"
+      },
+      {
+        "name": "Exportboxen / Grossbehältersysteme",
+        "description": "Export boxes and large container systems for international shipping",
+        "category": "product"
+      },
+      {
+        "name": "Verpackungsservice",
+        "description": "Comprehensive packaging service including design, production, and logistics",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industrie",
+        "description": "Industrial companies requiring customized packaging solutions"
+      },
+      {
+        "segment": "Logistik",
+        "description": "Logistics companies needing efficient packaging solutions for transportation"
+      },
+      {
+        "segment": "Export",
+        "description": "Companies exporting goods internationally and requiring specialized packaging"
+      },
+      {
+        "segment": "Messen und Events",
+        "description": "Exhibition and event organizers requiring reusable packaging solutions"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "Zünd Systemtechnik AG"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "OSR-Zertifikat"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Verpackungen",
+      "Packaging",
+      "Logistik",
+      "Transport",
+      "Export",
+      "Sustainability",
+      "Nachhaltigkeit",
+      "Individuelle Verpackungslösungen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Zünd Systemtechnik AG",
+        "context": "partner"
+      },
+      {
+        "name": "inprogroup",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 15,
+  "content_chars": 12064
+}

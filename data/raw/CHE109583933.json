@@ -1,0 +1,96 @@
+{
+  "uid": "CHE-109.583.933",
+  "website": "https://www.kruesi-landmaschinen.ch/",
+  "company": {
+    "uid": "CHE-109.583.933",
+    "name": "Krüsi Landmaschinen GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Speicherstrasse 171a",
+    "address_city": "Speicher",
+    "address_zip": "9042",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Handel mit und Ausführen von Reparaturarbeiten von Maschinen und Geräten aller Art. Die Gesellschaft kann sich an anderen Gesellschaften beteiligen, Grundeigentum erwerben und veräussern, Kapitalanlagen aller Art halten und verwalten sowie im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.kruesi-landmaschinen.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Landwirtschaftliche Maschinenreparatur",
+        "description": "Repair of agricultural machines and small equipment",
+        "category": "service"
+      },
+      {
+        "name": "Deutz-Fahr Traktoren",
+        "description": "Tractors with and without all-wheel drive",
+        "category": "product"
+      },
+      {
+        "name": "Reform Transporter",
+        "description": "Transporter for farmers",
+        "category": "product"
+      },
+      {
+        "name": "Pöttinger Zusatzgeräte",
+        "description": "Additional equipment for all areas of agriculture",
+        "category": "product"
+      },
+      {
+        "name": "Eigenprodukte",
+        "description": "Own products",
+        "category": "product"
+      },
+      {
+        "name": "Occasionen",
+        "description": "Used agricultural machines",
+        "category": "product"
+      },
+      {
+        "name": "Jauchezubehör",
+        "description": "Manure equipment accessories",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Landwirte",
+        "description": "Farmers"
+      },
+      {
+        "segment": "Landwirtschaftsbetriebe",
+        "description": "Agricultural enterprises"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Landwirtschaft",
+      "Traktoren",
+      "Maschinenreparatur",
+      "Zusatzgeräte",
+      "Occasionen",
+      "Jauchezubehör"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Deutz",
+        "context": "partner"
+      },
+      {
+        "name": "Reform",
+        "context": "partner"
+      },
+      {
+        "name": "Pöttinger",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 11,
+  "content_chars": 2438
+}

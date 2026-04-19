@@ -1,0 +1,122 @@
+{
+  "uid": "CHE-106.518.299",
+  "website": "https://www.hsp-con.ch/",
+  "company": {
+    "uid": "CHE-106.518.299",
+    "name": "HSP Consulting AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Splügenstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Umfassende betriebswirtschaftliche und wirtschaftsjuristische Beratung von kleinen und mittleren Unternehmungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hsp-con.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Strategieberatung",
+        "description": "Development of company and market analyses, evaluation of company strategies, and creation of benchmarking concepts",
+        "category": "service"
+      },
+      {
+        "name": "Marketingberatung",
+        "description": "Development of marketing concepts, brand management, and employer branding",
+        "category": "service"
+      },
+      {
+        "name": "Digitalisierung Beratung",
+        "description": "Advice on digital transformation, IT management, and digitalization",
+        "category": "service"
+      },
+      {
+        "name": "Künstliche Intelligenz Beratung",
+        "description": "Consulting on artificial intelligence strategy, governance, and regulation",
+        "category": "service"
+      },
+      {
+        "name": "Turnaround Management",
+        "description": "Support for companies in crisis, including development of turnaround strategies",
+        "category": "service"
+      },
+      {
+        "name": "Nachfolgeregelung",
+        "description": "Advice on succession planning, company valuation, and sale",
+        "category": "service"
+      },
+      {
+        "name": "Pensionskassenberatung",
+        "description": "Consulting on pension funds, including investment and benefit strategies",
+        "category": "service"
+      },
+      {
+        "name": "ERFA Gruppen",
+        "description": "Support for entrepreneurs and small businesses, including networking and knowledge sharing",
+        "category": "service"
+      },
+      {
+        "name": "Innovation / Industrie 4.0",
+        "description": "Advice on innovation management, digital transformation, and industry 4.0 strategies",
+        "category": "service"
+      },
+      {
+        "name": "Interim Management",
+        "description": "Temporary management support for companies in transition",
+        "category": "service"
+      },
+      {
+        "name": "Coaching / Training",
+        "description": "Personal coaching and training for entrepreneurs and executives",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Small and medium-sized enterprises"
+      },
+      {
+        "segment": "Familienunternehmen",
+        "description": "Family-owned businesses"
+      },
+      {
+        "segment": "Institutionen",
+        "description": "Institutions and associations"
+      },
+      {
+        "segment": "Unternehmer-Gruppen",
+        "description": "Groups of entrepreneurs"
+      }
+    ],
+    "technologies": [
+      "ERP",
+      "CRM",
+      "DMS",
+      "KI-Systeme"
+    ],
+    "certifications": [
+      "ISO/IEC 42001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Strategieberatung",
+      "Marketingberatung",
+      "Digitalisierung",
+      "Künstliche Intelligenz",
+      "Turnaround Management",
+      "Nachfolgeregelung",
+      "Pensionskassenberatung",
+      "ERFA Gruppen",
+      "Innovation",
+      "Industrie 4.0"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 18,
+  "content_chars": 12104
+}

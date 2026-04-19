@@ -1,0 +1,88 @@
+{
+  "uid": "CHE-249.534.775",
+  "website": "https://aranacare.ch/",
+  "company": {
+    "uid": "CHE-249.534.775",
+    "name": "Arana Care GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Gotthelfstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen in den Bereichen Medizin, Psychologie, Pflege, Soziologie, Prävention, Gesundheit, Kultur und Bildung. Des Weiteren bezweckt die Gesellschaft die Entwicklung und den Vertrieb von technischen Lösungen sowie die Vermittlung von Aufträgen in vorgenannten Bereichen und den Handel mit Waren aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Ge-schäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Ge-sellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und ver-walten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann Lizenzen, Patente, Marken und andere Immaterialgüterrechte erwerben, halten, ver-werten und verkaufen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://aranacare.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Pflegehilfekurs",
+        "description": "Ein Kurs für pflegende Angehörige, um sie auf die Herausforderungen der Pflege vorzubereiten",
+        "category": "service"
+      },
+      {
+        "name": "Care Management",
+        "description": "Ein umfassendes Unterstützungsangebot für pflegende Angehörige und Pflegeempfänger",
+        "category": "service"
+      },
+      {
+        "name": "Finanzielle Entschädigung für pflegende Angehörige",
+        "description": "Eine Möglichkeit für pflegende Angehörige, eine finanzielle Entschädigung für ihre Pflegearbeit zu erhalten",
+        "category": "service"
+      },
+      {
+        "name": "Pflegeunterstützung",
+        "description": "Unterstützung bei der Pflege von Angehörigen, einschließlich Grundpflege und spezifischen pflegerischen Behandlungen",
+        "category": "service"
+      },
+      {
+        "name": "Entlastungseinsätze",
+        "description": "Gezielte Entlastungseinsätze für pflegende Angehörige, um ihnen eine Pause zu ermöglichen",
+        "category": "service"
+      },
+      {
+        "name": "Rechtliche Beratung",
+        "description": "Rechtliche Beratung und Abklärungen für pflegende Angehörige und Pflegeempfänger",
+        "category": "service"
+      },
+      {
+        "name": "Aus- und Weiterbildung",
+        "description": "Aus- und Weiterbildungsmöglichkeiten für pflegende Angehörige und Pflegefachpersonen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Pflegende Angehörige",
+        "description": "Personen, die Angehörige pflegen und unterstützen"
+      },
+      {
+        "segment": "Pflegeempfänger",
+        "description": "Personen, die pflegebedürftig sind und Unterstützung benötigen"
+      },
+      {
+        "segment": "Familien",
+        "description": "Familien, die Unterstützung bei der Pflege von Angehörigen benötigen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Pflege",
+      "Care Management",
+      "Finanzielle Entschädigung",
+      "Pflegehilfekurs",
+      "Entlastungseinsätze",
+      "Rechtliche Beratung",
+      "Aus- und Weiterbildung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 26,
+  "content_chars": 12089
+}

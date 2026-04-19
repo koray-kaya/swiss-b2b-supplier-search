@@ -1,0 +1,99 @@
+{
+  "uid": "CHE-104.816.656",
+  "website": "https://aentg.ch/",
+  "company": {
+    "uid": "CHE-104.816.656",
+    "name": "eastcare AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Ikarusstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die eastcare AG ist ein Kompetenz- und Dienstleistungszentrum der Ärzteschaft. Die Gesellschaft bezweckt insbesondere: Aufbau und Unterstützung von Ärztenetzen sowie die Administration von Managed Care Modellen; Förderung des Qualitätsmanagements und Mitgestaltung der Behandlungsprozesse; Betrieb eines Trust-Centers zur Verarbeitung und Auswertung der angelieferten Daten; Unterstützung und Beratung der Ärzteschaft in der Nutzung der Statistikdaten; Verkauf und Vermittlung von Waren und Dienstleistungen in den vor genannten Bereichen. Die Gesellschaft kann Grundstücke erwerben, halten und veräussern, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen oder diesen fördern.[Anpassung aufgrund geänderter Eintragungsvorschriften]",
+    "capital": 682500.0,
+    "capital_currency": "CHF",
+    "website_url": "https://aentg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hausarztmodell",
+        "description": "A healthcare model where patients have a primary care physician who coordinates their medical care",
+        "category": "service"
+      },
+      {
+        "name": "Managed Care-Verträge",
+        "description": "Contracts with health insurance companies to provide managed care services",
+        "category": "service"
+      },
+      {
+        "name": "Ärztenetz Thurgau",
+        "description": "A network of physicians in the canton of Thurgau who work together to provide high-quality medical care",
+        "category": "service"
+      },
+      {
+        "name": "Medizinische Praxiskoordination",
+        "description": "Medical practice coordination services",
+        "category": "service"
+      },
+      {
+        "name": "Fort- und Weiterbildungen",
+        "description": "Continuing education and training for physicians",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patients",
+        "description": "Individuals seeking medical care"
+      },
+      {
+        "segment": "Health insurance companies",
+        "description": "Companies providing health insurance coverage"
+      },
+      {
+        "segment": "Physicians",
+        "description": "Medical doctors seeking to join the Ärztenetz Thurgau network"
+      }
+    ],
+    "technologies": [
+      "Electronic health records",
+      "Telemedicine",
+      "Health information exchange"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Hausarztmodell",
+      "Managed Care",
+      "Ärztenetz Thurgau",
+      "Medizinische Praxiskoordination",
+      "Fort- und Weiterbildungen",
+      "Health insurance",
+      "Medical care",
+      "Primary care physician"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "eastcare AG",
+        "context": "partner"
+      },
+      {
+        "name": "Ärztegesellschaft Thurgau (ÄTG)",
+        "context": "partner"
+      },
+      {
+        "name": "FMH",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 12,
+  "content_chars": 12105
+}

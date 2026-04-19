@@ -1,0 +1,114 @@
+{
+  "uid": "CHE-107.133.855",
+  "website": "https://grob-ag.ch/",
+  "company": {
+    "uid": "CHE-107.133.855",
+    "name": "Grob AG Gebäudehüllen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lerchentalstrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb einer Bedachungs-, Fassadenbau- und Solaranlagenfirma und einer Spenglerei sowie Ausführen sämtlicher Arbeiten im Bereich der Gebäudehülle. Die Gesellschaft kann Tochtergesellschaften gründen und erwerben sowie Liegenschaften erwerben, belasten, überbauen und veräussern.",
+    "capital": 350000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://grob-ag.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Steildach",
+        "description": "Dachdeckungsarbeiten mit Ziegeln, Schiefer, Holz und anderen Materialien",
+        "category": "product"
+      },
+      {
+        "name": "Flachdach",
+        "description": "Dachdeckungsarbeiten mit Folien und anderen Materialien",
+        "category": "product"
+      },
+      {
+        "name": "Spenglerarbeiten",
+        "description": "Metallverarbeitung für Dächer und Fassaden",
+        "category": "product"
+      },
+      {
+        "name": "Solaranlagen",
+        "description": "Planung und Installation von Solarenergieanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Sanierungen",
+        "description": "Renovierung und Instandhaltung von bestehenden Dächern und Gebäuden",
+        "category": "product"
+      },
+      {
+        "name": "Abdichtungen",
+        "description": "Dichtung von Dächern, Fassaden und anderen Bauteilen",
+        "category": "product"
+      },
+      {
+        "name": "Dachunterhalt",
+        "description": "Wartung und Reparatur von Dächern",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Fachberatung für Dach- und Gebäudeprojekte",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Eigentümer von Einfamilienhäusern und Mehrfamilienhäusern"
+      },
+      {
+        "segment": "Gewerbe und Industrie",
+        "description": "Unternehmen und Institutionen mit Gewerbe- und Industrieimmobilien"
+      },
+      {
+        "segment": "Öffentliche Einrichtungen",
+        "description": "Schulen, Krankenhäuser, Verwaltungsgebäude und andere öffentliche Gebäude"
+      }
+    ],
+    "technologies": [
+      "CNC-Abkantmaschine",
+      "Solartechnik",
+      "Photovoltaikanlagen",
+      "Drohnen",
+      "Kräne",
+      "Hebebühnen"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "OHSAS 18001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Dachdeckung",
+      "Flachdach",
+      "Steildach",
+      "Spenglerarbeiten",
+      "Solarenergie",
+      "Sanierung",
+      "Abdichtung",
+      "Dachunterhalt"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "VELUX",
+        "context": "Partner"
+      },
+      {
+        "name": "Vanilla CMS",
+        "context": "Softwareanbieter"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 16,
+  "content_chars": 12022
+}

@@ -1,0 +1,98 @@
+{
+  "uid": "CHE-177.597.941",
+  "website": "https://www.blumenmarktbar.ch/",
+  "company": {
+    "uid": "CHE-177.597.941",
+    "name": "Blumenmarkt Gastronomie AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Oberer Graben 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9004",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führung und Beratung von Gastronomiebetrieben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.blumenmarktbar.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Frühstück",
+        "description": "Morgendliches Essen mit verschiedenen Optionen",
+        "category": "product"
+      },
+      {
+        "name": "Mittagessen",
+        "description": "Tägliches Essen mit wechselnden Gerichten",
+        "category": "product"
+      },
+      {
+        "name": "Abendessen",
+        "description": "Abendliches Essen mit verschiedenen Optionen",
+        "category": "product"
+      },
+      {
+        "name": "Brunch",
+        "description": "Wochenendliches Essen mit verschiedenen Optionen",
+        "category": "product"
+      },
+      {
+        "name": "Getränke",
+        "description": "Verschiedene Arten von Getränken, einschließlich Wein und Bier",
+        "category": "product"
+      },
+      {
+        "name": "Events",
+        "description": "Veranstaltungen wie Musik- und Party-Events",
+        "category": "service"
+      },
+      {
+        "name": "Reservierungen",
+        "description": "Möglichkeit, Tische und Gruppen zu reservieren",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Einzelgäste",
+        "description": "Individuelle Besucher des Restaurants"
+      },
+      {
+        "segment": "Gruppen",
+        "description": "Gruppen von 6-12 Personen, die Tische reservieren können"
+      },
+      {
+        "segment": "Firmenveranstaltungen",
+        "description": "Unternehmen, die Events und Partys im Restaurant durchführen möchten"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gastronomie",
+      "Restaurant",
+      "Bar",
+      "Frühstück",
+      "Mittagessen",
+      "Abendessen",
+      "Brunch",
+      "Getränke",
+      "Events",
+      "Reservierungen",
+      "Bio-Produkte",
+      "Regionalität"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Demeter Bio-Hof «Feldhof»",
+        "context": "Lieferant für Bio-Produkte"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 2276
+}

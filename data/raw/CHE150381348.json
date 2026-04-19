@@ -1,0 +1,78 @@
+{
+  "uid": "CHE-150.381.348",
+  "website": "https://www.foodtrail.ch/",
+  "company": {
+    "uid": "CHE-150.381.348",
+    "name": "FoodTrail GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Bahnhofstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Organisation und Durchführung kulinarischer und touristischer Angebote. Sie kann Produkte und Dienstleistungen in diesen Bereichen lizenzieren oder handeln und Beratungsleistungen erbringen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen im In- und Ausland beteiligen, gleichartige oder verwandte Unternehmungen erwerben oder errichten, sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern. Sie kann ferner auch Liegenschaften kaufen, belehnen oder verkaufen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.foodtrail.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "FoodTrail",
+        "description": "A guided food tour with riddles and culinary stops",
+        "category": "service"
+      },
+      {
+        "name": "Teamevents",
+        "description": "Team-building events for companies and organizations",
+        "category": "service"
+      },
+      {
+        "name": "Gutscheine",
+        "description": "Gift vouchers for FoodTrail tours",
+        "category": "product"
+      },
+      {
+        "name": "FoodTrail Trophy",
+        "description": "A loyalty program with rewards and points",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Tourists",
+        "description": "Individual travelers and groups exploring Switzerland"
+      },
+      {
+        "segment": "Companies",
+        "description": "Organizations and teams looking for team-building events"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children looking for a fun and educational experience"
+      },
+      {
+        "segment": "Foodies",
+        "description": "Individuals and groups interested in culinary experiences"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "FoodTour",
+      "Switzerland",
+      "TeamBuilding",
+      "CulinaryExperience",
+      "Riddles",
+      "GuidedTour",
+      "GiftVouchers",
+      "LoyaltyProgram"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 12056
+}

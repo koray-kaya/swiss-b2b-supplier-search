@@ -1,0 +1,123 @@
+{
+  "uid": "CHE-114.398.749",
+  "website": "https://www.naturgefahr.ch",
+  "company": {
+    "uid": "CHE-114.398.749",
+    "name": "Egli Engineering AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bogenstrasse 14",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Unabhängige und erstklassige Beratung, Schulung, Analyse und Planung in den Bereichen Naturgefahren, Risikomanagement und Wasserbau. Die Gesellschaft kann gleichartige oder verwandte Unternehmungen übernehmen oder gründen, Grundstücke und Liegenschaften erwerben, überbauen, verkaufen und belasten sowie durch Beschluss des Verwaltungsrates in der Schweiz oder im Ausland Zweigniederlassungen und Agenturen errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.naturgefahr.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Flood protection",
+        "description": "Protection against floods, heavy rain, and surface water",
+        "category": "product"
+      },
+      {
+        "name": "Intervention planning",
+        "description": "Planning for emergency situations, including flood protection and natural hazard management",
+        "category": "service"
+      },
+      {
+        "name": "Climate change consulting",
+        "description": "Consulting services for climate change, drought, and heat management",
+        "category": "service"
+      },
+      {
+        "name": "Hazard and risk analysis",
+        "description": "Analysis of natural hazards, including wind, hail, and landslide risks",
+        "category": "service"
+      },
+      {
+        "name": "Training and research",
+        "description": "Training and research services for natural hazard management and risk analysis",
+        "category": "service"
+      },
+      {
+        "name": "Hydraulics engineering",
+        "description": "Engineering services for hydroelectric power and water management",
+        "category": "product"
+      },
+      {
+        "name": "Property protection",
+        "description": "Protection of properties against natural hazards, including floods, landslides, and wind",
+        "category": "product"
+      },
+      {
+        "name": "Modelling and simulation",
+        "description": "Modelling and simulation services for natural hazard management and risk analysis",
+        "category": "service"
+      },
+      {
+        "name": "Certification and compliance",
+        "description": "Certification and compliance services for natural hazard management and risk analysis",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Local authorities",
+        "description": "Municipalities, cities, and regional governments"
+      },
+      {
+        "segment": "Private property owners",
+        "description": "Individuals and companies owning properties in hazard-prone areas"
+      },
+      {
+        "segment": "Insurance companies",
+        "description": "Companies providing insurance coverage for natural hazards"
+      },
+      {
+        "segment": "Construction and engineering companies",
+        "description": "Companies involved in construction, engineering, and infrastructure development"
+      },
+      {
+        "segment": "Environmental organizations",
+        "description": "Organizations focused on environmental conservation and sustainability"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "GIS mapping",
+      "Hydraulic modelling",
+      "Climate modelling",
+      "Risk analysis software"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "natural hazard management",
+      "risk analysis",
+      "flood protection",
+      "climate change",
+      "hydraulics engineering",
+      "property protection",
+      "modelling and simulation",
+      "certification and compliance"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Egli Engineering AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 11939
+}

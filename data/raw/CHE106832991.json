@@ -1,0 +1,83 @@
+{
+  "uid": "CHE-106.832.991",
+  "website": "https://alro-hotel.ch/",
+  "company": {
+    "uid": "CHE-106.832.991",
+    "name": "Alro Hotel GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Wildeggstrasse 40",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb von Hotels und Gastronomiebetrieben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie Grundstücke erwerben, halten und veräussern. [Aufgrund geänderter Eintragungspraxis]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://alro-hotel.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Strategieberatung",
+        "description": "Erarbeitung innovativer und bedarfsgerechter Strategien und Konzepte",
+        "category": "service"
+      },
+      {
+        "name": "Betriebsanalyse",
+        "description": "Analyse der Wettbewerbssituation und Zielgruppen",
+        "category": "service"
+      },
+      {
+        "name": "Personal Coaching",
+        "description": "Funktionsbeschriebe, Schulungen, Team Coaching und Mediation",
+        "category": "service"
+      },
+      {
+        "name": "Managementberatung",
+        "description": "Begleitung bei der Erarbeitung von Businessplänen",
+        "category": "service"
+      },
+      {
+        "name": "Einrichtung und Dekoration",
+        "description": "Unterstützung bei Innen- und Aussenarchitektur",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Hoteliers",
+        "description": "Betreiber von Hotels und Restaurants"
+      },
+      {
+        "segment": "Gastronomen",
+        "description": "Betreiber von Restaurants und Gastronomiebetrieben"
+      },
+      {
+        "segment": "Verpächter",
+        "description": "Verpächter von Immobilien und Betrieben"
+      },
+      {
+        "segment": "Eigentümer",
+        "description": "Eigentümer von Hotels, Restaurants und Immobilien"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Hotelberatung",
+      "Gastronomieberatung",
+      "Strategieberatung",
+      "Betriebsanalyse",
+      "Personal Coaching",
+      "Managementberatung",
+      "Einrichtung",
+      "Dekoration"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 3663
+}

@@ -1,0 +1,132 @@
+{
+  "uid": "CHE-108.367.545",
+  "website": "https://www.brlogistik.ch/",
+  "company": {
+    "uid": "CHE-108.367.545",
+    "name": "B+R Logistik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Fürstenlandstrasse 96",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Vertriebswesen und in der Distribution. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.brlogistik.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Warenlagerung",
+        "description": "Lagerung von Waren in der Schweiz",
+        "category": "service"
+      },
+      {
+        "name": "Verteilung",
+        "description": "Verteilung von Waren in der EU und der Schweiz",
+        "category": "service"
+      },
+      {
+        "name": "Kundenservice",
+        "description": "Kundenservice und Telefonvertretung",
+        "category": "service"
+      },
+      {
+        "name": "Warenhandling",
+        "description": "Warenhandling und -verteilung",
+        "category": "service"
+      },
+      {
+        "name": "Retourenhandling",
+        "description": "Retourenhandling in der Schweiz und Export",
+        "category": "service"
+      },
+      {
+        "name": "Database-Lösungen",
+        "description": "Database-Lösungen und CRM-Systeme",
+        "category": "product"
+      },
+      {
+        "name": "Direktmarketing",
+        "description": "Direktmarketing und Versand",
+        "category": "service"
+      },
+      {
+        "name": "Logistik-Service",
+        "description": "Logistik-Service von A bis Z",
+        "category": "service"
+      },
+      {
+        "name": "Transporte",
+        "description": "Transporte und Zustellung von Paketen und Stückgutsendungen",
+        "category": "service"
+      },
+      {
+        "name": "Firmenvertretung",
+        "description": "Firmenvertretung und Telefonvertretung",
+        "category": "service"
+      },
+      {
+        "name": "Software",
+        "description": "Software-Lösungen für Logistik und Vertrieb",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Klein- und Mittelunternehmen in der Schweiz und der EU"
+      },
+      {
+        "segment": "Internationale Unternehmen",
+        "description": "Internationale Unternehmen mit Niederlassungen in der Schweiz oder der EU"
+      },
+      {
+        "segment": "Hersteller",
+        "description": "Hersteller von Waren und Gütern"
+      },
+      {
+        "segment": "Lieferanten",
+        "description": "Lieferanten von Waren und Gütern"
+      },
+      {
+        "segment": "Online-Händler",
+        "description": "Online-Händler und Versandhändler"
+      }
+    ],
+    "technologies": [
+      "CRM-Systeme",
+      "Database-Lösungen",
+      "ERP-Systeme",
+      "Transportmanagement-Systeme",
+      "Logistik-Software"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Logistik",
+      "Vertrieb",
+      "Warenlagerung",
+      "Kundenservice",
+      "Direktmarketing",
+      "Transporte",
+      "Software",
+      "Database-Lösungen",
+      "CRM-Systeme"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Google",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 12001
+}

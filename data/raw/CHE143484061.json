@@ -1,0 +1,100 @@
+{
+  "uid": "CHE-143.484.061",
+  "website": "https://www.storchen.theater/",
+  "company": {
+    "uid": "CHE-143.484.061",
+    "name": "kinder.musical.theater Storchen GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Magnihalden 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb eines Theaters einschliesslich Theater-Schulbetrieb, den Verkauf von Merchandising-Artikeln, den Vertrieb von Einrichtungsgegenständen sowie das Anbieten von Produkten und Dienstleistungen der Gastronomie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Anpassung aufgrund geänderter Eintragungspraxis.]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.storchen.theater/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Theaterkurse",
+        "description": "Theater courses for children and youth",
+        "category": "service"
+      },
+      {
+        "name": "Ferienkurse",
+        "description": "Holiday courses for children",
+        "category": "service"
+      },
+      {
+        "name": "Musical Productions",
+        "description": "Production of musicals for children",
+        "category": "product"
+      },
+      {
+        "name": "Theater Productions",
+        "description": "Production of theater plays for children",
+        "category": "product"
+      },
+      {
+        "name": "Gesangsstunden",
+        "description": "Singing lessons for children",
+        "category": "service"
+      },
+      {
+        "name": "Klavierstunden",
+        "description": "Piano lessons for children",
+        "category": "service"
+      },
+      {
+        "name": "Ticket Sales",
+        "description": "Sale of tickets for musical and theater productions",
+        "category": "service"
+      },
+      {
+        "name": "Gutschein",
+        "description": "Gift vouchers for musical and theater productions",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Children",
+        "description": "Children aged 6-14 years"
+      },
+      {
+        "segment": "Youth",
+        "description": "Youth aged 15-25 years"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children"
+      },
+      {
+        "segment": "Schools",
+        "description": "Schools and educational institutions"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Theater",
+      "Musical",
+      "Kinder",
+      "Jugend",
+      "Kurse",
+      "Ferienkurse",
+      "Gesang",
+      "Klavier",
+      "Tickets",
+      "Gutschein"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 12019
+}

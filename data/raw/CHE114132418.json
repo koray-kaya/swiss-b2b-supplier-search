@@ -1,0 +1,145 @@
+{
+  "uid": "CHE-114.132.418",
+  "website": "https://elog.ch",
+  "company": {
+    "uid": "CHE-114.132.418",
+    "name": "elog Energielogistik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Kreuzackerstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft erbringt Dienstleistungen im Bereich der Energie-Informationslogistik und damit verwandten Tätigkeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an andern Unternehmen im In- und Ausland beteiligen. Die Gesellschaft ist berechtigt, im In- und Ausland Grundeigentum, Gebäude, Anlagen und Einrichtungen sowie Lizenzen, Patente und andere immaterielle Güterrechte zu erwerben, zu veräussern und zu verwalten. Sie kann auch Finanzierungen durchführen sowie für eigene und fremde Rechnung alle Geschäfte tätigen, die in den Rahmen des voranstehenden Zwecks fallen oder ihn direkt oder indirekt zu fördern geeignet sind. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 600000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://elog.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "EigenverbrauchPLUS",
+        "description": "Enables customers to use locally produced energy more efficiently and sustainably",
+        "category": "product"
+      },
+      {
+        "name": "Smart Power Management",
+        "description": "Supports the development of intelligent, efficient, and flexible power supply",
+        "category": "service"
+      },
+      {
+        "name": "Product Management",
+        "description": "Helps energy suppliers position their products economically, legally, and market-oriented",
+        "category": "service"
+      },
+      {
+        "name": "Datamanagement",
+        "description": "Digitalizes energy processes sustainably with a system that connects everything and works simply",
+        "category": "service"
+      },
+      {
+        "name": "Work Order Management",
+        "description": "A order-based meter data collection and device replacement system",
+        "category": "service"
+      },
+      {
+        "name": "Lastmanagement",
+        "description": "Reduces peak loads through targeted control of consumption",
+        "category": "service"
+      },
+      {
+        "name": "Energiebilanzierung",
+        "description": "Transparent breakdown of energy flows for network and market",
+        "category": "service"
+      },
+      {
+        "name": "Netzkonvergenz & Flexibilität",
+        "description": "Supports the construction of bidirectional, flexible networks",
+        "category": "service"
+      },
+      {
+        "name": "Energiebeschaffung & HKN",
+        "description": "Integration of origin certificates and procurement strategies",
+        "category": "service"
+      },
+      {
+        "name": "Smart Power Simulationen",
+        "description": "Scenario-based network planning and product development",
+        "category": "service"
+      },
+      {
+        "name": "Portfolio Management",
+        "description": "Supports the achievement of economic success by functioning as an interface between sales and trading",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Energy suppliers",
+        "description": "Companies that supply energy to customers"
+      },
+      {
+        "segment": "Gemeinden",
+        "description": "Municipalities that manage energy distribution and consumption"
+      },
+      {
+        "segment": "Netzbetreiber",
+        "description": "Network operators that manage energy transmission and distribution"
+      },
+      {
+        "segment": "Energieversorger",
+        "description": "Energy providers that generate, transmit, and distribute energy"
+      }
+    ],
+    "technologies": [
+      "Smart Metering",
+      "EDM-System",
+      "innosolvenergy Abrechnungssystem",
+      "Zeitreihenmodul",
+      "Smart Power Management-Systeme",
+      "Fernleittechnik-Systeme"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Energielogistik",
+      "Smart Power Management",
+      "EigenverbrauchPLUS",
+      "Datamanagement",
+      "Energy efficiency",
+      "Renewable energy",
+      "Energy management",
+      "Grid management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "EW Wald AG",
+        "context": "customer"
+      },
+      {
+        "name": "Gemeindeverwaltung Rorschacherberg",
+        "context": "customer"
+      },
+      {
+        "name": "Technische Betriebe Waldkirch",
+        "context": "customer"
+      },
+      {
+        "name": "Abraxas",
+        "context": "partner"
+      },
+      {
+        "name": "IBG",
+        "context": "partner"
+      },
+      {
+        "name": "innosolvenergy",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 12068
+}

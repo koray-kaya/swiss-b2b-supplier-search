@@ -1,0 +1,109 @@
+{
+  "uid": "CHE-107.529.259",
+  "website": "https://www.kansani.ch/",
+  "company": {
+    "uid": "CHE-107.529.259",
+    "name": "Kansani Immobilien AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Haggenstrasse 141",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Kaufen, Verkaufen, Halten und die Verwaltung von Liegenschaften. Die Gesellschaft kann Rechte und Patente aller Art erwerben, die von ihr geschaffene oder unterhaltene Infrastruktur Dritten zur Verfügung stellen, Veranstaltungen jeder Art, welche mit ihrem Zweck im Zusammenhang stehen, fördern unterstützen oder selber durchführen, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für verbundene Gesellschaften und Dritte abgeben. Die Gesellschaft kann ferner alle Geschäfte vornehmen, welche zum Gedeihen der Gesellschaft beitragen.",
+    "capital": 360000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.kansani.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Inliner-Sanierungen",
+        "description": "Sanierung von Abwasserkanälen mit Inlinern",
+        "category": "service"
+      },
+      {
+        "name": "Roboter-Sanierungen",
+        "description": "Sanierung von Abwasserkanälen mit Robotern",
+        "category": "service"
+      },
+      {
+        "name": "Hausanschluss-Sanierungen",
+        "description": "Sanierung von Hausanschlüssen mit Epoxy- oder Polyesterharz durchtränkten Inlinern",
+        "category": "service"
+      },
+      {
+        "name": "Kanalsanierungen",
+        "description": "Sanierung von Abwasserkanälen mit verschiedenen Verfahren",
+        "category": "service"
+      },
+      {
+        "name": "Dichtheitsprüfungen",
+        "description": "Prüfung der Dichtheit von Abwasserkanälen",
+        "category": "service"
+      },
+      {
+        "name": "Kanal-TV-Untersuchungen",
+        "description": "Untersuchung von Abwasserkanälen mit TV-Kameras",
+        "category": "service"
+      },
+      {
+        "name": "Schadensbehebung",
+        "description": "Behebung von Schäden an Abwasserkanälen",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Beratung zu Kanalsanierungen und Abwasserkanälen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Eigentümer von privaten Grundstücken mit Abwasserkanälen"
+      },
+      {
+        "segment": "Öffentliche Einrichtungen",
+        "description": "Städte, Gemeinden und andere öffentliche Einrichtungen mit Abwasserkanälen"
+      },
+      {
+        "segment": "Industrie und Gewerbe",
+        "description": "Unternehmen mit Abwasserkanälen"
+      }
+    ],
+    "technologies": [
+      "KA-TE-System",
+      "UV-Licht-System",
+      "Warmwasser-System",
+      "Partliner-System",
+      "Dampf-System",
+      "LED-System",
+      "Roboter-Systeme",
+      "Inliner-Systeme"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Kanalsanierung",
+      "Abwasserkanal",
+      "Inliner",
+      "Roboter",
+      "Sanierung",
+      "Dichtheitsprüfung",
+      "Kanal-TV-Untersuchung",
+      "Schadensbehebung",
+      "Beratung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "KA-TE SYSTEM AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 8,
+  "content_chars": 10439
+}

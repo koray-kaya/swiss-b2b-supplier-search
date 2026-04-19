@@ -1,0 +1,243 @@
+[
+  {
+    "id": "q01",
+    "center_uid": "CHE-101.908.865",
+    "center_name": "Gysi & Partner AG",
+    "query_type": "material_supplier",
+    "semantic_query": "ISO 9001 certified supplier of stainless steel sheets, aluminum profiles, and carbon steel plates for laser cutting and precision metalworking",
+    "metadata_filters": {
+      "legal_form": "AG"
+    },
+    "reasoning": "Metal fabrication company needs raw metal materials from established AG companies. ISO 9001 requirement moved to semantic query."
+  },
+  {
+    "id": "q02",
+    "center_uid": "CHE-102.036.676",
+    "center_name": "Klarer Fenster AG",
+    "query_type": "material_supplier",
+    "semantic_query": "Timber profiles, aluminum cladding, and insulation glass units for window and door manufacturing, preferably ISO 9001 certified",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "min_capital": 100000
+    },
+    "reasoning": "Window manufacturer needs materials from established companies with sufficient capital."
+  },
+  {
+    "id": "q03",
+    "center_uid": "CHE-100.356.704",
+    "center_name": "All4Labels Schweiz AG",
+    "query_type": "material_supplier",
+    "semantic_query": "Self-adhesive label stock, PET films, and food-grade packaging inks for label and packaging printing with food safety certifications",
+    "metadata_filters": {
+      "canton": "SG"
+    },
+    "reasoning": "Label printer needs packaging materials from local SG suppliers for logistics efficiency."
+  },
+  {
+    "id": "q04",
+    "center_uid": "CHE-102.473.516",
+    "center_name": "Plaston AG",
+    "query_type": "component_supplier",
+    "semantic_query": "Plastic injection molded handles, latches, hinges, and foam inserts for industrial carrying cases, with CNC machining capability",
+    "metadata_filters": {
+      "canton": "SG",
+      "legal_form": "AG"
+    },
+    "reasoning": "Industrial case manufacturer needs plastic components from local AG companies. CNC requirement in semantic query."
+  },
+  {
+    "id": "q05",
+    "center_uid": "CHE-105.966.933",
+    "center_name": "HAUG Sauer Kompressoren AG",
+    "query_type": "component_supplier",
+    "semantic_query": "Precision pistons, cylinders, valves, and sealing components for industrial compressor systems, ISO 9001 quality standard required",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "min_capital": 100000
+    },
+    "reasoning": "Compressor manufacturer needs precision components from established AG companies."
+  },
+  {
+    "id": "q06",
+    "center_uid": "CHE-105.927.241",
+    "center_name": "Fatzer AG",
+    "query_type": "component_supplier",
+    "semantic_query": "High-tensile steel wire, zinc-coated strands, and rope fittings for cable and rope manufacturing, ISO 9001 certified",
+    "metadata_filters": {
+      "min_capital": 100000
+    },
+    "reasoning": "Wire rope manufacturer needs steel components from companies with solid capital base."
+  },
+  {
+    "id": "q07",
+    "center_uid": "CHE-104.801.904",
+    "center_name": "Hoffmann Technics AG",
+    "query_type": "service_provider",
+    "semantic_query": "CNC precision machining services, surface treatment, and heat treatment for mechanical components, ISO 9001 quality management",
+    "metadata_filters": {
+      "canton": "SG"
+    },
+    "reasoning": "Precision mechanics company needs local machining subcontractors in SG canton."
+  },
+  {
+    "id": "q08",
+    "center_uid": "CHE-102.634.564",
+    "center_name": "Debrunner Metallservice AG",
+    "query_type": "service_provider",
+    "semantic_query": "Steel cutting, slitting, and surface coating services for metal distribution with ISO 9001 and ISO 14001 quality and environmental standards",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "canton": "SG"
+    },
+    "reasoning": "Metal distributor needs cutting/coating services from local established firms."
+  },
+  {
+    "id": "q09",
+    "center_uid": "CHE-105.964.650",
+    "center_name": "IBG Engineering AG",
+    "query_type": "service_provider",
+    "semantic_query": "Electrical installation, HVAC commissioning, and building automation services for industrial facilities",
+    "metadata_filters": {
+      "canton": "SG"
+    },
+    "reasoning": "Industrial engineering firm needs local electrical and HVAC subcontractors."
+  },
+  {
+    "id": "q10",
+    "center_uid": "CHE-109.088.421",
+    "center_name": "Bäckerei Schwyter AG",
+    "query_type": "equipment_supplier",
+    "semantic_query": "Commercial bakery ovens, dough mixers, and refrigeration equipment for artisan bread production",
+    "metadata_filters": {
+      "legal_form": "AG"
+    },
+    "reasoning": "Artisan bakery needs equipment from established AG companies."
+  },
+  {
+    "id": "q11",
+    "center_uid": "CHE-110.225.506",
+    "center_name": "Biotta AG",
+    "query_type": "equipment_supplier",
+    "semantic_query": "Juice pasteurization systems, aseptic filling machines, and bottle labeling equipment for beverage production with food safety standards",
+    "metadata_filters": {
+      "min_capital": 100000
+    },
+    "reasoning": "Beverage producer needs production equipment from companies with solid financial standing."
+  },
+  {
+    "id": "q12",
+    "center_uid": "CHE-483.606.509",
+    "center_name": "Lindenmann Engineering GmbH",
+    "query_type": "equipment_supplier",
+    "semantic_query": "Industrial welding robots, CNC lathes, and quality measurement instruments for precision manufacturing",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "min_capital": 100000
+    },
+    "reasoning": "Engineering firm needs manufacturing equipment from established AG companies."
+  },
+  {
+    "id": "q13",
+    "center_uid": "CHE-102.064.313",
+    "center_name": "SCHOTT Pharma Schweiz AG",
+    "query_type": "consulting_partner",
+    "semantic_query": "ISO 13485 quality management consulting, cleanroom validation, and pharmaceutical regulatory compliance advisory",
+    "metadata_filters": {
+      "canton": "SG"
+    },
+    "reasoning": "Pharma company needs local regulatory consulting partners."
+  },
+  {
+    "id": "q14",
+    "center_uid": "CHE-102.570.674",
+    "center_name": "acrevis Management AG",
+    "query_type": "consulting_partner",
+    "semantic_query": "Cybersecurity consulting, ISO 27001 implementation, and IT audit services for financial institutions",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "canton": "SG"
+    },
+    "reasoning": "Bank needs local IT security consulting from established AG firms."
+  },
+  {
+    "id": "q15",
+    "center_uid": "CHE-329.681.043",
+    "center_name": "Health Yourself AG",
+    "query_type": "consulting_partner",
+    "semantic_query": "Medical device regulatory consulting, CE marking advisory, and clinical data management for diagnostics",
+    "metadata_filters": {
+      "legal_form": "AG"
+    },
+    "reasoning": "Health diagnostics startup needs regulatory consulting from established AG firms."
+  },
+  {
+    "id": "q16",
+    "center_uid": "CHE-100.356.704",
+    "center_name": "All4Labels Schweiz AG",
+    "query_type": "logistics_provider",
+    "semantic_query": "Pallet transport, warehousing, and domestic freight forwarding for packaging and label products in eastern Switzerland",
+    "metadata_filters": {
+      "canton": "SG"
+    },
+    "reasoning": "Label manufacturer needs local logistics partners in SG canton."
+  },
+  {
+    "id": "q17",
+    "center_uid": "CHE-101.831.530",
+    "center_name": "Filtrox Immobilien AG",
+    "query_type": "logistics_provider",
+    "semantic_query": "International air freight, customs brokerage, and temperature-controlled logistics for filtration products, ISO 9001 preferred",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "min_capital": 100000
+    },
+    "reasoning": "Filtration manufacturer needs reliable international logistics from established companies."
+  },
+  {
+    "id": "q18",
+    "center_uid": "CHE-102.206.872",
+    "center_name": "FEAG Internationale Transporte AG",
+    "query_type": "logistics_provider",
+    "semantic_query": "Bonded warehouse facilities, container drayage, and last-mile delivery services in Switzerland",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "canton": "SG"
+    },
+    "reasoning": "International freight company needs local warehouse and delivery partners."
+  },
+  {
+    "id": "q19",
+    "center_uid": "CHE-104.300.855",
+    "center_name": "Contool St. Gallen AG",
+    "query_type": "technology_partner",
+    "semantic_query": "ERP system implementation with SAP expertise, business intelligence dashboards, and cloud migration services",
+    "metadata_filters": {
+      "canton": "SG"
+    },
+    "reasoning": "Business consultancy needs local technology partners. SAP requirement in semantic query."
+  },
+  {
+    "id": "q20",
+    "center_uid": "CHE-105.555.062",
+    "center_name": "icare sales&services Dialogmarketing AG",
+    "query_type": "technology_partner",
+    "semantic_query": "CRM platform integration, voicebot development, and AI-powered customer analytics with ISO 27001 data security",
+    "metadata_filters": {
+      "legal_form": "AG",
+      "canton": "SG"
+    },
+    "reasoning": "Call center needs local technology partners with security credentials."
+  },
+  {
+    "id": "q21",
+    "center_uid": "CHE-104.812.919",
+    "center_name": "IGS Informatikgesellschaft für Sozialversicherungen GmbH",
+    "query_type": "technology_partner",
+    "semantic_query": "Cloud infrastructure hosting, DevOps automation, and data security solutions for SaaS applications with ISO 27001 certification",
+    "metadata_filters": {
+      "canton": "SG",
+      "min_capital": 100000
+    },
+    "reasoning": "SaaS provider needs local cloud/security partners with solid capital base."
+  }
+]

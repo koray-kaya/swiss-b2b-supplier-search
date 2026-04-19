@@ -1,0 +1,166 @@
+{
+  "uid": "CHE-329.681.043",
+  "website": "https://yourself.health/",
+  "company": {
+    "uid": "CHE-329.681.043",
+    "name": "Health Yourself AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lerchenfeldstrasse 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Vertrieb von und vereinfachten Zugang zu medizinischen Produkten, die Vermittlung von medizinischer Behandlung und die Bereitstellung von medizinischen Informationen. Die Gesellschaft kann alle Geschäfte tätigen, die mit diesem Hauptzweck in Verbindung stehen. Die Gesellschaft kann sowohl auf eigene als auch auf Rechnung Dritter alle finanziellen, gewerblichen und industriellen Tätigkeiten vornehmen, die direkt oder indirekt mit dem Unternehmenszweck zusammenhängen. Sie kann sich an anderen Unternehmen beteiligen und Niederlassungen und Tochtergesellschaften im In- und Ausland errichten. Sie kann Immobilien erwerben, halten und veräussern.",
+    "capital": 152022.86,
+    "capital_currency": "CHF",
+    "website_url": "https://yourself.health/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Vitamin & Nutrient Test",
+        "description": "Checks vitamin and nutrient levels to avoid symptoms such as ongoing tiredness and mood disorders",
+        "category": "product"
+      },
+      {
+        "name": "Testosterone Check",
+        "description": "Checks testosterone levels",
+        "category": "product"
+      },
+      {
+        "name": "STD Test",
+        "description": "Tests for sexually transmitted infections",
+        "category": "product"
+      },
+      {
+        "name": "Allergy Test",
+        "description": "Tests for allergies",
+        "category": "product"
+      },
+      {
+        "name": "Check-Up from Home",
+        "description": "Tests for most important health risks from the comfort of home",
+        "category": "product"
+      },
+      {
+        "name": "Cardiovascular & Diabetes Risk Check",
+        "description": "Checks for cardiovascular risk factors and diabetes",
+        "category": "product"
+      },
+      {
+        "name": "Ovarian Reserve Test",
+        "description": "Checks ovarian reserve and fertility",
+        "category": "product"
+      },
+      {
+        "name": "Weight Loss Program",
+        "description": "Offers weight loss medication and online consultation with a partner doctor",
+        "category": "service"
+      },
+      {
+        "name": "Online Consultation with Partner Doctor",
+        "description": "Provides online consultation with a partner doctor for various health issues",
+        "category": "service"
+      },
+      {
+        "name": "Phone Consultation with Gynaecologist",
+        "description": "Provides phone consultation with a partner gynaecologist to discuss test results and family planning options",
+        "category": "service"
+      },
+      {
+        "name": "Health Check-ups from Home for Employees",
+        "description": "Offers health check-ups from home for employees to keep them healthy and avoid sick leave risks",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "Private individuals looking for health tests and services"
+      },
+      {
+        "segment": "Companies",
+        "description": "Businesses looking to provide health services to their employees"
+      },
+      {
+        "segment": "Health Insurance Companies",
+        "description": "Health insurance companies looking to partner with Health Yourself AG"
+      },
+      {
+        "segment": "Patients",
+        "description": "Patients looking for easily accessible healthcare services"
+      }
+    ],
+    "technologies": [
+      "Certified devices for self-collection of capillary blood samples",
+      "State-of-the-art diagnostic devices",
+      "Online platform for test results and doctor's reports",
+      "Vaginal swab for HPV screening"
+    ],
+    "certifications": [
+      "ISO 13485 compliant quality management"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Health tests",
+      "Vitamin and nutrient tests",
+      "STD tests",
+      "Allergy tests",
+      "Check-ups from home",
+      "Cardiovascular and diabetes risk checks",
+      "Ovarian reserve tests",
+      "Weight loss programs",
+      "Online consultations",
+      "Phone consultations",
+      "Health insurance",
+      "Partner doctors",
+      "State-of-the-art diagnostic devices"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Atupri",
+        "context": "partner"
+      },
+      {
+        "name": "Sanitas",
+        "context": "partner"
+      },
+      {
+        "name": "CSS",
+        "context": "partner"
+      },
+      {
+        "name": "Sonic Suisse",
+        "context": "laboratory partner"
+      },
+      {
+        "name": "Medisyn",
+        "context": "laboratory partner"
+      },
+      {
+        "name": "Bioanalytica",
+        "context": "laboratory partner"
+      },
+      {
+        "name": "MCL / Dr.",
+        "context": "laboratory partner"
+      },
+      {
+        "name": "LEALY",
+        "context": "partner"
+      },
+      {
+        "name": "Zur Rose",
+        "context": "partner"
+      },
+      {
+        "name": "Humanum",
+        "context": "group practice"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 23,
+  "content_chars": 11969
+}

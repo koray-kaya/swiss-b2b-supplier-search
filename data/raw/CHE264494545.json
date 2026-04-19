@@ -1,0 +1,149 @@
+{
+  "uid": "CHE-264.494.545",
+  "website": "https://fides.ch",
+  "company": {
+    "uid": "CHE-264.494.545",
+    "name": "FIDES AG Consulting für Hotellerie, Gastronomie & Tourismus",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "St.Jakob-Strasse 87",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die strategische Hotelberatung für Betreiber, Investoren und Immobilienentwickler in den Bereichen: Feasibility, Betreibersuche, Investorensuche, Kauf und Verkauf, Finanzierung, Operating, Project Management, Vertragswesen, VR Mandate. Die Gesellschaft kann insbesondere Lizenzen, Patente und Marken erwerben, verkaufen, ausüben und veräussern. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://fides.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fides ONE",
+        "description": "A multibanking platform for treasury management",
+        "category": "product"
+      },
+      {
+        "name": "Hybrid Service Bureau",
+        "description": "A service for managing bank communications and transactions",
+        "category": "service"
+      },
+      {
+        "name": "Cash Management",
+        "description": "A solution for managing cash flows and transactions",
+        "category": "product"
+      },
+      {
+        "name": "Payments Management",
+        "description": "A service for managing payments and transactions",
+        "category": "service"
+      },
+      {
+        "name": "ERP & TMS Integration",
+        "description": "A solution for integrating treasury management with enterprise resource planning and treasury management systems",
+        "category": "product"
+      },
+      {
+        "name": "Validation",
+        "description": "A service for validating transactions and data",
+        "category": "service"
+      },
+      {
+        "name": "ONEConnect",
+        "description": "A solution for connecting to multiple banks and financial institutions",
+        "category": "product"
+      },
+      {
+        "name": "ONEReport",
+        "description": "A solution for reporting and analytics",
+        "category": "product"
+      },
+      {
+        "name": "ONEPay",
+        "description": "A solution for managing payments",
+        "category": "product"
+      },
+      {
+        "name": "ONEPool",
+        "description": "A solution for managing cash pooling",
+        "category": "product"
+      },
+      {
+        "name": "ONETransform",
+        "description": "A solution for transforming and converting data",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Corporate Treasury",
+        "description": "Large corporations and multinational companies"
+      },
+      {
+        "segment": "Financial Institutions",
+        "description": "Banks, payment providers, and other financial institutions"
+      },
+      {
+        "segment": "Energy",
+        "description": "Companies in the energy sector, such as AES Corporation"
+      },
+      {
+        "segment": "Building Materials",
+        "description": "Companies in the building materials sector, such as Holcim"
+      },
+      {
+        "segment": "Travel and Tourism",
+        "description": "Companies in the travel and tourism sector, such as GetYourGuide"
+      }
+    ],
+    "technologies": [
+      "Swift",
+      "EBICS",
+      "API",
+      "HOST-TO-HOST",
+      "WEBSFTP",
+      "ISO 20022"
+    ],
+    "certifications": [
+      "Certified Swift Service Bureau"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "treasury management",
+      "multibanking",
+      "cash management",
+      "payments management",
+      "ERP integration",
+      "TMS integration",
+      "Swift connectivity",
+      "bank connectivity",
+      "financial institutions",
+      "corporate treasury"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Holcim",
+        "context": "customer"
+      },
+      {
+        "name": "AES Corporation",
+        "context": "customer"
+      },
+      {
+        "name": "Payoneer",
+        "context": "customer"
+      },
+      {
+        "name": "Credit Suisse",
+        "context": "partner"
+      },
+      {
+        "name": "GetYourGuide",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 50,
+  "content_chars": 10839
+}

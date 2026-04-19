@@ -1,0 +1,111 @@
+{
+  "uid": "CHE-109.510.851",
+  "website": "https://www.ebka.ch",
+  "company": {
+    "uid": "CHE-109.510.851",
+    "name": "Ebneter Kaffeemaschinen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Ikarusstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit Produkten aller Art, insbesondere Kaffeemaschinen und Zugehör für den Gastrobereich sowie das Erbringen der dazugehörenden Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+    "capital": 200000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ebka.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Cafina XT6",
+        "description": "Innovative milchsystem for coffee machines",
+        "category": "product"
+      },
+      {
+        "name": "Cafina CT8",
+        "description": "Innovative milchsystem for coffee machines with high hourly output",
+        "category": "product"
+      },
+      {
+        "name": "Cafina Life",
+        "description": "Coffee machine with precise grinder and semi-automatic functionality",
+        "category": "product"
+      },
+      {
+        "name": "Cafina XT8",
+        "description": "Coffee machine with various milchschäum options and high hot water output",
+        "category": "product"
+      },
+      {
+        "name": "Cafina XT7",
+        "description": "Coffee machine with high technical quality and modern design",
+        "category": "product"
+      },
+      {
+        "name": "Cafina XT5",
+        "description": "Coffee machine with slim design and customizable lighting",
+        "category": "product"
+      },
+      {
+        "name": "Cafina XT4",
+        "description": "Entry-level coffee machine for professional use",
+        "category": "product"
+      },
+      {
+        "name": "Melitta Cup / Filterkaffeemaschinen",
+        "description": "Various coffee systems from Melitta",
+        "category": "product"
+      },
+      {
+        "name": "Kaffeemaschinen-Beratung",
+        "description": "Personalized consulting for coffee machines",
+        "category": "service"
+      },
+      {
+        "name": "Kaffeemaschinen-Wartung",
+        "description": "Maintenance and repair of coffee machines",
+        "category": "service"
+      },
+      {
+        "name": "Kaffeemaschinen-Programmierung",
+        "description": "Programming of coffee machines",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gastgewerbe",
+        "description": "Hospitality industry"
+      },
+      {
+        "segment": "Professionelle Kaffeezubereitung",
+        "description": "Professional coffee preparation"
+      }
+    ],
+    "technologies": [
+      "Kaffeemaschinen-Technologie",
+      "Milchsystem-Technologie"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Kaffeemaschinen",
+      "Cafina",
+      "Melitta",
+      "Kaffeezubereitung",
+      "Gastgewerbe",
+      "Professionelle Kaffeezubereitung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Melitta",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 4142
+}

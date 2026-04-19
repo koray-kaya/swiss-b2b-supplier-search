@@ -1,0 +1,94 @@
+{
+  "uid": "CHE-107.705.591",
+  "website": "https://businesscreation.com/",
+  "company": {
+    "uid": "CHE-107.705.591",
+    "name": "Business Creation Investments AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bogenstrasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringen von Beratungsdienstleistungen im Bereiche von Unternehmungsumstrukturierungen und sonstige Beratungsdienstleistungen, insbesondere im Bereich Verwaltung, Handel und Finanzierung; Übernahme von Leitungs- und Managementfunktionen. Die Gesellschaft kann Lizenzen erwerben, halten und veräussern, sich an anderen Gesellschaften im In- und Ausland beteiligen sowie Grundstücke erwerben, halten und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://businesscreation.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Business Redevelopment Solutions",
+        "description": "Comprehensive solutions for situations involving factory closures",
+        "category": "service"
+      },
+      {
+        "name": "New Business Development",
+        "description": "Development of new businesses in regions experiencing decline in manufacturing activity",
+        "category": "service"
+      },
+      {
+        "name": "Industrial Park Development",
+        "description": "Development of industrial parks and business centers",
+        "category": "service"
+      },
+      {
+        "name": "Job Creation Programs",
+        "description": "Management of job creation programs",
+        "category": "service"
+      },
+      {
+        "name": "Interim Management",
+        "description": "Interim management services for businesses in transition",
+        "category": "service"
+      },
+      {
+        "name": "Planning and Implementation",
+        "description": "Planning, implementation, and execution of business redevelopment projects",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "SMEs",
+        "description": "Small and medium-sized enterprises"
+      },
+      {
+        "segment": "Multinationals",
+        "description": "Large international corporations"
+      },
+      {
+        "segment": "Private Equity Firms",
+        "description": "Investment firms that invest in private companies"
+      },
+      {
+        "segment": "Governments",
+        "description": "Local, regional, and national governments"
+      },
+      {
+        "segment": "Capital Goods and Manufacturing Companies",
+        "description": "Companies involved in the production of capital goods and manufacturing"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Business Redevelopment",
+      "Sustainable Development",
+      "Job Creation",
+      "Industrial Park Development",
+      "Interim Management",
+      "Private Equity",
+      "Capital Goods",
+      "Manufacturing",
+      "SMEs",
+      "Multinationals"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 3,
+  "content_chars": 6700
+}

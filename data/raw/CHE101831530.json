@@ -1,0 +1,115 @@
+{
+  "uid": "CHE-101.831.530",
+  "website": "https://filtrox.ch",
+  "company": {
+    "uid": "CHE-101.831.530",
+    "name": "Filtrox Immobilien AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Moosmühlestrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "An- und Verkauf von Grundstücken und Liegenschaften sowie Verwaltung und Vermietung von Liegenschaften und alle damit im Zusammenhang stehenden Handlungen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen des In- und Auslandes beteiligen sowie gleichartige oder verwandte Unternehmungen errichten oder erwerben.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://filtrox.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "PURACAP SU",
+        "description": "A single-use depth filter capsule for lab scale to pilot scale applications",
+        "category": "product"
+      },
+      {
+        "name": "PURADISC SU",
+        "description": "A single-use depth filter module for pilot scale to production scale applications",
+        "category": "product"
+      },
+      {
+        "name": "PURAFIX line",
+        "description": "A filter sheet for endotoxin reduction in pre-clarified solutions",
+        "category": "product"
+      },
+      {
+        "name": "DISCSTAR SU",
+        "description": "A stainless steel support housing for PURADISC SU modules",
+        "category": "product"
+      },
+      {
+        "name": "CELPURE pharma grade DE",
+        "description": "A diatomaceous earth filter aid for pharma applications",
+        "category": "product"
+      },
+      {
+        "name": "Filtration solutions for life sciences",
+        "description": "Customized filtration solutions for biotech, pharma, and other life sciences applications",
+        "category": "service"
+      },
+      {
+        "name": "Technical support",
+        "description": "Comprehensive technical support services for filtration solutions",
+        "category": "service"
+      },
+      {
+        "name": "Filter installation and maintenance",
+        "description": "Installation and maintenance services for filtration systems",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Biotech",
+        "description": "Companies involved in biotechnology research and development"
+      },
+      {
+        "segment": "Pharma",
+        "description": "Pharmaceutical companies involved in drug development and production"
+      },
+      {
+        "segment": "Life sciences",
+        "description": "Companies involved in life sciences research, development, and production"
+      },
+      {
+        "segment": "Food and beverage",
+        "description": "Companies involved in food and beverage production and processing"
+      }
+    ],
+    "technologies": [
+      "Alluvial filtration",
+      "Depth filtration",
+      "Single-use filtration",
+      "Filter aid technology"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "BPI certification"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Filtration solutions",
+      "Life sciences",
+      "Biotech",
+      "Pharma",
+      "Single-use filtration",
+      "Depth filtration",
+      "Filter aid technology"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FILTROX AG",
+        "context": "group_member"
+      },
+      {
+        "name": "Biodegradability Products Institute (BPI)",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 36,
+  "content_chars": 10087
+}

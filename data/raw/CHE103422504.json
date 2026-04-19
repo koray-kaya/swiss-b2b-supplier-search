@@ -1,0 +1,122 @@
+{
+  "uid": "CHE-103.422.504",
+  "website": "https://www.alma-treuhand.ch",
+  "company": {
+    "uid": "CHE-103.422.504",
+    "name": "Alma Treuhand und Beratungs AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Wiesenstrasse 37",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Übernahme und Ausübung von Treuhand-, Abschluss-, Unternehmens- und Steuerberatungen sowie Übernahme von Revisionsmandaten. Die Gesellschaft kann auf eigene oder fremde Rechnung Grundeigentum erwerben, veräussern, vermitteln und verwalten, Zweigniederlassungen errichten sowie sich an anderen Unternehmen beteiligen oder sich mit diesen zuammenschliessen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.alma-treuhand.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Buchhaltung",
+        "description": "Führung der Buchhaltung und Erstellung des Jahresabschlusses",
+        "category": "service"
+      },
+      {
+        "name": "Steuerberatung",
+        "description": "Beratung in steuerrechtlichen Fragen und Vertretung in steuerrechtlichen Angelegenheiten",
+        "category": "service"
+      },
+      {
+        "name": "Organisationsberatung",
+        "description": "Beratung in organisatorischen Fragen",
+        "category": "service"
+      },
+      {
+        "name": "Betriebswirtschaftliche Beratung",
+        "description": "Beratung in betriebswirtschaftlichen Fragen",
+        "category": "service"
+      },
+      {
+        "name": "Personalberatung",
+        "description": "Beratung in Personalfragen",
+        "category": "service"
+      },
+      {
+        "name": "Liegenschaftsberatung",
+        "description": "Beratung in Fragen rund um Liegenschaften",
+        "category": "service"
+      },
+      {
+        "name": "Revision",
+        "description": "Betreuung von Kunden als zugelassenes Revisionsunternehmen RAB",
+        "category": "service"
+      },
+      {
+        "name": "IT-Services",
+        "description": "Bereitstellung von IT-Services in Zusammenarbeit mit Infoconsulting Informatik GmbH",
+        "category": "service"
+      },
+      {
+        "name": "Finanzsoftware-Beratung",
+        "description": "Beratung in der Beschaffung und im Einsatz der Finanzsoftware Sesam von Sage Schweiz",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU's",
+        "description": "Klein- und Mittelunternehmen aus verschiedenen Branchen und Bereichen"
+      },
+      {
+        "segment": "Freiberuflich tätige Personen",
+        "description": "Freiberuflich tätige Personen aus verschiedenen Branchen"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Privatpersonen für individuelle Beratungen und Steuerprobleme"
+      },
+      {
+        "segment": "Liegenschaftseigentümer",
+        "description": "Eigentümer von Liegenschaften"
+      },
+      {
+        "segment": "Internationale Industrieunternehmen",
+        "description": "Internationale Industrieunternehmen"
+      },
+      {
+        "segment": "Schweizerische Niederlassungen internationaler Konzerne",
+        "description": "Schweizerische Niederlassungen internationaler Konzerne"
+      }
+    ],
+    "technologies": [
+      "Sesam von Sage Schweiz"
+    ],
+    "certifications": [
+      "RAB"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Treuhand",
+      "Steuerberatung",
+      "Buchhaltung",
+      "Organisationsberatung",
+      "Betriebswirtschaft",
+      "Personalberatung",
+      "Liegenschaftsberatung",
+      "Revision",
+      "IT-Services",
+      "Finanzsoftware"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Infoconsulting Informatik GmbH",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 1,
+  "content_chars": 2043
+}

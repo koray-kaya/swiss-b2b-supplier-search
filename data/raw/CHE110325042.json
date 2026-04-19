@@ -1,0 +1,121 @@
+{
+  "uid": "CHE-110.325.042",
+  "website": "https://www.bluetrade.ch",
+  "company": {
+    "uid": "CHE-110.325.042",
+    "name": "BLUE TRADING GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Kräzernstrasse 12a",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Einfuhr, Vertrieb und Verkauf von Gütern aller Art sowie die damit verbundene Erstellung und den Betrieb von Verkaufsstellen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, Vertretungen übernehmen, Finanzierungen für eigene oder fremde Rechnungen vornehmen, Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen sowie Grundstücke erwerben, verwalten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bluetrade.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "US-Car Parts",
+        "description": "Premium-Ersatzteile für klassische US-Cars, Pickups und Vans",
+        "category": "product"
+      },
+      {
+        "name": "Performanceteile",
+        "description": "Teile für Leistungssteigerung von US-Fahrzeugen",
+        "category": "product"
+      },
+      {
+        "name": "Servicematerial",
+        "description": "Material für Wartung und Reparatur von US-Fahrzeugen",
+        "category": "product"
+      },
+      {
+        "name": "Filter",
+        "description": "Filter für US-Fahrzeuge",
+        "category": "product"
+      },
+      {
+        "name": "Werkzeuge",
+        "description": "Werkzeuge in Zollgrössen (SAE) für US-Fahrzeuge",
+        "category": "product"
+      },
+      {
+        "name": "Spezialwerkzeug",
+        "description": "Spezielle Werkzeuge für US-Fahrzeuge",
+        "category": "product"
+      },
+      {
+        "name": "Chromteile",
+        "description": "Chromteile für US-Fahrzeuge",
+        "category": "product"
+      },
+      {
+        "name": "Zubehör",
+        "description": "Zubehör für US-Fahrzeuge",
+        "category": "product"
+      },
+      {
+        "name": "Ersatzteilbeschaffung",
+        "description": "Beschaffung von Ersatzteilen für US-Fahrzeuge",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Telefonische Beratung für Ersatzteilwünsche",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "US-Car Besitzer",
+        "description": "Besitzer von klassischen US-Cars, Pickups und Vans"
+      },
+      {
+        "segment": "Workshop und Reparaturbetriebe",
+        "description": "Betriebe, die US-Fahrzeuge warten und reparieren"
+      },
+      {
+        "segment": "Tuning und Performance",
+        "description": "Anbieter von Leistungssteigerungen für US-Fahrzeuge"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "US-Car",
+      "Ersatzteile",
+      "Performanceteile",
+      "Servicematerial",
+      "Filter",
+      "Werkzeuge",
+      "Chromteile",
+      "Zubehör"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "GM",
+        "context": "Hersteller von US-Fahrzeugen"
+      },
+      {
+        "name": "Ford",
+        "context": "Hersteller von US-Fahrzeugen"
+      },
+      {
+        "name": "Chrysler",
+        "context": "Hersteller von US-Fahrzeugen"
+      },
+      {
+        "name": "AMC",
+        "context": "Hersteller von US-Fahrzeugen"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 997
+}

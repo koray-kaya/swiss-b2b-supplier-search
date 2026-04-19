@@ -1,0 +1,89 @@
+{
+  "uid": "CHE-113.781.330",
+  "website": "https://www.ltga.ch/",
+  "company": {
+    "uid": "CHE-113.781.330",
+    "name": "Lindental Garage GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Lindentalstrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb einer Autoreparaturwerkstätte sowie An- und Verkauf von Personenwagen und Import und Export. Die Gesellschaft kann Zweigniederlassungen im Inland errichten, sich an anderen Unternehmungen beteiligen oder sich mit solchen zusammenschliessen, Liegenschaften und Grundstücke erwerben, veräussern und nutzen sowie Handel mit solchen tätigen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ltga.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Reparatur und Diagnose",
+        "description": "Repair and diagnosis services for all vehicle brands",
+        "category": "service"
+      },
+      {
+        "name": "Reifenhandel und Montage",
+        "description": "Tire sales and mounting services",
+        "category": "product"
+      },
+      {
+        "name": "Klimaservice",
+        "description": "Air conditioning services for vehicles",
+        "category": "service"
+      },
+      {
+        "name": "Karrosserie-Reparatur",
+        "description": "Bodywork repair services for vehicles",
+        "category": "service"
+      },
+      {
+        "name": "Fahrzeughandel",
+        "description": "Vehicle sales services",
+        "category": "product"
+      },
+      {
+        "name": "Scheibentönung",
+        "description": "Window tinting services for vehicles",
+        "category": "service"
+      },
+      {
+        "name": "Hagelschadenreparatur",
+        "description": "Hail damage repair services for vehicles",
+        "category": "service"
+      },
+      {
+        "name": "Kundenfahrzeug-Abholservice",
+        "description": "Free customer vehicle pickup service",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private vehicle owners",
+        "description": "Individuals who own personal vehicles"
+      },
+      {
+        "segment": "Commercial fleets",
+        "description": "Businesses with vehicle fleets"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Auto Reparatur",
+      "Reifenhandel",
+      "Klimaservice",
+      "Karrosserie-Reparatur",
+      "Fahrzeughandel",
+      "Scheibentönung",
+      "Hagelschadenreparatur"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 3,
+  "content_chars": 1109
+}

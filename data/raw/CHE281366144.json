@@ -1,0 +1,121 @@
+{
+  "uid": "CHE-281.366.144",
+  "website": "https://www.ikv-ag.ch/",
+  "company": {
+    "uid": "CHE-281.366.144",
+    "name": "Ingenieurbüro K. Vogt AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bionstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist die Projektierung und Erstellung von Bauten aller Art, Ausführung von Ingenieurarbeiten und Gebäuderenovationen, Erwerb, Veräusserung und Verwaltung von Liegenschaften sowie Übernahme von Generalunternehmeraufträgen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten und sich an anderen Unternehmungen beteiligen. Die Gesellschaft ist berechtigt, im In- und Ausland Lizenzen, Patente und andere immaterielle Werte sowie Grundeigentum zu erwerben, zu belasten, zu veräussern und zu verwalten sowie Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann im Übrigen alle Geschäfte tätigen, die geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit im Zusammenhang stehen.",
+    "capital": 200000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ikv-ag.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Gesamtplanungen",
+        "description": "Vogt AG bietet Gesamtplanungen für Industrie- und Gewerbebauten sowie Wohnüberbauungen an.",
+        "category": "service"
+      },
+      {
+        "name": "Strategische Planung",
+        "description": "Vogt AG erstellt strategische Pläne für Bauprojekte, einschließlich Bedürfnisformulierung und Lösungsstrategien.",
+        "category": "service"
+      },
+      {
+        "name": "Projektierung",
+        "description": "Vogt AG übernimmt die Projektierung von Bauprojekten, einschließlich Ausarbeitung von Plangrundlagen und Kostenkalkulationen.",
+        "category": "service"
+      },
+      {
+        "name": "Ausschreibung",
+        "description": "Vogt AG erstellt Leistungsverzeichnisse und holt Offerten ein.",
+        "category": "service"
+      },
+      {
+        "name": "Realisierung",
+        "description": "Vogt AG übernimmt die Realisierung von Bauprojekten, einschließlich Ausführungsplanung und Bauleitung.",
+        "category": "service"
+      },
+      {
+        "name": "Abschluss",
+        "description": "Vogt AG übernimmt den Abschluss von Bauprojekten, einschließlich Garantiescheine und Bauübergabe.",
+        "category": "service"
+      },
+      {
+        "name": "Industrie- und Gewerbebauten",
+        "description": "Vogt AG plant und realisiert Industrie- und Gewerbebauten.",
+        "category": "product"
+      },
+      {
+        "name": "Wohnüberbauungen",
+        "description": "Vogt AG plant und realisiert Wohnüberbauungen.",
+        "category": "product"
+      },
+      {
+        "name": "Einfamilienhäuser",
+        "description": "Vogt AG plant und realisiert Einfamilienhäuser.",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industrie",
+        "description": "Vogt AG bietet Dienstleistungen für Industrieunternehmen an."
+      },
+      {
+        "segment": "Gewerbe",
+        "description": "Vogt AG bietet Dienstleistungen für Gewerbeunternehmen an."
+      },
+      {
+        "segment": "Wohnungsbau",
+        "description": "Vogt AG bietet Dienstleistungen für Wohnungsbau an."
+      },
+      {
+        "segment": "Private Bauherren",
+        "description": "Vogt AG bietet Dienstleistungen für private Bauherren an."
+      }
+    ],
+    "technologies": [
+      "Architektur",
+      "Bauingenieurwesen",
+      "Generalplanung",
+      "Leitung des gesamten Projekts"
+    ],
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gesamtplanung",
+      "Industrie- und Gewerbebauten",
+      "Wohnüberbauungen",
+      "Architektur",
+      "Bauingenieurwesen",
+      "Generalplanung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Stadler Winterthur AG",
+        "context": "Kunde"
+      },
+      {
+        "name": "AG Haus der Wirtschaft",
+        "context": "Kunde"
+      },
+      {
+        "name": "Schindler Aufzüge AG",
+        "context": "Kunde"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 10140
+}

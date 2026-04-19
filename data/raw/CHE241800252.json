@@ -1,0 +1,36 @@
+{
+  "uid": "CHE-241.800.252",
+  "website": "https://beco.ch/",
+  "company": {
+    "uid": "CHE-241.800.252",
+    "name": "beco Haustechnik GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Güterbahnhofstrasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen wie Planung und Beratung in den Bereichen Heizung, Lüftung, Sanitär und Klimabereich sowie Bauführungen im Haustechnikbereich und Energienachweise. Die Gesellschaft bezweckt das Abwickeln sämtlicher Immobiliengeschäfte, den Handel mit Immobilien. Die Gesellschaft kann Liegenschaften erwerben, veräussern, verwalten, belasten, mieten und vermieten. Sie ist zu allen Geschäften und Massnahmen berechtigt, die dem Zweck des Unternehmens direkt oder indirekt zu dienen geeignet sind. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://beco.ch/"
+  },
+  "extraction": {
+    "products_services": [],
+    "target_customers": [],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": null,
+    "keywords": [],
+    "mentioned_companies": [
+      {
+        "name": "Hostpoint",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.0
+  },
+  "pages_scraped": 1,
+  "content_chars": 1116
+}

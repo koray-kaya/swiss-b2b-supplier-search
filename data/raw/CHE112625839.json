@@ -1,0 +1,76 @@
+{
+  "uid": "CHE-112.625.839",
+  "website": "https://www.az-armierungen.ch",
+  "company": {
+    "uid": "CHE-112.625.839",
+    "name": "AZ Armierungen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Letzistrasse 25",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen in der Baubranche, insbesondere Verlegen und Fixieren von Armierungen, sonstige Bauarbeiten und Handel mit Baumaterial. Die Gesellschaft kann Liegenschaften erwerben, belasten, verwalten und veräussern, pachten und verpachten, sich an anderen Unternehmen im In- und Ausland beteiligen, solche finanzieren sowie Tochtergesellschaften und Zweigniederlassungen im In- und Ausland errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.az-armierungen.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Armierungsarbeiten",
+        "description": "Verlegen und Fixieren von Armierungen aller Art gemäss Ausführungsplänen und statischen Vorgaben",
+        "category": "service"
+      },
+      {
+        "name": "Regiearbeiten",
+        "description": "Flexible Unterstützung auf der Baustelle bei kurzfristigem Personalbedarf oder zusätzlichen Arbeiten",
+        "category": "service"
+      },
+      {
+        "name": "Bewehrungsverlegung",
+        "description": "Verlegen von Bewehrung für kleine Projekte nach Aufwand",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauherren",
+        "description": "Eigentümer von Bauprojekten"
+      },
+      {
+        "segment": "Bauleitungen",
+        "description": "Firmen oder Personen, die Bauprojekte leiten"
+      },
+      {
+        "segment": "Generalunternehmer",
+        "description": "Firmen, die Bauprojekte in Vollunternehmerverfahren durchführen"
+      },
+      {
+        "segment": "Hoch- und Tiefbau",
+        "description": "Unternehmen, die im Hoch- und Tiefbau tätig sind"
+      }
+    ],
+    "technologies": [
+      "Bewehrungsverlegung",
+      "Armierungsarbeiten"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Armierungen",
+      "Bewehrung",
+      "Hoch- und Tiefbau",
+      "Bauprojekte",
+      "Regiearbeiten",
+      "Bauherren",
+      "Bauleitungen",
+      "Generalunternehmer"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 3137
+}

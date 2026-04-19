@@ -1,0 +1,108 @@
+{
+  "uid": "CHE-109.349.633",
+  "website": "https://www.breco.ch/",
+  "company": {
+    "uid": "CHE-109.349.633",
+    "name": "BRECO-Bauelemente AG, St. Gallen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "St.Leonhard-Strasse 45",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Entwicklung, Herstellung, Handel, Vertrieb sowie Montage von BRECO-Bauelementen und Bauelementen aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann Grundstücke erwerben, verwalten, veräussern und vermitteln. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 250000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.breco.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Systèmes de conduite de câbles",
+        "description": "Développement et fourniture de solutions innovantes pour les systèmes de conduite de câbles",
+        "category": "product"
+      },
+      {
+        "name": "Canalisations",
+        "description": "Fourniture de canalisations pour les systèmes de conduite de câbles",
+        "category": "product"
+      },
+      {
+        "name": "Systèmes de plinthe",
+        "description": "Conception et réalisation de systèmes de plinthe pour les bâtiments",
+        "category": "product"
+      },
+      {
+        "name": "Grilles de recouvrement",
+        "description": "Fourniture de grilles de recouvrement pour les systèmes de conduite de câbles",
+        "category": "product"
+      },
+      {
+        "name": "Revêtements d'allège",
+        "description": "Conception et réalisation de revêtements d'allège pour les bâtiments",
+        "category": "product"
+      },
+      {
+        "name": "Systèmes de canal pour lits / médias / luminaires",
+        "description": "Conception et réalisation de systèmes de canal pour lits / médias / luminaires",
+        "category": "product"
+      },
+      {
+        "name": "Service de conception",
+        "description": "Service de conception de solutions personnalisées pour les systèmes de conduite de câbles",
+        "category": "service"
+      },
+      {
+        "name": "Service d'installation",
+        "description": "Service d'installation de systèmes de conduite de câbles",
+        "category": "service"
+      },
+      {
+        "name": "Service de maintenance",
+        "description": "Service de maintenance et de réparation de systèmes de conduite de câbles",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bâtiment",
+        "description": "Entreprises de construction et de rénovation de bâtiments"
+      },
+      {
+        "segment": "Industrie",
+        "description": "Entreprises industrielles utilisant des systèmes de conduite de câbles"
+      },
+      {
+        "segment": "Tertiaire",
+        "description": "Entreprises de services utilisant des systèmes de conduite de câbles"
+      }
+    ],
+    "technologies": [
+      "CNC",
+      "Aluminium extrudé",
+      "Acier zincé",
+      "Matériaux composites"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Systèmes de conduite de câbles",
+      "Canalisations",
+      "Systèmes de plinthe",
+      "Grilles de recouvrement",
+      "Revêtements d'allège",
+      "Systèmes de canal pour lits / médias / luminaires",
+      "Conception",
+      "Installation",
+      "Maintenance"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 40,
+  "content_chars": 11567
+}

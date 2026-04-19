@@ -1,0 +1,171 @@
+{
+  "uid": "CHE-107.262.458",
+  "website": "https://alducto.ch",
+  "company": {
+    "uid": "CHE-107.262.458",
+    "name": "Alducto AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Wiesenstrasse 37",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Bearbeitung und Behandlung von Metallen und weiteren Werkstoffen durch Temperatureinwirkung zur Änderung ihrer Härte- und Festigkeitswerte durch induktive Erwärmung sowie anschliessendem Magnetrissprüfen, Sandstrahlen oder Richten. Erbringt technische Beratungsdienstleistungen inkl. Schulungen in härte- und löttechnischen Fragen und Problemstellungen. Die Gesellschaft kann Zweigniederlassungen errichten, sich an anderen Unternehmen beteiligen oder sich mit diesen zusammenschliessen.",
+    "capital": 125000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://alducto.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Induktionshärten",
+        "description": "A heat treatment process for steel",
+        "category": "product"
+      },
+      {
+        "name": "Impulshärten HF",
+        "description": "A high-frequency heat treatment process",
+        "category": "product"
+      },
+      {
+        "name": "Hochfrequenzhärten HF",
+        "description": "A high-frequency heat treatment process",
+        "category": "product"
+      },
+      {
+        "name": "Mittelfrequenzhärten MF",
+        "description": "A medium-frequency heat treatment process",
+        "category": "product"
+      },
+      {
+        "name": "Vorschubverfahren",
+        "description": "A continuous heat treatment process",
+        "category": "product"
+      },
+      {
+        "name": "Standverfahren",
+        "description": "A stationary heat treatment process",
+        "category": "product"
+      },
+      {
+        "name": "Verzahnungshärten",
+        "description": "A heat treatment process for gears",
+        "category": "product"
+      },
+      {
+        "name": "Induktionsglühen",
+        "description": "A heat treatment process for steel",
+        "category": "product"
+      },
+      {
+        "name": "Anlassen",
+        "description": "A heat treatment process for steel",
+        "category": "product"
+      },
+      {
+        "name": "Hartlöten",
+        "description": "A heat treatment process for steel",
+        "category": "product"
+      },
+      {
+        "name": "Werkzeugbau",
+        "description": "Tool manufacturing services",
+        "category": "service"
+      },
+      {
+        "name": "Magnetpulverrissprüfung",
+        "description": "A non-destructive testing method",
+        "category": "service"
+      },
+      {
+        "name": "Flammlöten / Autogenes Löten",
+        "description": "A welding process",
+        "category": "service"
+      },
+      {
+        "name": "Induktionslöten",
+        "description": "A welding process",
+        "category": "service"
+      },
+      {
+        "name": "Sandstrahlen",
+        "description": "A surface treatment process",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Automobilindustrie",
+        "description": "The automotive industry"
+      },
+      {
+        "segment": "Luft- und Raumfahrt",
+        "description": "The aerospace industry"
+      },
+      {
+        "segment": "Bau und Industrie",
+        "description": "The construction and industrial sector"
+      },
+      {
+        "segment": "Gesundheit und Pharma",
+        "description": "The healthcare and pharmaceutical sector"
+      },
+      {
+        "segment": "Landwirtschaft und Lebensmittel",
+        "description": "The agricultural and food sector"
+      },
+      {
+        "segment": "Wissenschaft und Forschung",
+        "description": "The scientific and research sector"
+      },
+      {
+        "segment": "Umwelt und Energie",
+        "description": "The environmental and energy sector"
+      },
+      {
+        "segment": "Rüstung",
+        "description": "The defense industry"
+      }
+    ],
+    "technologies": [
+      "Induktionshärten",
+      "Impulshärten HF",
+      "Hochfrequenzhärten HF",
+      "Mittelfrequenzhärten MF",
+      "Vorschubverfahren",
+      "Standverfahren",
+      "Verzahnungshärten",
+      "Induktionsglühen",
+      "Anlassen",
+      "Hartlöten",
+      "Magnetpulverrissprüfung",
+      "Flammlöten / Autogenes Löten",
+      "Induktionslöten",
+      "Sandstrahlen"
+    ],
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Induktionshärten",
+      "Hochfrequenzhärten",
+      "Mittelfrequenzhärten",
+      "Verzahnungshärten",
+      "Induktionsglühen",
+      "Anlassen",
+      "Hartlöten",
+      "Magnetpulverrissprüfung",
+      "Flammlöten",
+      "Induktionslöten",
+      "Sandstrahlen",
+      "Metallbearbeitung",
+      "Wärmebehandlung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 20,
+  "content_chars": 11898
+}

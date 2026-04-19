@@ -1,0 +1,83 @@
+{
+  "uid": "CHE-466.250.570",
+  "website": "https://www.jk-law.ch/",
+  "company": {
+    "uid": "CHE-466.250.570",
+    "name": "J&K Rechtsanwälte AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Kesslerstrasse 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Führung einer unabhängigen Rechtsanwaltskanzlei und Erbringen von Rechtsdienstleistungen (anwaltlich oder notariell) im In- und Ausland durch in der Schweiz registrierte Anwälte. Die Gesellschaft kann alle kommerziellen und finanziellen Geschäfte durchführen, die ihrem Zweck dienen sowie Zweigniederlassungen gründen. [Eintragung aufgrund geänderter Eintragungspraxis]",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.jk-law.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Rechtsberatung",
+        "description": "J&K Rechtsanwälte bietet Rechtsberatung in verschiedenen Rechtsgebieten an.",
+        "category": "service"
+      },
+      {
+        "name": "Rechtsvertretung",
+        "description": "Die Kanzlei vertritt Mandanten vor Gerichten und Behörden.",
+        "category": "service"
+      },
+      {
+        "name": "Notariatsdienstleistungen",
+        "description": "J&K Rechtsanwälte bietet Notariatsdienstleistungen wie Beurkundung und Beglaubigung an.",
+        "category": "service"
+      },
+      {
+        "name": "Outsourcing & Mandantsübernahme",
+        "description": "Die Kanzlei übernimmt Prozesse, Formalitäten, Compliance, Risk Management und Reporting für Mandanten.",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensberatung",
+        "description": "J&K Rechtsanwälte berät Unternehmen in unternehmerischen Tätigkeiten.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Unternehmen",
+        "description": "J&K Rechtsanwälte berät und vertritt Unternehmen in verschiedenen Rechtsgebieten."
+      },
+      {
+        "segment": "Finanzdienstleister",
+        "description": "Die Kanzlei berät Finanzdienstleister und Family Offices."
+      },
+      {
+        "segment": "Vermögensverwalter",
+        "description": "J&K Rechtsanwälte berät Vermögensverwalter und Family Offices."
+      },
+      {
+        "segment": "Banken",
+        "description": "Die Kanzlei berät Banken und Finanzinstitute."
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Rechtsberatung",
+      "Rechtsvertretung",
+      "Notariatsdienstleistungen",
+      "Outsourcing",
+      "Unternehmensberatung",
+      "Finanzrecht",
+      "Bankenrecht",
+      "Kapitalmarktrecht"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 3954
+}

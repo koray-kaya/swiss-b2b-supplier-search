@@ -1,0 +1,120 @@
+{
+  "uid": "CHE-311.745.301",
+  "website": "https://www.himalaya-asian-food.ch/",
+  "company": {
+    "uid": "CHE-311.745.301",
+    "name": "Himalaya Remix Asian Food GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Lustgartenstrasse 14",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führen eines Gastronomiebetriebs. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen des In- und Auslandes beteiligen, solche erwerben oder errichten, gewerbliche Schutzrechte, Know-how und Grundstücke erwerben, verwerten und veräussern.",
+    "capital": 20377.26,
+    "capital_currency": "CHF",
+    "website_url": "https://www.himalaya-asian-food.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Vorspeisen",
+        "description": "Appetizers such as Gemischter Salat and Shapale",
+        "category": "product"
+      },
+      {
+        "name": "Hauptspeisen",
+        "description": "Main dishes such as Ente mit Pflaumensauce and Poulet Momo",
+        "category": "product"
+      },
+      {
+        "name": "Vegetarische Gerichte",
+        "description": "Vegetarian dishes such as Rotes Thai Curry mit Tofu and Massaman Thai Curry mit Tofu",
+        "category": "product"
+      },
+      {
+        "name": "Gerichte mit Poulet",
+        "description": "Chicken dishes such as Massaman Thai Curry mit Poulet and Poulet Ananas nach Mutters Art",
+        "category": "product"
+      },
+      {
+        "name": "Gerichte mit Crevetten",
+        "description": "Shrimp dishes such as Rotes Thai Curry mit Crevetten and Crevetten in Kokospanade",
+        "category": "product"
+      },
+      {
+        "name": "Gerichte mit Ente",
+        "description": "Duck dishes such as Ente mit Pflaumensauce and Ente nach kantonesischer Art",
+        "category": "product"
+      },
+      {
+        "name": "Tibetische Hauptspeisen",
+        "description": "Tibetan main dishes such as Pka-Sha Shaptak and Poulet Momos",
+        "category": "product"
+      },
+      {
+        "name": "Suppen",
+        "description": "Soups such as Sauerscharfe Suppe and Tom Kha Suppe",
+        "category": "product"
+      },
+      {
+        "name": "Getränke",
+        "description": "Drinks such as Coca Cola and Alkoholfreie Getränke",
+        "category": "product"
+      },
+      {
+        "name": "Lieferdienst",
+        "description": "Food delivery service",
+        "category": "service"
+      },
+      {
+        "name": "Abholung",
+        "description": "Food pickup service",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "People who order food online or by phone"
+      },
+      {
+        "segment": "Families",
+        "description": "Families who order food for home consumption"
+      },
+      {
+        "segment": "Office workers",
+        "description": "People who order food for lunch or dinner at work"
+      }
+    ],
+    "technologies": [
+      "Online ordering system",
+      "Food delivery software",
+      "Point of Sale (POS) system"
+    ],
+    "certifications": [
+      "Food Safety Certification",
+      "HACCP (Hazard Analysis and Critical Control Points) certification"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Asian food",
+      "Tibetan cuisine",
+      "Chinese food",
+      "Thai food",
+      "Food delivery",
+      "Online ordering",
+      "Restaurant"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "JUST EAT",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 12121
+}

@@ -1,0 +1,98 @@
+{
+  "uid": "CHE-_AP.OLA.NG",
+  "website": "https://www.apolanggasse.ch",
+  "company": {
+    "uid": "CHE-_AP.OLA.NG",
+    "name": "pharmacy Apotheke Langgasse St. Gallen",
+    "website_url": "https://www.apolanggasse.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Individuelle Cremeherstellung",
+        "description": "Herstellung von individuellen Cremes mit Zusatz von Kortison oder anderen Wirkstoffen",
+        "category": "product"
+      },
+      {
+        "name": "Magistralrezepturen",
+        "description": "Herstellung von nicht auf dem Markt erhältlichen Formulierungen für Patientinnen und Patienten",
+        "category": "product"
+      },
+      {
+        "name": "Impfungen",
+        "description": "Angebot von verschiedenen Impfungen, wie Grippeimpfung und Zeckenimpfung",
+        "category": "service"
+      },
+      {
+        "name": "Blutdruckmessung",
+        "description": "Messung des Blutdrucks als wichtiger Indikator für das Herz-Kreislaufsystem",
+        "category": "service"
+      },
+      {
+        "name": "Blutzuckermessung",
+        "description": "Bestimmung des Nüchtern Blutzuckerwerts als wichtiger Gesundheitsindikator",
+        "category": "service"
+      },
+      {
+        "name": "Urintest",
+        "description": "Durchführung von Urintests zur Überprüfung von Symptomen und Urinstatus",
+        "category": "service"
+      },
+      {
+        "name": "Beratung und Überprüfung von Medikamenten",
+        "description": "Beratung und Überprüfung von Medikamenten auf Wechselwirkungen und Nebenwirkungen",
+        "category": "service"
+      },
+      {
+        "name": "Sanitätsartikel",
+        "description": "Angebot von verschiedenen Sanitätsartikeln, wie Alltagshilfen und Hilfsmitteln für die Medikamentenversorgung",
+        "category": "product"
+      },
+      {
+        "name": "Kompressionsstrümpfe",
+        "description": "Anpassung und Verkauf von passgenauen Kompressionsstrümpfen",
+        "category": "product"
+      },
+      {
+        "name": "Notfallverhütung",
+        "description": "Angebot der Pille danach zur Verhinderung von Schwangerschaften",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patientinnen und Patienten",
+        "description": "Menschen, die medizinische Beratung und Versorgung benötigen"
+      },
+      {
+        "segment": "Risikogruppen",
+        "description": "Menschen, die zu Risikogruppen gehören, wie ältere Menschen und Personen mit geschwächtem Immunsystem"
+      },
+      {
+        "segment": "Kinder",
+        "description": "Kinder, die niedrig dosierte Kapseln oder andere spezielle Medikamente benötigen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Apotheke",
+      "Pharmazie",
+      "Medizin",
+      "Gesundheit",
+      "Impfungen",
+      "Blutdruckmessung",
+      "Blutzuckermessung",
+      "Urintest",
+      "Medikamentenberatung",
+      "Sanitätsartikel",
+      "Kompressionsstrümpfe",
+      "Notfallverhütung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 6454
+}

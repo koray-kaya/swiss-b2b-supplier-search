@@ -1,0 +1,201 @@
+{
+  "uid": "CHE-248.750.856",
+  "website": "https://www.hochwachtpraxis.ch/",
+  "company": {
+    "uid": "CHE-248.750.856",
+    "name": "Arztpraxis Banach-Bukowska GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Hochwachtstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb eines medizinischen Dienstleistungs- und Kompetenzzentrums für Allgemeinmedizin. Sie stellt zwecks Optimierung der Qualität und der Kosten der medizinischen Vorsorge der Bevölkerung die erforderliche Infrastruktur zur Verfügung und erbringt Dienstleistungen hinsichtlich Diagnostik unter Einsatz von zweckdienlichen technischen Mitteln und Therapien inkl. Medikamentenabgabe und Verwendung angezeigter Behandlungsmethoden sowie Beratung in medizinischen und verwandten Bereichen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hochwachtpraxis.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hausärztliche Grundversorgung",
+        "description": "Comprehensive medical care for patients",
+        "category": "service"
+      },
+      {
+        "name": "Hausbesuche und Heimbetreuung",
+        "description": "Home visits and care for patients",
+        "category": "service"
+      },
+      {
+        "name": "Medikamentenabgabe",
+        "description": "Medication dispensing",
+        "category": "service"
+      },
+      {
+        "name": "Medizinische Check-ups",
+        "description": "Medical check-ups",
+        "category": "service"
+      },
+      {
+        "name": "Diabetesberatung",
+        "description": "Diabetes counseling",
+        "category": "service"
+      },
+      {
+        "name": "Kleine Chirurgie",
+        "description": "Minor surgery",
+        "category": "service"
+      },
+      {
+        "name": "Gynäkologische Beratung",
+        "description": "Gynecological counseling",
+        "category": "service"
+      },
+      {
+        "name": "Schmerztherapie",
+        "description": "Pain therapy",
+        "category": "service"
+      },
+      {
+        "name": "Infusionstherapie",
+        "description": "Infusion therapy",
+        "category": "service"
+      },
+      {
+        "name": "Komplementärmedizin / Naturheilkunde",
+        "description": "Complementary medicine and naturopathy",
+        "category": "service"
+      },
+      {
+        "name": "Psychosomatik",
+        "description": "Psychosomatic medicine",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschall",
+        "description": "Ultrasound examinations",
+        "category": "service"
+      },
+      {
+        "name": "Digitales Röntgen",
+        "description": "Digital X-ray",
+        "category": "service"
+      },
+      {
+        "name": "24-Stunden-Blutdruckmessung",
+        "description": "24-hour blood pressure monitoring",
+        "category": "service"
+      },
+      {
+        "name": "Praxislabor",
+        "description": "In-house laboratory testing",
+        "category": "service"
+      },
+      {
+        "name": "EKG",
+        "description": "Electrocardiogram (EKG) testing",
+        "category": "service"
+      },
+      {
+        "name": "Lungen­funktions­prüfung (Spirometrie)",
+        "description": "Lung function testing (spirometry)",
+        "category": "service"
+      },
+      {
+        "name": "Durch­blutungs­störungs­messung",
+        "description": "Blood flow measurement",
+        "category": "service"
+      },
+      {
+        "name": "Physiotherapie",
+        "description": "Physical therapy",
+        "category": "service"
+      },
+      {
+        "name": "Reiseberatung",
+        "description": "Travel counseling",
+        "category": "service"
+      },
+      {
+        "name": "Schädel- und Ohrakupunktur",
+        "description": "Scalp and ear acupuncture",
+        "category": "service"
+      },
+      {
+        "name": "Gesundheitscoaching",
+        "description": "Health coaching",
+        "category": "service"
+      },
+      {
+        "name": "Fahreignungstests",
+        "description": "Driving ability tests",
+        "category": "service"
+      },
+      {
+        "name": "FSME-Impfung",
+        "description": "FSME vaccination",
+        "category": "service"
+      },
+      {
+        "name": "Gürtelrose-Impfung",
+        "description": "Shingles vaccination",
+        "category": "service"
+      },
+      {
+        "name": "Grippeimpfung",
+        "description": "Flu vaccination",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private patients",
+        "description": "Individuals seeking medical care"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children seeking medical care"
+      },
+      {
+        "segment": "Seniors",
+        "description": "Elderly individuals seeking medical care"
+      },
+      {
+        "segment": "Chronically ill patients",
+        "description": "Individuals with chronic illnesses seeking medical care"
+      },
+      {
+        "segment": "Pregnant women",
+        "description": "Pregnant women seeking medical care"
+      }
+    ],
+    "technologies": [
+      "Ultraschall",
+      "Digitales Röntgen",
+      "EKG",
+      "Praxislabor",
+      "Lungen­funktions­prüfung (Spirometrie)",
+      "Durch­blutungs­störungs­messung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Hausarztpraxis",
+      "Medizinische Versorgung",
+      "Komplementärmedizin",
+      "Naturheilkunde",
+      "Psychosomatik",
+      "Schmerztherapie",
+      "Infusionstherapie",
+      "Physiotherapie",
+      "Reiseberatung",
+      "Gesundheitscoaching"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 4286
+}

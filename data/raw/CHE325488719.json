@@ -1,0 +1,105 @@
+{
+  "uid": "CHE-325.488.719",
+  "website": "https://bergerbau.gmbh/",
+  "company": {
+    "uid": "CHE-325.488.719",
+    "name": "Berger Bauleitung und Projektentwicklung GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Oberer Graben 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist der Betrieb eines Büros für Bauleitungsaufgaben und Projektentwicklungen in der Baubranche und anderweitiger Bereiche. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann Grundstücke und Gebäude erwerben, halten und veräussern. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://bergerbau.gmbh/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Neubau",
+        "description": "Construction of new buildings",
+        "category": "product"
+      },
+      {
+        "name": "Ausbau und Sanierung",
+        "description": "Renovation and expansion of existing buildings",
+        "category": "product"
+      },
+      {
+        "name": "Schlüsselfertiges Bauen",
+        "description": "Turnkey construction services",
+        "category": "product"
+      },
+      {
+        "name": "Projektentwicklung",
+        "description": "Project development and planning",
+        "category": "service"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Construction management and supervision",
+        "category": "service"
+      },
+      {
+        "name": "Abrissarbeiten",
+        "description": "Demolition and dismantling services",
+        "category": "service"
+      },
+      {
+        "name": "Stahlbau",
+        "description": "Steel construction and fabrication",
+        "category": "product"
+      },
+      {
+        "name": "Innenausbau",
+        "description": "Interior construction and finishing",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private homeowners",
+        "description": "Individuals seeking construction services for their homes"
+      },
+      {
+        "segment": "Commercial businesses",
+        "description": "Companies requiring construction services for their offices or facilities"
+      },
+      {
+        "segment": "Industrial clients",
+        "description": "Industrial companies needing specialized construction services"
+      },
+      {
+        "segment": "Public institutions",
+        "description": "Government agencies or public organizations requiring construction services"
+      }
+    ],
+    "technologies": [
+      "Steel fabrication",
+      "Construction management software",
+      "Building information modeling (BIM)",
+      "Computer-aided design (CAD)"
+    ],
+    "certifications": [
+      "DIN 1090"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "construction",
+      "steel construction",
+      "project development",
+      "building management",
+      "interior design",
+      "demolition",
+      "renovation",
+      "turnkey construction"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 10367
+}

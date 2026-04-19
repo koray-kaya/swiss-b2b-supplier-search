@@ -1,0 +1,140 @@
+{
+  "uid": "CHE-246.854.166",
+  "website": "https://www.bau-atelier.com/",
+  "company": {
+    "uid": "CHE-246.854.166",
+    "name": "Bauatelier Schwartz AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Martinsbruggstrasse 35",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist der Betrieb eines Architektur- und Planungsbüros in den Bereichen Projektierung, Planung und Leitung von Hoch- und Tiefbauten, Erstellen von Expertisen, Beratungen in den Bereichen Immobilien Entwicklung, Vermittlung und Bewirtschaftung. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen sowie andere Unternehmen erwerben oder erworbene Unternehmen verkaufen. Die Gesellschaft kann Grundeigentum im In- und Ausland sowie Wertschriften erwerben, belasten, verwalten und veräussern, Darlehen aufnehmen und gewähren, Garantien und andere Sicherheiten stellen sowie Immaterialgüterrechte und Lizenzen erwerben, verwalten und veräussern sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit im Zusammenhang stehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bau-atelier.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Bauleitung",
+        "description": "Comprehensive construction management services",
+        "category": "service"
+      },
+      {
+        "name": "Hochbauzeichner",
+        "description": "Architectural design and planning services",
+        "category": "service"
+      },
+      {
+        "name": "QS Verantwortlicher Brandschutz",
+        "description": "Fire protection and safety consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Energiefachperson Gebäudemodernisierung",
+        "description": "Energy efficiency consulting services for building modernization",
+        "category": "service"
+      },
+      {
+        "name": "Fachpartner Minergie",
+        "description": "Minergie certification and consulting services for energy-efficient buildings",
+        "category": "service"
+      },
+      {
+        "name": "BIM-Manager",
+        "description": "Building Information Modeling management services",
+        "category": "service"
+      },
+      {
+        "name": "Schadstoffsanierung",
+        "description": "Hazardous substance remediation services",
+        "category": "service"
+      },
+      {
+        "name": "Abbruch Gewerbeliegenschaften",
+        "description": "Demolition services for commercial properties",
+        "category": "service"
+      },
+      {
+        "name": "Neubau",
+        "description": "New building construction services",
+        "category": "service"
+      },
+      {
+        "name": "Sanierung",
+        "description": "Building renovation and restoration services",
+        "category": "service"
+      },
+      {
+        "name": "Umbau",
+        "description": "Building conversion and renovation services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "Homeowners and private property owners"
+      },
+      {
+        "segment": "Commercial businesses",
+        "description": "Companies and organizations with commercial properties"
+      },
+      {
+        "segment": "Public institutions",
+        "description": "Government agencies and public organizations"
+      },
+      {
+        "segment": "Real estate investors",
+        "description": "Investors and developers of real estate properties"
+      }
+    ],
+    "technologies": [
+      "BIM",
+      "Minergie",
+      "CAD"
+    ],
+    "certifications": [
+      "Minergie",
+      "ISO 9001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Bauleitung",
+      "Hochbau",
+      "Brandschutz",
+      "Energiefachperson",
+      "Minergie",
+      "BIM",
+      "Schadstoffsanierung",
+      "Abbruch",
+      "Neubau",
+      "Sanierung",
+      "Umbau"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Zentrum für Labormedizin",
+        "context": "customer"
+      },
+      {
+        "name": "Walbusch, Walter Busch AG",
+        "context": "customer"
+      },
+      {
+        "name": "St. Gallische-Appenzellische Kraftwerke AG",
+        "context": "customer"
+      },
+      {
+        "name": "Gemeinde Eggersriet",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 4815
+}

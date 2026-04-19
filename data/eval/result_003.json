@@ -1,0 +1,787 @@
+{
+  "run_id": "003",
+  "n_rounds": 21,
+  "summary": {
+    "precision_at_5": {
+      "config_a_mean": 0.2381,
+      "config_a_std": 0.2439,
+      "config_b_mean": 0.2095,
+      "config_b_std": 0.2428,
+      "delta_mean": -0.0286,
+      "ci_95_low": -0.0762,
+      "ci_95_high": 0.019,
+      "b_wins": 2,
+      "a_wins": 5,
+      "ties": 14
+    },
+    "precision_at_10": {
+      "config_a_mean": 0.1714,
+      "config_a_std": 0.1979,
+      "config_b_mean": 0.1524,
+      "config_b_std": 0.1991,
+      "delta_mean": -0.019,
+      "ci_95_low": -0.0429,
+      "ci_95_high": 0.0,
+      "b_wins": 1,
+      "a_wins": 5,
+      "ties": 15
+    },
+    "recall_at_10": {
+      "config_a_mean": 0.7183,
+      "config_a_std": 0.4276,
+      "config_b_mean": 0.5873,
+      "config_b_std": 0.4443,
+      "delta_mean": -0.1309,
+      "ci_95_low": -0.2817,
+      "ci_95_high": -0.0079,
+      "b_wins": 1,
+      "a_wins": 5,
+      "ties": 15
+    },
+    "f1_at_10": {
+      "config_a_mean": 0.2522,
+      "config_a_std": 0.2274,
+      "config_b_mean": 0.2202,
+      "config_b_std": 0.2294,
+      "delta_mean": -0.032,
+      "ci_95_low": -0.0671,
+      "ci_95_high": 0.0,
+      "b_wins": 1,
+      "a_wins": 5,
+      "ties": 15
+    },
+    "ndcg_at_5": {
+      "config_a_mean": 0.8286,
+      "config_a_std": 0.1905,
+      "config_b_mean": 0.8321,
+      "config_b_std": 0.1914,
+      "delta_mean": 0.0034,
+      "ci_95_low": -0.089,
+      "ci_95_high": 0.0898,
+      "b_wins": 8,
+      "a_wins": 5,
+      "ties": 8
+    },
+    "ndcg_at_10": {
+      "config_a_mean": 0.7944,
+      "config_a_std": 0.1494,
+      "config_b_mean": 0.8039,
+      "config_b_std": 0.1784,
+      "delta_mean": 0.0095,
+      "ci_95_low": -0.0442,
+      "ci_95_high": 0.0566,
+      "b_wins": 11,
+      "a_wins": 5,
+      "ties": 5
+    },
+    "mrr": {
+      "config_a_mean": 0.4902,
+      "config_a_std": 0.4231,
+      "config_b_mean": 0.4251,
+      "config_b_std": 0.4262,
+      "delta_mean": -0.0652,
+      "ci_95_low": -0.2016,
+      "ci_95_high": 0.0513,
+      "b_wins": 3,
+      "a_wins": 4,
+      "ties": 14
+    }
+  },
+  "per_query_type": {
+    "material_supplier": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.8588,
+      "b_ndcg_at_10": 0.9144,
+      "delta": 0.0555
+    },
+    "component_supplier": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.6598,
+      "b_ndcg_at_10": 0.7374,
+      "delta": 0.0777
+    },
+    "service_provider": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.9013,
+      "b_ndcg_at_10": 0.8468,
+      "delta": -0.0545
+    },
+    "equipment_supplier": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.7283,
+      "b_ndcg_at_10": 0.6017,
+      "delta": -0.1265
+    },
+    "consulting_partner": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.7455,
+      "b_ndcg_at_10": 0.7224,
+      "delta": -0.0231
+    },
+    "logistics_provider": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.941,
+      "b_ndcg_at_10": 0.9838,
+      "delta": 0.0428
+    },
+    "technology_partner": {
+      "n_rounds": 3,
+      "a_ndcg_at_10": 0.726,
+      "b_ndcg_at_10": 0.8209,
+      "delta": 0.0949
+    }
+  },
+  "round_details": [
+    {
+      "query_id": "q01",
+      "query_type": "material_supplier",
+      "center_name": "Gysi & Partner AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 139,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.846,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.8437,
+        "mrr": 0.5
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.9239,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.8828,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query_id": "q02",
+      "query_type": "material_supplier",
+      "center_name": "Klarer Fenster AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 137,
+      "total_relevant": 0,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.7328,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.7328,
+        "mrr": 0.0
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.8603,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q03",
+      "query_type": "material_supplier",
+      "center_name": "All4Labels Schweiz AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 235,
+      "total_relevant": 0,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 1.0,
+        "mrr": 0.0
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 1.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q04",
+      "query_type": "component_supplier",
+      "center_name": "Plaston AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 134,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.5271,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.5271,
+        "mrr": 0.3333
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.5,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.5,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q05",
+      "query_type": "component_supplier",
+      "center_name": "HAUG Sauer Kompressoren AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 137,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.9639,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.9318,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 1.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q06",
+      "query_type": "component_supplier",
+      "center_name": "Fatzer AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 140,
+      "total_relevant": 0,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.3869,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.5204,
+        "mrr": 0.0
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.7123,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.7123,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q07",
+      "query_type": "service_provider",
+      "center_name": "Hoffmann Technics AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 235,
+      "total_relevant": 4,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.75,
+        "f1_at_5": 0.6667,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.4,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.5714,
+        "ndcg_at_10": 0.9075,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.75,
+        "f1_at_5": 0.6667,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.4,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.5714,
+        "ndcg_at_10": 0.9075,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query_id": "q08",
+      "query_type": "service_provider",
+      "center_name": "Debrunner Metallservice AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 134,
+      "total_relevant": 4,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.25,
+        "f1_at_5": 0.2222,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.3,
+        "recall_at_10": 0.75,
+        "f1_at_10": 0.4286,
+        "ndcg_at_10": 0.8183,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.25,
+        "f1_at_5": 0.2222,
+        "ndcg_at_5": 0.7075,
+        "precision_at_10": 0.2,
+        "recall_at_10": 0.5,
+        "f1_at_10": 0.2857,
+        "ndcg_at_10": 0.6548,
+        "mrr": 0.25
+      }
+    },
+    {
+      "query_id": "q09",
+      "query_type": "service_provider",
+      "center_name": "IBG Engineering AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 235,
+      "total_relevant": 9,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.5556,
+        "f1_at_5": 0.7143,
+        "ndcg_at_5": 0.9914,
+        "precision_at_10": 0.9,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.9474,
+        "ndcg_at_10": 0.9782,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.5556,
+        "f1_at_5": 0.7143,
+        "ndcg_at_5": 0.9914,
+        "precision_at_10": 0.9,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.9474,
+        "ndcg_at_10": 0.9782,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query_id": "q10",
+      "query_type": "equipment_supplier",
+      "center_name": "Bäckerei Schwyter AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 139,
+      "total_relevant": 0,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.767,
+        "mrr": 0.0
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.3869,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.3869,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q11",
+      "query_type": "equipment_supplier",
+      "center_name": "Biotta AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 140,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.5584,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.5909,
+        "mrr": 0.25
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.5584,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.6092,
+        "mrr": 0.25
+      }
+    },
+    {
+      "query_id": "q12",
+      "query_type": "equipment_supplier",
+      "center_name": "Lindenmann Engineering GmbH",
+      "n_candidates_a": 246,
+      "n_candidates_b": 138,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.8269,
+        "mrr": 0.1111
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.8084,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.8091,
+        "mrr": 0.25
+      }
+    },
+    {
+      "query_id": "q13",
+      "query_type": "consulting_partner",
+      "center_name": "SCHOTT Pharma Schweiz AG",
+      "n_candidates_a": 247,
+      "n_candidates_b": 236,
+      "total_relevant": 0,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.6797,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.6963,
+        "mrr": 0.0
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 0.6797,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "f1_at_10": 0.0,
+        "ndcg_at_10": 0.6963,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query_id": "q14",
+      "query_type": "consulting_partner",
+      "center_name": "acrevis Management AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 134,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.8964,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.8818,
+        "mrr": 0.5
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.8964,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.8849,
+        "mrr": 0.5
+      }
+    },
+    {
+      "query_id": "q15",
+      "query_type": "consulting_partner",
+      "center_name": "Health Yourself AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 139,
+      "total_relevant": 2,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.2857,
+        "ndcg_at_5": 0.6742,
+        "precision_at_10": 0.2,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.3333,
+        "ndcg_at_10": 0.6585,
+        "mrr": 0.2
+      },
+      "config_b": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.5714,
+        "ndcg_at_5": 0.586,
+        "precision_at_10": 0.2,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.3333,
+        "ndcg_at_10": 0.586,
+        "mrr": 0.3333
+      }
+    },
+    {
+      "query_id": "q16",
+      "query_type": "logistics_provider",
+      "center_name": "All4Labels Schweiz AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 235,
+      "total_relevant": 3,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.75,
+        "ndcg_at_5": 0.9338,
+        "precision_at_10": 0.3,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.4615,
+        "ndcg_at_10": 0.9338,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6667,
+        "f1_at_5": 0.5,
+        "ndcg_at_5": 0.9514,
+        "precision_at_10": 0.2,
+        "recall_at_10": 0.6667,
+        "f1_at_10": 0.3077,
+        "ndcg_at_10": 0.9514,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query_id": "q17",
+      "query_type": "logistics_provider",
+      "center_name": "Filtrox Immobilien AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 137,
+      "total_relevant": 2,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.5714,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.2,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.3333,
+        "ndcg_at_10": 0.9557,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.5714,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.2,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.3333,
+        "ndcg_at_10": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query_id": "q18",
+      "query_type": "logistics_provider",
+      "center_name": "FEAG Internationale Transporte AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 134,
+      "total_relevant": 1,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 0.9639,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 0.9335,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.1,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.1818,
+        "ndcg_at_10": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query_id": "q19",
+      "query_type": "technology_partner",
+      "center_name": "Contool St. Gallen AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 235,
+      "total_relevant": 3,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333,
+        "f1_at_5": 0.25,
+        "ndcg_at_5": 0.7961,
+        "precision_at_10": 0.3,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.4615,
+        "ndcg_at_10": 0.6845,
+        "mrr": 0.2
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333,
+        "f1_at_5": 0.25,
+        "ndcg_at_5": 0.7961,
+        "precision_at_10": 0.3,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.4615,
+        "ndcg_at_10": 0.6845,
+        "mrr": 0.2
+      }
+    },
+    {
+      "query_id": "q20",
+      "query_type": "technology_partner",
+      "center_name": "icare sales&services Dialogmarketing AG",
+      "n_candidates_a": 246,
+      "n_candidates_b": 134,
+      "total_relevant": 3,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333,
+        "f1_at_5": 0.25,
+        "ndcg_at_5": 0.5379,
+        "precision_at_10": 0.1,
+        "recall_at_10": 0.3333,
+        "f1_at_10": 0.1538,
+        "ndcg_at_10": 0.593,
+        "mrr": 0.2
+      },
+      "config_b": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_10": 0.2,
+        "recall_at_10": 0.6667,
+        "f1_at_10": 0.3077,
+        "ndcg_at_10": 0.8074,
+        "mrr": 0.1429
+      }
+    },
+    {
+      "query_id": "q21",
+      "query_type": "technology_partner",
+      "center_name": "IGS Informatikgesellschaft für Sozialversicherungen GmbH",
+      "n_candidates_a": 246,
+      "n_candidates_b": 136,
+      "total_relevant": 2,
+      "filters_relaxed": 0,
+      "config_a": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.5714,
+        "ndcg_at_5": 0.9129,
+        "precision_at_10": 0.2,
+        "recall_at_10": 1.0,
+        "f1_at_10": 0.3333,
+        "ndcg_at_10": 0.9006,
+        "mrr": 1.0
+      },
+      "config_b": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.2857,
+        "ndcg_at_5": 0.9752,
+        "precision_at_10": 0.1,
+        "recall_at_10": 0.5,
+        "f1_at_10": 0.1667,
+        "ndcg_at_10": 0.9709,
+        "mrr": 1.0
+      }
+    }
+  ]
+}

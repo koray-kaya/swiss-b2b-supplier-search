@@ -1,0 +1,82 @@
+{
+  "uid": "CHE-100.361.378",
+  "website": "https://www.jobprofi.ch/",
+  "company": {
+    "uid": "CHE-100.361.378",
+    "name": "Jobprofi GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Neugasse 43",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Personalberatung, Personalvermittlung und Personalverleih. Die Gesellschaft kann Vertretungen übernehmen, sich an gleichen oder ähnlichen Unternehmen beteiligen sowie Zweigniederlassungen im In- und Ausland eröffnen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.jobprofi.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Temporär- und Dauerstellen",
+        "description": "Jobprofi offers temporary and permanent job placements for various positions",
+        "category": "service"
+      },
+      {
+        "name": "Stellenvermittlung",
+        "description": "Jobprofi provides job placement services for job seekers and companies",
+        "category": "service"
+      },
+      {
+        "name": "Personalberatung",
+        "description": "Jobprofi offers personal consulting services for job seekers and companies",
+        "category": "service"
+      },
+      {
+        "name": "HR Service",
+        "description": "Jobprofi provides HR services for companies, including candidate search and recruitment",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Job seekers",
+        "description": "Individuals looking for temporary or permanent job placements"
+      },
+      {
+        "segment": "Companies",
+        "description": "Businesses looking for temporary or permanent staff"
+      },
+      {
+        "segment": "Small and medium-sized enterprises (SMEs)",
+        "description": "SMEs in the Ostschweiz region looking for staffing solutions"
+      },
+      {
+        "segment": "Large enterprises",
+        "description": "Big companies in the Ostschweiz region looking for staffing solutions"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Job placement",
+      "Temporary jobs",
+      "Permanent jobs",
+      "Staffing solutions",
+      "HR services",
+      "Personal consulting",
+      "Recruitment"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FC SG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 8716
+}

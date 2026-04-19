@@ -1,0 +1,229 @@
+{
+  "uid": "CHE-483.606.509",
+  "website": "https://www.lindenmann.de/",
+  "company": {
+    "uid": "CHE-483.606.509",
+    "name": "Lindenmann Engineering GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Hompelistrasse 31",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit und den Bau von Anlagen und damit verbundenen Artikeln sowie die Erbringung von Engineering-, Consulting- und Logistikdienstleistungen. Die Gesellschaft kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.lindenmann.de/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "CNC-Präzisionsteile",
+        "description": "Herstellung von Präzisionsteilen für verschiedene Industrien",
+        "category": "product"
+      },
+      {
+        "name": "Gehäusefertigung",
+        "description": "Fertigung von Gehäusen für Maschinen und Anlagen",
+        "category": "product"
+      },
+      {
+        "name": "Konstruktionsberatung",
+        "description": "Beratung bei der Konstruktion von Maschinen und Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Oberflächenbeschichtung",
+        "description": "Beschichtung von Oberflächen für verschiedene Anwendungen",
+        "category": "service"
+      },
+      {
+        "name": "Vormontage von Baugruppen",
+        "description": "Vormontage von Baugruppen für Maschinen und Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Qualitätssicherung",
+        "description": "Sicherstellung der Qualität von Produkten und Dienstleistungen",
+        "category": "service"
+      },
+      {
+        "name": "Engineering",
+        "description": "Erarbeitung von Fertigungsstrategien und Erstellung von Werkzeugen und Vorrichtungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Maschinenbau",
+        "description": "Hersteller von Maschinen und Anlagen"
+      },
+      {
+        "segment": "Bahntechnik",
+        "description": "Hersteller von Komponenten für die Bahntechnik"
+      },
+      {
+        "segment": "Hydraulik",
+        "description": "Hersteller von Hydraulikkomponenten"
+      },
+      {
+        "segment": "Kompressoren",
+        "description": "Hersteller von Kompressoren"
+      },
+      {
+        "segment": "Motoren",
+        "description": "Hersteller von Motoren"
+      },
+      {
+        "segment": "Roboter",
+        "description": "Hersteller von Robotern"
+      }
+    ],
+    "technologies": [
+      "CNC-Technik",
+      "3-D-Messmaschinen",
+      "Zeiss Calypso Programmierung",
+      "Siemens 840 D",
+      "Heidenhein iTNC 530"
+    ],
+    "certifications": [
+      "ISO 9001:2015",
+      "ISO 14001:2015",
+      "ISO TS 16949"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "CNC-Präzisionsteile",
+      "Gehäusefertigung",
+      "Konstruktionsberatung",
+      "Oberflächenbeschichtung",
+      "Vormontage von Baugruppen",
+      "Qualitätssicherung",
+      "Engineering",
+      "Maschinenbau",
+      "Bahntechnik",
+      "Hydraulik",
+      "Kompressoren",
+      "Motoren",
+      "Roboter"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Bosch Group",
+        "context": "Kunde"
+      },
+      {
+        "name": "Deutz",
+        "context": "Kunde"
+      },
+      {
+        "name": "Liebherr-International Deutschland GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "Beissbarth",
+        "context": "Kunde"
+      },
+      {
+        "name": "Mannesmann Demag",
+        "context": "Kunde"
+      },
+      {
+        "name": "MTU",
+        "context": "Kunde"
+      },
+      {
+        "name": "PIV",
+        "context": "Kunde"
+      },
+      {
+        "name": "Aerzen",
+        "context": "Kunde"
+      },
+      {
+        "name": "Confovis GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "GF Piping Systems",
+        "context": "Kunde"
+      },
+      {
+        "name": "Grosse",
+        "context": "Kunde"
+      },
+      {
+        "name": "Kuka AG",
+        "context": "Kunde"
+      },
+      {
+        "name": "Mahle Filter",
+        "context": "Kunde"
+      },
+      {
+        "name": "MTUBAUER COMP Holding GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "Pleissner Guss GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "Pulsotronic",
+        "context": "Kunde"
+      },
+      {
+        "name": "Rexroth",
+        "context": "Kunde"
+      },
+      {
+        "name": "Voith GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "Zeltwanger",
+        "context": "Kunde"
+      },
+      {
+        "name": "Technify Motors GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "Heller Maschinenfabrik GmbH",
+        "context": "Lieferant"
+      },
+      {
+        "name": "Carl Zeiss AG",
+        "context": "Lieferant"
+      },
+      {
+        "name": "Walter AG",
+        "context": "Lieferant"
+      },
+      {
+        "name": "Sandvik Tooling Deutschland GmbH",
+        "context": "Lieferant"
+      },
+      {
+        "name": "Ingersoll Werkzeuge GmbH Deutschland",
+        "context": "Lieferant"
+      },
+      {
+        "name": "KOMET GROUP GmbH",
+        "context": "Lieferant"
+      },
+      {
+        "name": "Wohlhaupter GmbH",
+        "context": "Lieferant"
+      },
+      {
+        "name": "MAPAL Dr.",
+        "context": "Lieferant"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 18,
+  "content_chars": 12029
+}

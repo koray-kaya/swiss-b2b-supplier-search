@@ -1,0 +1,129 @@
+{
+  "uid": "CHE-170.247.799",
+  "website": "https://kinderarztsilberturm.ch/",
+  "company": {
+    "uid": "CHE-170.247.799",
+    "name": "Kinderarztpraxis Silberturm GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 152",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Kinderarztpraxis mit allen damit zusammenhängenden Behandlungen und Dienstleistungen sowie Dispensierung von Arzneimitteln. Die Gesellschaft kann im In- und Ausland Grundstücke erwerben, belasten und veräussern sowie im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten und sich an gleichartigen oder verwandten Unternehmungen beteiligen, solche erwerben oder errichten. Sie kann alle kommerziellen, finanziellen oder anderen Transaktionen tätigen, welche mit dem Gesellschaftszweck im Zusammenhang stehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://kinderarztsilberturm.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Vorsorgeuntersuchungen",
+        "description": "Regelmäßige Vorsorgeuntersuchungen für Frühgeborene, Neugeborene und Kinder bis 18 Jahre",
+        "category": "service"
+      },
+      {
+        "name": "Impfungen",
+        "description": "Impfungen für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Laboruntersuchungen",
+        "description": "Laboruntersuchungen für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Grund- und Verlaufsversorgung",
+        "description": "Grund- und Verlaufsversorgung aller akuten und chronischen Erkrankungen bei Kindern",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschall",
+        "description": "Ultraschall-Untersuchungen für Hüfte, Bauch, Herz, Schilddrüse und Hirn-Sonographie",
+        "category": "service"
+      },
+      {
+        "name": "EKG",
+        "description": "EKG-Untersuchungen für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Langzeit-Blutdruck",
+        "description": "Langzeit-Blutdruckmessungen für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Hörtest",
+        "description": "Hörtests für Kinder mit Easy Tympanometer/Pilotentest",
+        "category": "service"
+      },
+      {
+        "name": "Augentest",
+        "description": "Augentests für Kinder mit Sehtafel/Plusoptix",
+        "category": "service"
+      },
+      {
+        "name": "Lungenfunktion",
+        "description": "Lungenfunktionstests für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Allergiediagnostik",
+        "description": "Allergiediagnostik und Behandlung von Asthma bronchiale, Neurodermitis, Hyposensibilisierung und Spirometrie",
+        "category": "service"
+      },
+      {
+        "name": "Entwicklungsdiagnostik",
+        "description": "Entwicklungsdiagnostik für Kinder",
+        "category": "service"
+      },
+      {
+        "name": "Mutter-Vater-Kind-Beratung",
+        "description": "Mutter-Vater-Kind-Beratung für Eltern",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Eltern",
+        "description": "Eltern mit Kindern von 0-18 Jahren"
+      },
+      {
+        "segment": "Kinder",
+        "description": "Kinder von 0-18 Jahren"
+      }
+    ],
+    "technologies": [
+      "Ultraschall",
+      "EKG",
+      "Langzeit-Blutdruckmessung",
+      "Easy Tympanometer/Pilotentest",
+      "Sehtafel/Plusoptix",
+      "Spirometrie"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Kinderarzt",
+      "Pädiatrie",
+      "Vorsorgeuntersuchungen",
+      "Impfungen",
+      "Laboruntersuchungen",
+      "Ultraschall",
+      "EKG",
+      "Langzeit-Blutdruckmessung",
+      "Allergiediagnostik",
+      "Entwicklungsdiagnostik"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "labor team",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 7,
+  "content_chars": 6239
+}

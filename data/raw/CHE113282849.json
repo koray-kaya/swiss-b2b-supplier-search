@@ -1,0 +1,119 @@
+{
+  "uid": "CHE-113.282.849",
+  "website": "https://www.gefaessmedizin-ost.ch",
+  "company": {
+    "uid": "CHE-113.282.849",
+    "name": "Gefässmedizin Ost AG St. Gallen",
+    "website_url": "https://www.gefaessmedizin-ost.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Präzise Diagnostik",
+        "description": "Diagnostik von Erkrankungen der Arterien, Venen und Lymphgefässe",
+        "category": "service"
+      },
+      {
+        "name": "Innovative Behandlungen",
+        "description": "Behandlung von Durchblutungsstörungen, Krampfadern, Thrombosen und arteriellen Verschlusskrankheiten",
+        "category": "service"
+      },
+      {
+        "name": "Individuelle Betreuung",
+        "description": "Betreuung durch führende Gefässspezialisten",
+        "category": "service"
+      },
+      {
+        "name": "Angiologische Versorgung",
+        "description": "Von der Diagnose bis zur Nachversorgung",
+        "category": "service"
+      },
+      {
+        "name": "Venöse digitale Photoplethysmographie",
+        "description": "Diagnostik von Venenerkrankungen",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschalldiagnostik",
+        "description": "Diagnostik von Venen- und Arterienkrankheiten",
+        "category": "service"
+      },
+      {
+        "name": "Endovenöse thermische Ablation",
+        "description": "Behandlung von Krampfadern",
+        "category": "service"
+      },
+      {
+        "name": "Sklerotherapie",
+        "description": "Behandlung von Krampfadern",
+        "category": "service"
+      },
+      {
+        "name": "Phlebektomie",
+        "description": "Operative Entfernung von Krampfadern",
+        "category": "service"
+      },
+      {
+        "name": "Lipödem-Behandlung",
+        "description": "Behandlung von Fettverteilungsstörungen",
+        "category": "service"
+      },
+      {
+        "name": "Lymphödem-Behandlung",
+        "description": "Behandlung von Lymphabflussstörungen",
+        "category": "service"
+      },
+      {
+        "name": "Wundmanagement",
+        "description": "Behandlung von chronischen Wunden",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patienten mit Gefässerkrankungen",
+        "description": "Patienten mit Erkrankungen der Arterien, Venen und Lymphgefässe"
+      },
+      {
+        "segment": "Ärzte und medizinisches Fachpersonal",
+        "description": "Kooperation mit anderen medizinischen Einrichtungen und Ärzten"
+      }
+    ],
+    "technologies": [
+      "Ultraschall-Diagnostik",
+      "Farbkodierte Duplexsonographie",
+      "Venöse digitale Photoplethysmographie",
+      "Endovenöse thermische Ablation",
+      "Sklerotherapie",
+      "Phlebektomie",
+      "Sigvaris LegReader"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gefässmedizin",
+      "Angiologie",
+      "Phlebologie",
+      "Lipödem",
+      "Lymphödem",
+      "Krampfadern",
+      "Thrombosen",
+      "Arterien",
+      "Venen",
+      "Lymphgefässe"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Klinik Hirslanden",
+        "context": "partner"
+      },
+      {
+        "name": "Kantonsspital St. Gallen",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 20,
+  "content_chars": 11989
+}

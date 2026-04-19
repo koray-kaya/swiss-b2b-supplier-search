@@ -1,0 +1,90 @@
+{
+  "uid": "CHE-196.065.828",
+  "website": "https://lcm-change.com/",
+  "company": {
+    "uid": "CHE-196.065.828",
+    "name": "LCM Lobmeyer Change Management GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Steingrüeblistrasse 15",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich Unternehmensberatung, Training und Coaching sowie Vertrieb und Handel mit Produkten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://lcm-change.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Systemische Organisationsdiagnose",
+        "description": "A diagnostic approach to analyze and improve organizational systems",
+        "category": "service"
+      },
+      {
+        "name": "Workshops",
+        "description": "Interactive sessions for cross-functional problem-solving and innovation",
+        "category": "service"
+      },
+      {
+        "name": "Change Management Programm",
+        "description": "A structured program for managing organizational change",
+        "category": "service"
+      },
+      {
+        "name": "Konflikt- und Krisenmanagement",
+        "description": "Conflict and crisis management services",
+        "category": "service"
+      },
+      {
+        "name": "Führungskräftetraining",
+        "description": "Leadership training for executives",
+        "category": "service"
+      },
+      {
+        "name": "Coaching für Executives",
+        "description": "Personalized coaching for executive leaders",
+        "category": "service"
+      },
+      {
+        "name": "Leadership-Exzellenz in Transformationsprojekten",
+        "description": "Leadership development for transformation projects",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "IT and technology",
+        "description": "Companies undergoing IT transformations"
+      },
+      {
+        "segment": "Executive leadership",
+        "description": "Senior executives and leaders in need of coaching and training"
+      },
+      {
+        "segment": "Organizations in transition",
+        "description": "Companies undergoing significant change or transformation"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Change Management",
+      "Organisationsdiagnose",
+      "Führungskräftetraining",
+      "Coaching",
+      "Leadership-Exzellenz",
+      "Transformationsprojekte",
+      "IT-Transformationsprojekte",
+      "Konfliktmanagement",
+      "Krisenmanagement"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 1102
+}

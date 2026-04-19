@@ -1,0 +1,1225 @@
+{
+  "run_id": "003",
+  "timestamp": "2026-04-15T15:57:14.886826+00:00",
+  "judge": "Claude Opus 4.6 (Claude Code)",
+  "scale": "0-3 graded relevance",
+  "rounds": [
+    {
+      "query_id": "q01",
+      "judgments": {
+        "CHE-317.030.005": {
+          "score": 1,
+          "reasoning": "Laser cutting/bending services — uses metals but is a service provider, not material supplier"
+        },
+        "CHE-102.634.564": {
+          "score": 2,
+          "reasoning": "Steel, aluminum, stainless steel coils, toll processing — metal material supplier"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse products — wrong domain"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Electric motors and drives — not metal materials"
+        },
+        "CHE-107.133.855": {
+          "score": 1,
+          "reasoning": "Building envelope, sheet metal work — uses metals but for construction"
+        },
+        "CHE-483.606.509": {
+          "score": 1,
+          "reasoning": "CNC precision parts — machining service, not raw material supplier"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows and doors manufacturer"
+        },
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-..": {
+          "score": 0,
+          "reasoning": "Wood/corrugated packaging — wrong material"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating/ventilation systems — unrelated"
+        },
+        "CHE-102.473.516": {
+          "score": 0,
+          "reasoning": "Plastic cases — wrong material"
+        },
+        "CHE-109.420.202": {
+          "score": 1,
+          "reasoning": "Steel, metals for construction — metal supplier but construction focus"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating/sanitary installations — unrelated"
+        },
+        "CHE-106.842.067": {
+          "score": 0,
+          "reasoning": "Food/meat trader — unrelated"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "Business intelligence consulting — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q02",
+      "judgments": {
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating/ventilation — unrelated"
+        },
+        "CHE-440.563.470": {
+          "score": 1,
+          "reasoning": "Winter gardens, glass roofs — uses glass/metal for buildings"
+        },
+        "CHE-107.133.855": {
+          "score": 1,
+          "reasoning": "Building envelope, facades — adjacent building materials"
+        },
+        "CHE-109.349.633": {
+          "score": 1,
+          "reasoning": "Building components and elements — construction materials"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse products — unrelated"
+        },
+        "CHE-483.606.509": {
+          "score": 0,
+          "reasoning": "CNC precision parts — not building materials"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Electric motors — unrelated"
+        },
+        "CHE-..": {
+          "score": 0,
+          "reasoning": "Wood packaging — not building timber"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting services — not material supply"
+        },
+        "CHE-145.629.198": {
+          "score": 0,
+          "reasoning": "Architecture planning — service not material"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "Business intelligence — unrelated"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating installations — unrelated"
+        },
+        "CHE-102.473.516": {
+          "score": 0,
+          "reasoning": "Plastic cases — unrelated"
+        },
+        "CHE-105.964.650": {
+          "score": 1,
+          "reasoning": "Building services engineering — adjacent to window industry"
+        },
+        "CHE-304.627.530": {
+          "score": 1,
+          "reasoning": "Building sealings, glass sealings — construction adjacent"
+        },
+        "CHE-109.420.202": {
+          "score": 1,
+          "reasoning": "Steel, metals for construction — building materials"
+        }
+      }
+    },
+    {
+      "query_id": "q03",
+      "judgments": {
+        "CHE-107.129.227": {
+          "score": 1,
+          "reasoning": "Casings, vacuum bags — food packaging adjacent"
+        },
+        "CHE-..": {
+          "score": 1,
+          "reasoning": "Packaging manufacturer — different type but packaging domain"
+        },
+        "CHE-304.627.530": {
+          "score": 0,
+          "reasoning": "Building sealings — unrelated"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting — unrelated"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-106.842.067": {
+          "score": 0,
+          "reasoning": "Food/meat trader — unrelated"
+        },
+        "CHE-110.225.506": {
+          "score": 0,
+          "reasoning": "Beverage producer — uses labels, doesn't supply label stock"
+        },
+        "CHE-114.643.794": {
+          "score": 0,
+          "reasoning": "Textiles/embroidery — unrelated"
+        },
+        "CHE-113.315.933": {
+          "score": 0,
+          "reasoning": "Office equipment — unrelated"
+        },
+        "CHE-439.260.229": {
+          "score": 0,
+          "reasoning": "Photo services — unrelated"
+        },
+        "CHE-102.206.872": {
+          "score": 0,
+          "reasoning": "Transport/logistics — unrelated"
+        },
+        "CHE-107.133.855": {
+          "score": 0,
+          "reasoning": "Building envelope — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q04",
+      "judgments": {
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting/metalwork — not plastic components"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse products — unrelated"
+        },
+        "CHE-483.606.509": {
+          "score": 2,
+          "reasoning": "CNC precision parts, enclosure manufacturing — CNC capability match"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Electric motors — unrelated"
+        },
+        "CHE-101.908.865": {
+          "score": 1,
+          "reasoning": "Precision manufacturing, turning/milling — CNC capability"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-440.563.470": {
+          "score": 0,
+          "reasoning": "Metal construction, winter gardens — unrelated"
+        },
+        "CHE-109.420.202": {
+          "score": 0,
+          "reasoning": "Steel for construction — unrelated"
+        },
+        "CHE-114.409.761": {
+          "score": 0,
+          "reasoning": "Personnel services — unrelated"
+        },
+        "CHE-304.627.530": {
+          "score": 0,
+          "reasoning": "Building sealings — unrelated"
+        },
+        "CHE-191.387.578": {
+          "score": 1,
+          "reasoning": "Automation solutions — could automate production"
+        },
+        "CHE-108.031.329": {
+          "score": 0,
+          "reasoning": "Automation software — unrelated"
+        },
+        "CHE-107.262.458": {
+          "score": 0,
+          "reasoning": "Inductive heating — metal treatment not component supply"
+        }
+      }
+    },
+    {
+      "query_id": "q05",
+      "judgments": {
+        "CHE-483.606.509": {
+          "score": 2,
+          "reasoning": "CNC precision parts — could make precision compressor components"
+        },
+        "CHE-104.801.904": {
+          "score": 1,
+          "reasoning": "Electric motors, mechanical drives — motor components"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating/ventilation — unrelated"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting — unrelated"
+        },
+        "CHE-101.908.865": {
+          "score": 1,
+          "reasoning": "Precision manufacturing, turning/milling — could make precision parts"
+        },
+        "CHE-389.610.437": {
+          "score": 0,
+          "reasoning": "Water treatment/filtration — unrelated"
+        },
+        "CHE-102.473.516": {
+          "score": 0,
+          "reasoning": "Plastic cases — unrelated"
+        },
+        "CHE-450.508.981": {
+          "score": 0,
+          "reasoning": "Reinforcement steel — construction domain"
+        },
+        "CHE-208.806.746": {
+          "score": 1,
+          "reasoning": "Electronic/mechanical devices — some mechanical overlap"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-297.947.890": {
+          "score": 0,
+          "reasoning": "Boilers/heaters — unrelated"
+        },
+        "CHE-304.627.530": {
+          "score": 0,
+          "reasoning": "Building sealings — not industrial sealing components"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating installations — unrelated"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q06",
+      "judgments": {
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Charging stations, electrical — not wire/rope"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting — unrelated"
+        },
+        "CHE-483.606.509": {
+          "score": 0,
+          "reasoning": "CNC parts — not wire/rope components"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Electric motors — unrelated"
+        },
+        "CHE-450.508.981": {
+          "score": 1,
+          "reasoning": "Reinforcement steel — steel products, some wire overlap"
+        },
+        "CHE-102.634.564": {
+          "score": 1,
+          "reasoning": "Steel/aluminum coils — metal supplier, could have wire"
+        },
+        "CHE-109.901.602": {
+          "score": 0,
+          "reasoning": "Electrical installations — unrelated"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating installations — unrelated"
+        },
+        "CHE-414.515.270": {
+          "score": 1,
+          "reasoning": "Bolting technology, industrial integrity — industrial fastener adjacent"
+        },
+        "CHE-109.420.202": {
+          "score": 1,
+          "reasoning": "Steel, metals for construction — metal supplier"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse — unrelated"
+        },
+        "CHE-101.908.865": {
+          "score": 0,
+          "reasoning": "Precision manufacturing — not wire/rope supplier"
+        },
+        "CHE-114.643.794": {
+          "score": 0,
+          "reasoning": "Textiles/embroidery — unrelated"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-107.133.855": {
+          "score": 0,
+          "reasoning": "Building envelope — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q07",
+      "judgments": {
+        "CHE-483.606.509": {
+          "score": 3,
+          "reasoning": "CNC precision parts, surface coating — direct match for machining+coating"
+        },
+        "CHE-101.908.865": {
+          "score": 2,
+          "reasoning": "Precision manufacturing, laser cutting, turning/milling — CNC machining"
+        },
+        "CHE-317.030.005": {
+          "score": 2,
+          "reasoning": "Laser cutting, bending, welding — metalworking services"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating/ventilation — unrelated"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating installations — unrelated"
+        },
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-203.730.372": {
+          "score": 0,
+          "reasoning": "Medical services — unrelated"
+        },
+        "CHE-107.133.855": {
+          "score": 1,
+          "reasoning": "Sheet metal work — some metalworking"
+        },
+        "CHE-107.262.458": {
+          "score": 3,
+          "reasoning": "Inductive heating, metal treatment, hardness alteration — heat treatment match"
+        },
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Electrical installations — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q08",
+      "judgments": {
+        "CHE-317.030.005": {
+          "score": 2,
+          "reasoning": "Laser cutting, bending — metal cutting services"
+        },
+        "CHE-107.133.855": {
+          "score": 1,
+          "reasoning": "Sheet metal work — some metal processing"
+        },
+        "CHE-..": {
+          "score": 0,
+          "reasoning": "Wood packaging — unrelated"
+        },
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Electrical — unrelated"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse — unrelated"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-101.908.865": {
+          "score": 2,
+          "reasoning": "Precision manufacturing, laser cutting — cutting services"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Motors/drives — unrelated"
+        },
+        "CHE-483.606.509": {
+          "score": 2,
+          "reasoning": "CNC parts, surface coating — surface coating match"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-102.473.516": {
+          "score": 0,
+          "reasoning": "Plastic cases — unrelated"
+        },
+        "CHE-109.349.633": {
+          "score": 0,
+          "reasoning": "Building components — unrelated"
+        },
+        "CHE-107.262.458": {
+          "score": 2,
+          "reasoning": "Metal treatment via inductive heating — metal processing"
+        },
+        "CHE-108.367.545": {
+          "score": 0,
+          "reasoning": "Logistics — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q09",
+      "judgments": {
+        "CHE-109.901.602": {
+          "score": 3,
+          "reasoning": "Electrical installations, installation controls — direct match"
+        },
+        "CHE-366.256.997": {
+          "score": 3,
+          "reasoning": "Electrical installations, building automation — direct match"
+        },
+        "CHE-106.023.000": {
+          "score": 2,
+          "reasoning": "Heating/ventilation, heat pumps — HVAC"
+        },
+        "CHE-100.971.950": {
+          "score": 3,
+          "reasoning": "Heat/air conditioning, building technology planning — direct HVAC match"
+        },
+        "CHE-110.029.394": {
+          "score": 2,
+          "reasoning": "Electrical installation control — electrical domain"
+        },
+        "CHE-345.720.730": {
+          "score": 3,
+          "reasoning": "HVAC planning, building services engineering — direct match"
+        },
+        "CHE-284.058.868": {
+          "score": 3,
+          "reasoning": "Electrical planning, building automation — direct match"
+        },
+        "CHE-102.036.742": {
+          "score": 0,
+          "reasoning": "Property development — unrelated"
+        },
+        "CHE-105.782.149": {
+          "score": 2,
+          "reasoning": "Heating systems, sanitary — HVAC adjacent"
+        },
+        "CHE-108.031.329": {
+          "score": 2,
+          "reasoning": "Automation, commissioning — building automation"
+        }
+      }
+    },
+    {
+      "query_id": "q10",
+      "judgments": {
+        "CHE-242.661.823": {
+          "score": 1,
+          "reasoning": "Baking mixes, food colors — bakery supplies not equipment"
+        },
+        "CHE-183.998.797": {
+          "score": 0,
+          "reasoning": "Bakery producing bread — is a bakery, not equipment supplier"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating/ventilation — unrelated"
+        },
+        "CHE-107.133.855": {
+          "score": 0,
+          "reasoning": "Building envelope — unrelated"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Motors/drives — unrelated"
+        },
+        "CHE-109.510.851": {
+          "score": 1,
+          "reasoning": "Coffee machines for gastronomy — gastro equipment, adjacent"
+        },
+        "CHE-208.806.746": {
+          "score": 0,
+          "reasoning": "Electronic/mechanical devices — generic"
+        },
+        "CHE-104.904.869": {
+          "score": 1,
+          "reasoning": "Gastro facility fittings, large kitchens — gastro equipment"
+        },
+        "CHE-108.031.329": {
+          "score": 0,
+          "reasoning": "Automation — unrelated"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-297.947.890": {
+          "score": 0,
+          "reasoning": "Boilers/heaters — unrelated"
+        },
+        "CHE-105.964.650": {
+          "score": 0,
+          "reasoning": "Building engineering — unrelated"
+        },
+        "CHE-357.101.870": {
+          "score": 0,
+          "reasoning": "Grills/outdoor kitchens — cooking but wrong category"
+        }
+      }
+    },
+    {
+      "query_id": "q11",
+      "judgments": {
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse products — wrong food segment"
+        },
+        "CHE-268.730.615": {
+          "score": 0,
+          "reasoning": "Medical devices — unrelated"
+        },
+        "CHE-389.610.437": {
+          "score": 1,
+          "reasoning": "Water treatment/filtration — liquid processing adjacent"
+        },
+        "CHE-100.356.704": {
+          "score": 2,
+          "reasoning": "Labels, packaging — labeling capability for bottles"
+        },
+        "CHE-109.510.851": {
+          "score": 1,
+          "reasoning": "Coffee machines — beverage equipment adjacent"
+        },
+        "CHE-108.031.329": {
+          "score": 1,
+          "reasoning": "Automation for industrial systems — could automate filling"
+        },
+        "CHE-304.627.530": {
+          "score": 0,
+          "reasoning": "Building sealings — unrelated"
+        },
+        "CHE-104.904.869": {
+          "score": 0,
+          "reasoning": "Gastro fittings — unrelated"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting — unrelated"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-102.473.516": {
+          "score": 0,
+          "reasoning": "Plastic cases — unrelated"
+        },
+        "CHE-101.831.530": {
+          "score": 1,
+          "reasoning": "Filtration for life sciences — liquid filtration"
+        },
+        "CHE-101.908.865": {
+          "score": 0,
+          "reasoning": "Precision manufacturing — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q12",
+      "judgments": {
+        "CHE-317.030.005": {
+          "score": 1,
+          "reasoning": "Laser cutting, welding — welding services not equipment supply"
+        },
+        "CHE-101.908.865": {
+          "score": 1,
+          "reasoning": "Precision manufacturing, CNC — uses CNC, not equipment supply"
+        },
+        "CHE-104.801.904": {
+          "score": 1,
+          "reasoning": "Motors/drives, trades machines — trades in machines"
+        },
+        "CHE-208.806.746": {
+          "score": 1,
+          "reasoning": "Electronic/mechanical devices — some device overlap"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-414.515.270": {
+          "score": 1,
+          "reasoning": "Bolting tech, ultrasonic measurement — measurement instruments"
+        },
+        "CHE-102.473.516": {
+          "score": 0,
+          "reasoning": "Plastic cases — unrelated"
+        },
+        "CHE-110.576.087": {
+          "score": 1,
+          "reasoning": "Automation, special machine construction — equipment maker"
+        },
+        "CHE-191.387.578": {
+          "score": 2,
+          "reasoning": "Automation solutions, controls, electronic components — automation equipment"
+        },
+        "CHE-142.000.236": {
+          "score": 0,
+          "reasoning": "Grinding consulting — consulting not equipment"
+        },
+        "CHE-457.474.969": {
+          "score": 1,
+          "reasoning": "Engineering, model-based controls — engineering tools"
+        },
+        "CHE-102.634.564": {
+          "score": 0,
+          "reasoning": "Metal coils — unrelated"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        },
+        "CHE-108.031.329": {
+          "score": 1,
+          "reasoning": "Automation, drive technology — automation equipment"
+        },
+        "CHE-450.508.981": {
+          "score": 0,
+          "reasoning": "Reinforcement steel — unrelated"
+        },
+        "CHE-107.133.855": {
+          "score": 0,
+          "reasoning": "Building envelope — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q13",
+      "judgments": {
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-243.804.350": {
+          "score": 1,
+          "reasoning": "Healthcare software — health IT but not regulatory consulting"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "Business intelligence — not pharma consulting"
+        },
+        "CHE-148.004.020": {
+          "score": 1,
+          "reasoning": "Pharmaceutical distribution, medical devices — pharma domain knowledge"
+        },
+        "CHE-101.831.530": {
+          "score": 1,
+          "reasoning": "Filtration for life sciences, pharma grade — pharma supplier, not consulting"
+        },
+        "CHE-203.730.372": {
+          "score": 0,
+          "reasoning": "Medical clinical services — clinical not consulting"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-333.460.261": {
+          "score": 1,
+          "reasoning": "Medical technology manufacturer — medical device domain"
+        },
+        "CHE-105.782.149": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-268.730.615": {
+          "score": 1,
+          "reasoning": "Medical devices — medical domain knowledge"
+        }
+      }
+    },
+    {
+      "query_id": "q14",
+      "judgments": {
+        "CHE-104.300.855": {
+          "score": 1,
+          "reasoning": "BI consulting, software — IT adjacent but not security"
+        },
+        "CHE-101.537.409": {
+          "score": 2,
+          "reasoning": "ICT services, outsourcing, data analytics — ICT consulting"
+        },
+        "CHE-106.621.649": {
+          "score": 1,
+          "reasoning": "Tax, audit — financial audit but not IT"
+        },
+        "CHE-107.376.501": {
+          "score": 1,
+          "reasoning": "Financial consulting, audit — financial but not IT security"
+        },
+        "CHE-246.288.605": {
+          "score": 0,
+          "reasoning": "Payroll, tax — not IT security"
+        },
+        "CHE-107.068.873": {
+          "score": 0,
+          "reasoning": "Fiduciary, trust — not IT"
+        },
+        "CHE-108.551.304": {
+          "score": 0,
+          "reasoning": "Securities administration — financial services not IT"
+        },
+        "CHE-110.312.312": {
+          "score": 0,
+          "reasoning": "Tax, accounting — not IT"
+        },
+        "CHE-322.782.795": {
+          "score": 0,
+          "reasoning": "Venture capital — unrelated"
+        },
+        "CHE-103.275.077": {
+          "score": 1,
+          "reasoning": "Auditing — audit expertise but not IT-specific"
+        },
+        "CHE-222.533.010": {
+          "score": 1,
+          "reasoning": "Legal tech, internet platforms — IT/legal adjacent"
+        },
+        "CHE-106.518.299": {
+          "score": 0,
+          "reasoning": "Business consulting — not IT security"
+        }
+      }
+    },
+    {
+      "query_id": "q15",
+      "judgments": {
+        "CHE-243.804.350": {
+          "score": 1,
+          "reasoning": "Healthcare software — health IT domain"
+        },
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-191.387.578": {
+          "score": 0,
+          "reasoning": "Automation — unrelated"
+        },
+        "CHE-101.537.409": {
+          "score": 0,
+          "reasoning": "ICT services — not medical regulatory"
+        },
+        "CHE-268.730.615": {
+          "score": 2,
+          "reasoning": "Medical devices, clinical — medical device domain match"
+        },
+        "CHE-333.460.261": {
+          "score": 1,
+          "reasoning": "Medical technology manufacturer — med device domain"
+        },
+        "CHE-395.980.687": {
+          "score": 0,
+          "reasoning": "General management consulting — not medical regulatory"
+        },
+        "CHE-114.754.399": {
+          "score": 2,
+          "reasoning": "Medical devices, diagnostics — diagnostic device domain match"
+        },
+        "CHE-208.806.746": {
+          "score": 0,
+          "reasoning": "Electronic/mechanical devices — unrelated"
+        },
+        "CHE-196.065.828": {
+          "score": 0,
+          "reasoning": "Change management — unrelated"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "BI consulting — unrelated"
+        },
+        "CHE-457.474.969": {
+          "score": 0,
+          "reasoning": "Engineering controls — unrelated"
+        },
+        "CHE-432.709.553": {
+          "score": 0,
+          "reasoning": "Reproductive medicine — clinical not regulatory"
+        },
+        "CHE-106.518.299": {
+          "score": 0,
+          "reasoning": "Business consulting — unrelated"
+        },
+        "CHE-114.132.418": {
+          "score": 0,
+          "reasoning": "Energy logistics — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q16",
+      "judgments": {
+        "CHE-108.367.545": {
+          "score": 3,
+          "reasoning": "Warehousing, distribution, goods handling — direct logistics match"
+        },
+        "CHE-446.794.192": {
+          "score": 1,
+          "reasoning": "Auto/vehicle transport — transport but specialized vehicles"
+        },
+        "CHE-102.206.872": {
+          "score": 3,
+          "reasoning": "Air/ocean/road transport, customs, warehousing — full logistics"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse — unrelated"
+        },
+        "CHE-..": {
+          "score": 2,
+          "reasoning": "Packaging, packaging logistics — packaging logistics"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting — unrelated"
+        },
+        "CHE-108.551.304": {
+          "score": 0,
+          "reasoning": "Financial logistics/securities — not physical logistics"
+        },
+        "CHE-114.132.418": {
+          "score": 0,
+          "reasoning": "Energy logistics — not physical transport"
+        },
+        "CHE-114.409.761": {
+          "score": 0,
+          "reasoning": "Personnel services — unrelated"
+        },
+        "CHE-304.627.530": {
+          "score": 0,
+          "reasoning": "Building sealings — unrelated"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q17",
+      "judgments": {
+        "CHE-102.206.872": {
+          "score": 3,
+          "reasoning": "Air freight, ocean freight, customs clearance — direct match"
+        },
+        "CHE-108.367.545": {
+          "score": 2,
+          "reasoning": "Warehousing, distribution — logistics but not air freight specific"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "BI consulting — unrelated"
+        },
+        "CHE-108.551.304": {
+          "score": 0,
+          "reasoning": "Financial logistics — not physical"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse — unrelated"
+        },
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-114.754.399": {
+          "score": 0,
+          "reasoning": "Medical devices — unrelated"
+        },
+        "CHE-108.031.329": {
+          "score": 0,
+          "reasoning": "Automation — unrelated"
+        },
+        "CHE-..": {
+          "score": 1,
+          "reasoning": "Packaging logistics — packaging/logistics adjacent"
+        },
+        "CHE-106.842.067": {
+          "score": 0,
+          "reasoning": "Food/meat — unrelated"
+        },
+        "CHE-297.947.890": {
+          "score": 0,
+          "reasoning": "Boilers — unrelated"
+        },
+        "CHE-102.036.676": {
+          "score": 0,
+          "reasoning": "Windows — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q18",
+      "judgments": {
+        "CHE-108.367.545": {
+          "score": 3,
+          "reasoning": "Warehousing, distribution, goods handling — direct match"
+        },
+        "CHE-317.030.005": {
+          "score": 0,
+          "reasoning": "Laser cutting — unrelated"
+        },
+        "CHE-446.794.192": {
+          "score": 1,
+          "reasoning": "Vehicle transport — transport but vehicles not containers"
+        },
+        "CHE-108.551.304": {
+          "score": 0,
+          "reasoning": "Financial logistics — not physical"
+        },
+        "CHE-114.132.418": {
+          "score": 0,
+          "reasoning": "Energy logistics — not physical"
+        },
+        "CHE-..": {
+          "score": 1,
+          "reasoning": "Packaging logistics — logistics adjacent"
+        },
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Electrical — unrelated"
+        },
+        "CHE-105.927.241": {
+          "score": 0,
+          "reasoning": "Wire ropes — unrelated"
+        },
+        "CHE-107.129.227": {
+          "score": 0,
+          "reasoning": "Slaughterhouse — unrelated"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "BI consulting — unrelated"
+        },
+        "CHE-170.515.847": {
+          "score": 0,
+          "reasoning": "Cloud IT — unrelated"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Motors — unrelated"
+        },
+        "CHE-304.627.530": {
+          "score": 0,
+          "reasoning": "Building sealings — unrelated"
+        },
+        "CHE-114.409.761": {
+          "score": 0,
+          "reasoning": "Personnel — unrelated"
+        },
+        "CHE-114.737.946": {
+          "score": 0,
+          "reasoning": "Management consulting — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q19",
+      "judgments": {
+        "CHE-246.288.605": {
+          "score": 1,
+          "reasoning": "Financial/accounting, business consulting — IT-adjacent"
+        },
+        "CHE-106.518.299": {
+          "score": 1,
+          "reasoning": "Business consulting, marketing, IT — IT-adjacent"
+        },
+        "CHE-196.065.828": {
+          "score": 0,
+          "reasoning": "Change management — not IT/ERP"
+        },
+        "CHE-243.804.350": {
+          "score": 1,
+          "reasoning": "Healthcare software — software but wrong domain"
+        },
+        "CHE-101.537.409": {
+          "score": 2,
+          "reasoning": "ICT services, data analytics, outsourcing — IT services"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-106.840.022": {
+          "score": 2,
+          "reasoning": "IT consulting services — IT services provider"
+        },
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-435.951.180": {
+          "score": 3,
+          "reasoning": "Microsoft Dynamics 365, enterprise solutions, digital transformation — ERP/BI match"
+        },
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Electrical — unrelated"
+        }
+      }
+    },
+    {
+      "query_id": "q20",
+      "judgments": {
+        "CHE-243.804.350": {
+          "score": 0,
+          "reasoning": "Healthcare software — wrong domain"
+        },
+        "CHE-104.300.855": {
+          "score": 1,
+          "reasoning": "BI, consulting, software — analytics adjacent"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-486.181.736": {
+          "score": 1,
+          "reasoning": "Data platform, process automation — data automation"
+        },
+        "CHE-292.803.870": {
+          "score": 3,
+          "reasoning": "Quality monitoring, call recording, mood analytics — direct call center analytics match"
+        },
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Electrical — unrelated"
+        },
+        "CHE-273.739.680": {
+          "score": 1,
+          "reasoning": "IT services, Microsoft 365 — IT services"
+        },
+        "CHE-212.626.093": {
+          "score": 0,
+          "reasoning": "Interior architecture — unrelated"
+        },
+        "CHE-101.537.409": {
+          "score": 1,
+          "reasoning": "ICT, data analytics — ICT services"
+        },
+        "CHE-457.474.969": {
+          "score": 1,
+          "reasoning": "Engineering, AI — AI tech but for engineering"
+        },
+        "CHE-106.518.299": {
+          "score": 0,
+          "reasoning": "Business consulting — not tech"
+        },
+        "CHE-112.828.934": {
+          "score": 2,
+          "reasoning": "ERP, CRM software — CRM capability match"
+        },
+        "CHE-106.840.022": {
+          "score": 1,
+          "reasoning": "IT services — IT services provider"
+        },
+        "CHE-104.801.904": {
+          "score": 0,
+          "reasoning": "Motors — unrelated"
+        },
+        "CHE-435.951.180": {
+          "score": 2,
+          "reasoning": "Dynamics 365, digital transformation — enterprise platform match"
+        }
+      }
+    },
+    {
+      "query_id": "q21",
+      "judgments": {
+        "CHE-170.515.847": {
+          "score": 3,
+          "reasoning": "Cloud IT, hosting, cloud backup — direct cloud hosting match"
+        },
+        "CHE-106.840.022": {
+          "score": 1,
+          "reasoning": "IT services for public sector — IT services"
+        },
+        "CHE-104.300.855": {
+          "score": 0,
+          "reasoning": "BI consulting — not cloud/security"
+        },
+        "CHE-322.200.856": {
+          "score": 3,
+          "reasoning": "Cyber security, platform engineering — security + platform match"
+        },
+        "CHE-243.804.350": {
+          "score": 0,
+          "reasoning": "Healthcare software — wrong domain"
+        },
+        "CHE-101.537.409": {
+          "score": 1,
+          "reasoning": "ICT, outsourcing — ICT services"
+        },
+        "CHE-435.951.180": {
+          "score": 1,
+          "reasoning": "Dynamics 365, digital transformation — enterprise IT"
+        },
+        "CHE-106.023.000": {
+          "score": 0,
+          "reasoning": "Heating — unrelated"
+        },
+        "CHE-273.739.680": {
+          "score": 1,
+          "reasoning": "IT services, Microsoft 365, managed services — IT services"
+        },
+        "CHE-366.256.997": {
+          "score": 0,
+          "reasoning": "Electrical — unrelated"
+        },
+        "CHE-112.828.934": {
+          "score": 0,
+          "reasoning": "ERP/CRM/HR software — not cloud infrastructure"
+        },
+        "CHE-107.133.855": {
+          "score": 0,
+          "reasoning": "Building envelope — unrelated"
+        },
+        "CHE-322.782.795": {
+          "score": 0,
+          "reasoning": "Venture capital — unrelated"
+        },
+        "CHE-106.621.649": {
+          "score": 0,
+          "reasoning": "Tax/trust — unrelated"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "uid": "CHE-152.889.511",
+  "website": "https://www.mabucco.ch/",
+  "company": {
+    "uid": "CHE-152.889.511",
+    "name": "mabucco buchhaltung & controlling GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Kreuzackerstrasse 9",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringen von Buchhaltungs- und Beratungsdienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.mabucco.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Accounting",
+        "description": "Provides sauber geführte, tagesaktuelle Buchhaltung for companies",
+        "category": "service"
+      },
+      {
+        "name": "Controlling",
+        "description": "Helps companies with management information systems and reporting",
+        "category": "service"
+      },
+      {
+        "name": "Interim & Consulting",
+        "description": "Offers temporary support for companies in financial and accounting matters",
+        "category": "service"
+      },
+      {
+        "name": "Beratung in der Planung und Durchführung von Firmengründungen",
+        "description": "Provides consulting services for company foundations",
+        "category": "service"
+      },
+      {
+        "name": "Begleitung von Start-Ups",
+        "description": "Supports start-ups with financial and accounting services",
+        "category": "service"
+      },
+      {
+        "name": "Erstellen von Businessplänen/Finanzplänen",
+        "description": "Creates business and financial plans for companies",
+        "category": "service"
+      },
+      {
+        "name": "Erstellen von Dokumentationen für potentiellen Kapitalgeber",
+        "description": "Prepares documents for potential investors",
+        "category": "service"
+      },
+      {
+        "name": "Konzeption/Durchführung interner unternehmungsindividueller Schulungen",
+        "description": "Conducts internal training sessions for companies",
+        "category": "service"
+      },
+      {
+        "name": "Herstellerunabhängige Beratung und Unterstützung bei Softwareeinführungen",
+        "description": "Provides independent consulting and support for software implementations",
+        "category": "service"
+      },
+      {
+        "name": "Nachfolgeplanung und Unternehmensübernahmen",
+        "description": "Supports companies with succession planning and takeovers",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Small and medium-sized enterprises in the Ostschweiz region"
+      },
+      {
+        "segment": "Start-Ups",
+        "description": "Newly founded companies in need of financial and accounting services"
+      },
+      {
+        "segment": "Tourism organizations",
+        "description": "Companies in the tourism industry, such as St.Gallen-Bodensee Tourismus"
+      },
+      {
+        "segment": "Handel und Dienstleistungen",
+        "description": "Companies in the trade and services sector"
+      }
+    ],
+    "technologies": [
+      "ABAWEB Treuhand"
+    ],
+    "certifications": [
+      "Diplom HWV3 MB",
+      "Diplom Controller",
+      "Weiterbildungsbestätigung Quellensteuer",
+      "Weiterbildungsbestätigung Personaladministration",
+      "Weiterbildungsbestaetigung NPO",
+      "Zertifikat EU-MWST",
+      "Zertifikat CH-MWST",
+      "Fachausweises in Finanz- und Rechnungswesen veb.ch"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Accounting",
+      "Controlling",
+      "Interim & Consulting",
+      "Treuhand",
+      "Finanz- und Rechnungswesen",
+      "KMU",
+      "Start-Ups",
+      "Tourism organizations",
+      "Handel und Dienstleistungen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Rembrand AG",
+        "context": "customer"
+      },
+      {
+        "name": "St.Gallen-Bodensee Tourismus",
+        "context": "customer"
+      },
+      {
+        "name": "Schranner AG",
+        "context": "customer"
+      },
+      {
+        "name": "SwissLegal asg.advocati",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 8,
+  "content_chars": 11266
+}

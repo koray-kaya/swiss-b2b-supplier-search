@@ -1,0 +1,123 @@
+{
+  "uid": "CHE-397.697.529",
+  "website": "https://www.konkretgmbh.ch",
+  "company": {
+    "uid": "CHE-397.697.529",
+    "name": "KONKRET GmbH Führungsberatung + Teamentwicklung",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Volksbadstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt Schulen und Institutionen in folgenden Bereichen zu unterstützen: Führung, Teambuilding, Weiterbildung, Coaching und Supervision, Organisationsentwicklung, Evaluation und Assessment sowie Moderationen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.konkretgmbh.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Führungsberatung",
+        "description": "Beratung und Begleitung von Führungspersonen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Teamentwicklung",
+        "description": "Entwicklung und Begleitung von Teams",
+        "category": "service"
+      },
+      {
+        "name": "Schulentwicklung",
+        "description": "Beratung und Begleitung von Schulen bei ihrer Entwicklung",
+        "category": "service"
+      },
+      {
+        "name": "Supervision und Coaching",
+        "description": "Individuelle Beratung und Begleitung von Personen",
+        "category": "service"
+      },
+      {
+        "name": "Konfliktmanagement und Mediation",
+        "description": "Beratung und Begleitung bei Konflikten und Mediation",
+        "category": "service"
+      },
+      {
+        "name": "Schulraumentwicklung",
+        "description": "Beratung und Begleitung bei der Entwicklung von Schulräumen",
+        "category": "service"
+      },
+      {
+        "name": "Personalmanagement",
+        "description": "Beratung und Begleitung bei Personalfragen",
+        "category": "service"
+      },
+      {
+        "name": "Qualitätsentwicklung",
+        "description": "Beratung und Begleitung bei der Entwicklung von Qualität",
+        "category": "service"
+      },
+      {
+        "name": "Projektbegleitung",
+        "description": "Beratung und Begleitung bei Projekten",
+        "category": "service"
+      },
+      {
+        "name": "Lösungsorientierter Ansatz",
+        "description": "Beratung und Begleitung bei der Umsetzung von Lösungsorientierten Ansätzen",
+        "category": "service"
+      },
+      {
+        "name": "Verbindende Autorität",
+        "description": "Beratung und Begleitung bei der Umsetzung von Verbindender Autorität",
+        "category": "service"
+      },
+      {
+        "name": "Umgang mit Herausforderungen",
+        "description": "Beratung und Begleitung bei der Bewältigung von Herausforderungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Schulen",
+        "description": "Volksschulen, Oberstufenschulen, Sonderschulen"
+      },
+      {
+        "segment": "Organisationen",
+        "description": "Lernende Organisationen, Bildungseinrichtungen"
+      },
+      {
+        "segment": "Führungspersonen",
+        "description": "Schulleiter, Führungskräfte in Organisationen"
+      },
+      {
+        "segment": "Teams",
+        "description": "Lehrerteams, Teams in Organisationen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Schulentwicklung",
+      "Teamentwicklung",
+      "Führungsberatung",
+      "Supervision",
+      "Coaching",
+      "Konfliktmanagement",
+      "Mediation",
+      "Schulraumentwicklung",
+      "Personalmanagement",
+      "Qualitätsentwicklung",
+      "Projektbegleitung",
+      "Lösungsorientierter Ansatz",
+      "Verbindende Autorität"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 10,
+  "content_chars": 11985
+}

@@ -1,0 +1,160 @@
+{
+  "uid": "CHE-401.578.485",
+  "website": "https://www.bestdrive.ch/",
+  "company": {
+    "uid": "CHE-401.578.485",
+    "name": "Bestdrive Immo GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 190",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Kauf und Verkauf sowie das Halten und Vermieten von Liegenschaften, sowie die Renovation von Liegenschaften. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bestdrive.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Reifenwechsel",
+        "description": "Saisonaler Reifenwechsel für Sommer- und Winterreifen",
+        "category": "service"
+      },
+      {
+        "name": "Reifeneinlagerung",
+        "description": "Professionelle Einlagerung von Reifen bis zum nächsten Saisonauftakt",
+        "category": "service"
+      },
+      {
+        "name": "Kompletträder",
+        "description": "Kombination von Reifen und Felgen für saisonalen Radwechsel",
+        "category": "product"
+      },
+      {
+        "name": "Felgen",
+        "description": "Alufelgen, Stahlfelgen und Radzierdeckel",
+        "category": "product"
+      },
+      {
+        "name": "Autoservice",
+        "description": "Umfassende Auto-Service-Dienstleistungen wie Bremsen-Service, Öl-Service und Batterie-Service",
+        "category": "service"
+      },
+      {
+        "name": "Reifen",
+        "description": "Sommerreifen, Winterreifen, Ganzjahresreifen und Motorradreifen",
+        "category": "product"
+      },
+      {
+        "name": "Reifen-Dienstleistungen",
+        "description": "Reifencheck, Profilcheck, Luftdruckanpassung und Reifenmontage",
+        "category": "service"
+      },
+      {
+        "name": "Zubehör",
+        "description": "Auspuffe, Sport-Fahrwerke, KW Fahrwerke und Tuning-Beratung",
+        "category": "product"
+      },
+      {
+        "name": "Fahrzeug-Check",
+        "description": "Komplette Fahrzeug-Inspektion und -Wartung",
+        "category": "service"
+      },
+      {
+        "name": "Bremsen-Service",
+        "description": "Bremsen-Check, Bremsen-Reparatur und Bremsen-Wartung",
+        "category": "service"
+      },
+      {
+        "name": "Öl-Service",
+        "description": "Ölwechsel, Ölcheck und Öl-Wartung",
+        "category": "service"
+      },
+      {
+        "name": "Batterie-Service",
+        "description": "Batterie-Check, Batterie-Reparatur und Batterie-Wartung",
+        "category": "service"
+      },
+      {
+        "name": "Klima-Service",
+        "description": "Klimaanlagen-Check, Klimaanlagen-Reparatur und Klimaanlagen-Wartung",
+        "category": "service"
+      },
+      {
+        "name": "Lenkgeometrie",
+        "description": "Lenkgeometrie-Check und Lenkgeometrie-Einstellung",
+        "category": "service"
+      },
+      {
+        "name": "Stickstofffüllung",
+        "description": "Stickstofffüllung von Reifen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatkunden",
+        "description": "Eigentümer von Personenkraftwagen und Motorrädern"
+      },
+      {
+        "segment": "Fleeten",
+        "description": "Flottenkunden und Unternehmen mit mehreren Fahrzeugen"
+      },
+      {
+        "segment": "Handwerk und Gewerbe",
+        "description": "Selbstständige und Unternehmen aus Handwerk und Gewerbe"
+      }
+    ],
+    "technologies": [
+      "Reifenmontage",
+      "Radwechsel",
+      "Bremsen-Service",
+      "Öl-Service",
+      "Batterie-Service",
+      "Klima-Service",
+      "Lenkgeometrie",
+      "Stickstofffüllung"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Reifen",
+      "Autoservice",
+      "Kompletträder",
+      "Felgen",
+      "Bremsen-Service",
+      "Öl-Service",
+      "Batterie-Service",
+      "Klima-Service",
+      "Lenkgeometrie",
+      "Stickstofffüllung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Continental",
+        "context": "Partner"
+      },
+      {
+        "name": "Uniroyal",
+        "context": "Partner"
+      },
+      {
+        "name": "Barum",
+        "context": "Partner"
+      },
+      {
+        "name": "ALCOA",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 20,
+  "content_chars": 12022
+}

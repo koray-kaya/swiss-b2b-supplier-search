@@ -1,0 +1,148 @@
+{
+  "uid": "CHE-380.671.970",
+  "website": "https://www.eglizahnmedizin.ch/",
+  "company": {
+    "uid": "CHE-380.671.970",
+    "name": "Egli Zahnmedizin AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schützengasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Zahnarztpraxis und die Erbringung von Dienst-leistungen im zahnärztlichen Bereich wie Oralchirurgie, Kieferorthopädie sowie weitere medizinische Bereiche. Sie kann mit dieser Tätigkeit zusammenhängende Produkte sowie Waren aller Art kaufen und verkaufen. Die Gesellschaft kann ferner alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten und sich im In- und Ausland an anderen Unternehmen beteiligen, solche erwerben oder mit solchen fusionieren. Sie kann Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann im In- und Ausland Immobilien und Lizenzen erwerben, belasten, verwalten oder veräussern sowie in irgendeiner Form Patente, Marken, Designrechte, Urheberrechte sowie andere gewerbliche Schutzrechte erwerben, verwerten oder veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.eglizahnmedizin.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Zahnmedizin",
+        "description": "Offers dental services for all ages and life situations",
+        "category": "service"
+      },
+      {
+        "name": "Oralchirurgie",
+        "description": "Provides oral surgery services, including wisdom tooth removal and implantology",
+        "category": "service"
+      },
+      {
+        "name": "Kieferorthopädie",
+        "description": "Offers orthodontic services for children, adolescents, and adults",
+        "category": "service"
+      },
+      {
+        "name": "Parodontologie",
+        "description": "Provides periodontal therapy and treatment",
+        "category": "service"
+      },
+      {
+        "name": "Wurzelkanalbehandlung",
+        "description": "Offers root canal treatment",
+        "category": "service"
+      },
+      {
+        "name": "Füllungstherapie",
+        "description": "Provides filling therapy",
+        "category": "service"
+      },
+      {
+        "name": "Zahnersatz",
+        "description": "Offers dental prosthetics",
+        "category": "service"
+      },
+      {
+        "name": "CEREC – Kronen in einer Sitzung",
+        "description": "Provides same-day crowns",
+        "category": "service"
+      },
+      {
+        "name": "Alterszahnmedizin",
+        "description": "Offers geriatric dentistry services",
+        "category": "service"
+      },
+      {
+        "name": "Professionelle Zahnreinigung",
+        "description": "Provides professional teeth cleaning",
+        "category": "service"
+      },
+      {
+        "name": "Angstpatienten-Betreuung",
+        "description": "Offers anxiety patient care",
+        "category": "service"
+      },
+      {
+        "name": "Vollnarkose",
+        "description": "Provides general anesthesia",
+        "category": "service"
+      },
+      {
+        "name": "Lachgas-Sedierung",
+        "description": "Offers laughing gas sedation",
+        "category": "service"
+      },
+      {
+        "name": "Kinderzahnarzt",
+        "description": "Provides pediatric dentistry services",
+        "category": "service"
+      },
+      {
+        "name": "Dentomobil",
+        "description": "Offers mobile dental care services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Kinder",
+        "description": "Children"
+      },
+      {
+        "segment": "Jugendliche",
+        "description": "Adolescents"
+      },
+      {
+        "segment": "Erwachsene",
+        "description": "Adults"
+      },
+      {
+        "segment": "Junge Senioren",
+        "description": "Young seniors"
+      },
+      {
+        "segment": "Senioren",
+        "description": "Seniors"
+      },
+      {
+        "segment": "Menschen mit Behinderung",
+        "description": "People with disabilities"
+      }
+    ],
+    "technologies": [
+      "CEREC",
+      "Implantologie",
+      "Digitale Kieferorthopädie",
+      "Lingualtechnik"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Zahnmedizin",
+      "Oralchirurgie",
+      "Kieferorthopädie",
+      "Parodontologie",
+      "Implantologie",
+      "CEREC",
+      "Zahnersatz",
+      "Alterszahnmedizin",
+      "Kinderzahnarzt",
+      "Dentomobil"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 12023
+}

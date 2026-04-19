@@ -1,0 +1,98 @@
+{
+  "uid": "CHE-371.265.909",
+  "website": "https://all-clean.ch/",
+  "company": {
+    "uid": "CHE-371.265.909",
+    "name": "ALL CLEAN-PRODUCTS GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Industriestrasse 15",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel und Vertrieb von Hygieneartikeln, insbesondere im Bereich des Industrie- und Gastronomiebedarfes sowie von Waren aller Art. Ebenso bezweckt die Gesellschaft die Ausführung von Reinigungsarbeiten aller Art, insbesondere Fassaden-, Fenster-, Unterhalts-, Wohnungs-, Spezial- und Hygienereinigungen sowie Schädlingsbekämpfungen. Ebenfalls werden Schulungen und Beratungen in diesen Bereichen angeboten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://all-clean.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Unterhaltsreinigung",
+        "description": "Reinigung von Büros, Schulen und Industrieanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Spezialreinigungen",
+        "description": "Anspruchsvolle Reinigungsaufträge für spezielle Anforderungen",
+        "category": "service"
+      },
+      {
+        "name": "Baureinigungen",
+        "description": "Reinigung von Baustellen und Neubauten",
+        "category": "service"
+      },
+      {
+        "name": "Hauswartungen",
+        "description": "Regelmäßige Reinigung und Wartung von Gebäuden",
+        "category": "service"
+      },
+      {
+        "name": "Endreinigungen",
+        "description": "Gründliche Reinigung von Wohnungen und Büros nach Umbau oder Auszug",
+        "category": "service"
+      },
+      {
+        "name": "Entsorgungen",
+        "description": "Entsorgung von Abfall und anderen Materialien",
+        "category": "service"
+      },
+      {
+        "name": "Fensterreinigung",
+        "description": "Reinigung von Fenstern und Storen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Wohnungseigentümer und -mieter"
+      },
+      {
+        "segment": "Büros und Unternehmen",
+        "description": "Geschäftsflächen und Industrieanlagen"
+      },
+      {
+        "segment": "Schulen und Bildungseinrichtungen",
+        "description": "Reinigung von Schulen und Universitäten"
+      },
+      {
+        "segment": "Geschäftsflächen und Einzelhandel",
+        "description": "Reinigung von Geschäftsflächen und Einzelhandelsgeschäften"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Reinigung",
+      "Unterhaltsreinigung",
+      "Spezialreinigung",
+      "Baureinigung",
+      "Hauswartung",
+      "Endreinigung",
+      "Entsorgung",
+      "Fensterreinigung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Allpura",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 8897
+}

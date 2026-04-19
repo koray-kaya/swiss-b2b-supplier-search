@@ -1,0 +1,123 @@
+{
+  "uid": "CHE-107.139.875",
+  "website": "https://www.herscheing.ch",
+  "company": {
+    "uid": "CHE-107.139.875",
+    "name": "Hersche Ingenieure AG St. Gallen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Wassergasse 18",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Durchführung von Ingenieurdienstleistungen in den Bereichen Ingenieur-Tiefbau, Ingenieur-Hochbau, Geomatik, Raumplanung und Beratung. Sie kann im In- und Ausland Zweigniederlassungen, Geschäftsstellen und Vertretungen errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie Patente, Lizenzen und Grundeigentum erwerben, überbauen, verwalten und veräussern. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.herscheing.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Ingenieur-Tiefbau",
+        "description": "Planung und Ausführung von Tiefbauwerken",
+        "category": "service"
+      },
+      {
+        "name": "Ingenieur-Hochbau",
+        "description": "Planung und Ausführung von Hochbauwerken",
+        "category": "service"
+      },
+      {
+        "name": "Geomatik",
+        "description": "Erfassung, Bearbeitung und Verwaltung von geografischen Daten",
+        "category": "service"
+      },
+      {
+        "name": "Raumplanung",
+        "description": "Planung und Entwicklung von Räumen und Gebieten",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Beratung bei Bau- und Planungsprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Verkehrsanlagen",
+        "description": "Planung und Ausführung von Verkehrsanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Siedlungsentwässerung",
+        "description": "Planung und Ausführung von Entwässerungssystemen",
+        "category": "service"
+      },
+      {
+        "name": "Wasserversorgung",
+        "description": "Planung und Ausführung von Wasserversorgungssystemen",
+        "category": "service"
+      },
+      {
+        "name": "Wasserbau",
+        "description": "Planung und Ausführung von Wasserbauwerken",
+        "category": "service"
+      },
+      {
+        "name": "Baugrubensicherung",
+        "description": "Sicherung von Baugruben und Fundationen",
+        "category": "service"
+      },
+      {
+        "name": "Bauwerkserhaltung",
+        "description": "Erhaltung und Sanierung von bestehenden Bauwerken",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gemeinden",
+        "description": "Kommunale Einrichtungen und Ämter"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Private und öffentliche Bauherren"
+      },
+      {
+        "segment": "Architekten",
+        "description": "Architekturbüros und Planungsunternehmen"
+      },
+      {
+        "segment": "Ingenieurbüros",
+        "description": "Ingenieurbüros und Beratungsunternehmen"
+      }
+    ],
+    "technologies": [
+      "Laserscanning",
+      "Drohnenvermessung",
+      "Tachymetrie",
+      "GNSS",
+      "BIM-Methode",
+      "GIS",
+      "Netzinformationssysteme"
+    ],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "Ingenieurbüro",
+      "Tiefbau",
+      "Hochbau",
+      "Geomatik",
+      "Raumplanung",
+      "Beratung",
+      "Verkehrsanlagen",
+      "Siedlungsentwässerung",
+      "Wasserversorgung",
+      "Wasserbau"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 12,
+  "content_chars": 12073
+}

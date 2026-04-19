@@ -1,0 +1,79 @@
+{
+  "uid": "CHE-100.971.950",
+  "website": "https://www.ig-energie.ch/",
+  "company": {
+    "uid": "CHE-100.971.950",
+    "name": "IG Energietechnik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Flurhofstrasse 150",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Erbringen von Dienstleistungen in Form von Beratung, Planung und Ausführung von energietechnischen Anlagen (Heizungs-, Lüftungs-, Klima, Kälte-, Sanitär- und Elektroanlagen) sowie die Erbringung von Dienstleistungen wie Beratung, Schulung und Installationen sowie Handel im EDV-Bereich. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 102000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ig-energie.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wärmesysteme",
+        "description": "Individuell abgestimmte Wärmesysteme für Gebäude",
+        "category": "product"
+      },
+      {
+        "name": "Klimaanlagen",
+        "description": "Lüftungs- und Klimaanlagen für verschiedene Anwendungen",
+        "category": "product"
+      },
+      {
+        "name": "Gebäudetechnikplanung",
+        "description": "Planung und Beratung für Gebäudetechnik und Energie",
+        "category": "service"
+      },
+      {
+        "name": "Energieberatung",
+        "description": "Beratung und Lösungen für Energiefragen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gebäudebesitzer",
+        "description": "Eigentümer von Wohn- und Gewerbegebäuden"
+      },
+      {
+        "segment": "Architekten und Ingenieure",
+        "description": "Planer und Berater im Bereich Gebäudetechnik"
+      },
+      {
+        "segment": "Facility Manager",
+        "description": "Verantwortliche für die Betreibung und Wartung von Gebäuden"
+      }
+    ],
+    "technologies": [
+      "Lüftungstechnik",
+      "Klimaanlagentechnik",
+      "Wärmesystemtechnik",
+      "Gebäudeautomatisierung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Gebäudetechnik",
+      "Energie",
+      "Wärmesysteme",
+      "Klimaanlagen",
+      "Lüftungstechnik",
+      "Gebäudeautomatisierung",
+      "Energieberatung",
+      "Nachhaltigkeit"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 3,
+  "content_chars": 1207
+}

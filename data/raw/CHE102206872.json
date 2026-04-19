@@ -1,0 +1,157 @@
+{
+  "uid": "CHE-102.206.872",
+  "website": "https://feagint.ch/",
+  "company": {
+    "uid": "CHE-102.206.872",
+    "name": "FEAG Internationale Transporte AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Oberstrasse 153",
+    "address_city": "St. Gallen",
+    "address_zip": "9001",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Übernahme und Durchführung von Transporten jeglicher Art, Ausführung von Transportaufträgen, speziell von und nach internationalen und überseeischen Bestimmungsorten. Die Gesellschaft kann die Tätigkeiten eines Reisebüros ausführen, Liegenschaften erwerben, überbauen, halten, verwalten und veräussern sowie Obligationenanleihen und Darlehen aufnehmen.",
+    "capital": 200000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://feagint.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Air freight",
+        "description": "International air freight services for efficient and reliable transportation",
+        "category": "service"
+      },
+      {
+        "name": "Ocean freight",
+        "description": "Global ocean freight services for secure and timely delivery",
+        "category": "service"
+      },
+      {
+        "name": "Road transport",
+        "description": "European and international road transport services for flexible and cost-effective logistics",
+        "category": "service"
+      },
+      {
+        "name": "Customs services",
+        "description": "Comprehensive customs clearance and compliance services for smooth international trade",
+        "category": "service"
+      },
+      {
+        "name": "Logistics services",
+        "description": "Integrated logistics solutions for optimized supply chain management",
+        "category": "service"
+      },
+      {
+        "name": "Supply Chain Management",
+        "description": "Tailored supply chain management services for increased efficiency and effectiveness",
+        "category": "service"
+      },
+      {
+        "name": "Lagerverwaltungsleistungen",
+        "description": "Comprehensive warehouse management services including outsourcing, procurement, and inventory management",
+        "category": "service"
+      },
+      {
+        "name": "Temperaturgeführte Lagerung",
+        "description": "Temperature-controlled storage solutions for sensitive goods",
+        "category": "service"
+      },
+      {
+        "name": "Auftragsabwicklung",
+        "description": "Order processing and fulfillment services for streamlined logistics",
+        "category": "service"
+      },
+      {
+        "name": "Kommissionierung",
+        "description": "Customized picking and packing services for efficient order fulfillment",
+        "category": "service"
+      },
+      {
+        "name": "Konfektionierung",
+        "description": "Value-added services including labeling, packaging, and distribution",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Manufacturing",
+        "description": "Companies in the manufacturing sector requiring logistics and transportation services"
+      },
+      {
+        "segment": "Retail",
+        "description": "Retail businesses needing efficient supply chain management and logistics solutions"
+      },
+      {
+        "segment": "Pharmaceuticals",
+        "description": "Pharmaceutical companies requiring temperature-controlled storage and transportation services"
+      },
+      {
+        "segment": "Food and Beverage",
+        "description": "Food and beverage companies needing logistics and transportation services for perishable goods"
+      },
+      {
+        "segment": "Automotive",
+        "description": "Automotive companies requiring logistics and transportation services for parts and vehicles"
+      }
+    ],
+    "technologies": [
+      "ISO 9001:2015",
+      "CO₂-ManagementScope 1, 2 und 3",
+      "Google Maps",
+      "Hotjar",
+      "Youtube"
+    ],
+    "certifications": [
+      "ISO 9001:2015",
+      "Silver Certificate",
+      "Swiss Climate Silber Label"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Logistics",
+      "Transportation",
+      "Supply Chain Management",
+      "Air freight",
+      "Ocean freight",
+      "Road transport",
+      "Customs services",
+      "Sustainability",
+      "CO₂-Management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Swiss Climate",
+        "context": "partner"
+      },
+      {
+        "name": "WeServe AG",
+        "context": "IT-Serverprovider"
+      },
+      {
+        "name": "Lamprecht Transport-Gruppe",
+        "context": "group_member"
+      },
+      {
+        "name": "FIATA",
+        "context": "member"
+      },
+      {
+        "name": "SPEDLOGSWISS",
+        "context": "member"
+      },
+      {
+        "name": "IATA",
+        "context": "member"
+      },
+      {
+        "name": "MPL Marco Polo Line",
+        "context": "member"
+      }
+    ],
+    "confidence": 0.95
+  },
+  "pages_scraped": 18,
+  "content_chars": 12006
+}

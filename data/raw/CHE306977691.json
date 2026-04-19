@@ -1,0 +1,72 @@
+{
+  "uid": "CHE-306.977.691",
+  "website": "https://www.db6.ch",
+  "company": {
+    "uid": "CHE-306.977.691",
+    "name": "DB6 Immobilien AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Hintere Bahnhofstrasse 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Überbauung von Grundstücken sowie die Finanzierung, den Erwerb, die Verwaltung, den Verkauf und die Pflege von Immobilien. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.db6.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Aston Martin DB6 Rental",
+        "description": "Rent an Aston Martin DB6 for special events or photo shoots",
+        "category": "service"
+      },
+      {
+        "name": "Event Services",
+        "description": "Provide luxury transportation for events such as weddings or prestige events",
+        "category": "service"
+      },
+      {
+        "name": "Content Creation",
+        "description": "Create unique and memorable content for clients",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Luxury Event Planners",
+        "description": "High-end event planners looking for unique transportation options"
+      },
+      {
+        "segment": "Photographers",
+        "description": "Professional photographers seeking luxury vehicles for photo shoots"
+      },
+      {
+        "segment": "High-Net-Worth Individuals",
+        "description": "Wealthy individuals looking to rent luxury vehicles for special occasions"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Luxury Car Rental",
+      "Aston Martin DB6",
+      "Event Services",
+      "Content Creation",
+      "High-End Events",
+      "Photography"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Aston Martin",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 1085
+}

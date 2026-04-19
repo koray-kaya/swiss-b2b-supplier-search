@@ -1,0 +1,169 @@
+{
+  "uid": "CHE-101.319.605",
+  "website": "https://www.hofmann-malerei.ch/",
+  "company": {
+    "uid": "CHE-101.319.605",
+    "name": "Hofmann Malerei AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Mövenstrasse 12",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Malergeschäftes sowie alle übrigen Arbeiten, die mit dem Geschäftsbereich in Zusammenhang stehen. Die Gesellschaft kann sich bei anderen Unternehmungen beteiligen, andere Unternehmungen erwerben, errichten oder pachten.",
+    "capital": 300000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hofmann-malerei.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Malerarbeiten",
+        "description": "Klassische Malerarbeiten wie das Streichen von Räumen",
+        "category": "product"
+      },
+      {
+        "name": "Fassadenrenovation",
+        "description": "Renovation von Fassaden",
+        "category": "product"
+      },
+      {
+        "name": "Tapezieren",
+        "description": "Anbringung von Tapeten",
+        "category": "product"
+      },
+      {
+        "name": "Spritzarbeiten",
+        "description": "Spritzlackierung von Oberflächen",
+        "category": "product"
+      },
+      {
+        "name": "Lasurarbeiten",
+        "description": "Schutz von Oberflächen mit Lasuren",
+        "category": "product"
+      },
+      {
+        "name": "Graffiti- und Betonschutz",
+        "description": "Schutz von Oberflächen vor Graffiti und Beton",
+        "category": "product"
+      },
+      {
+        "name": "Schimmelbehandlung",
+        "description": "Behandlung von Schimmel",
+        "category": "product"
+      },
+      {
+        "name": "Fassadenanstriche und -sanierung",
+        "description": "Anstrich und Sanierung von Fassaden",
+        "category": "product"
+      },
+      {
+        "name": "Lackierarbeiten",
+        "description": "Lackierung von Oberflächen",
+        "category": "product"
+      },
+      {
+        "name": "Imitationen",
+        "description": "Erstellung von Imitationen",
+        "category": "product"
+      },
+      {
+        "name": "Maserierarbeiten",
+        "description": "Erstellung von Maserierarbeiten",
+        "category": "product"
+      },
+      {
+        "name": "Betonkosmetik und -imitation",
+        "description": "Kosmetische Behandlung und Imitation von Beton",
+        "category": "product"
+      },
+      {
+        "name": "Spachteltechniken",
+        "description": "Anwendung von Spachteltechniken",
+        "category": "product"
+      },
+      {
+        "name": "Fugenlose Beschichtungen",
+        "description": "Anbringung von fugenlosen Beschichtungen",
+        "category": "product"
+      },
+      {
+        "name": "Schriften und Signaletik",
+        "description": "Erstellung von Schriften und Signaletik",
+        "category": "product"
+      },
+      {
+        "name": "Illusionsmalerei",
+        "description": "Erstellung von Illusionsmalereien",
+        "category": "product"
+      },
+      {
+        "name": "Denkmalpflege",
+        "description": "Erhaltung von historisch wertvollen Gebäuden",
+        "category": "service"
+      },
+      {
+        "name": "Farbberatung",
+        "description": "Beratung zu Farben und Farbkombinationen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Eigentümer von Wohnhäusern und Wohnungen"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Inhaber von Gewerbeimmobilien"
+      },
+      {
+        "segment": "Denkmalpflege",
+        "description": "Eigentümer von historisch wertvollen Gebäuden"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Personen, die ein Gebäude errichten oder renovieren"
+      },
+      {
+        "segment": "Architekten",
+        "description": "Planer und Entwerfer von Gebäuden"
+      }
+    ],
+    "technologies": [
+      "Spritzlackierung",
+      "Laserbeschriftung",
+      "Spachteltechniken"
+    ],
+    "certifications": [
+      "KMU-Clima",
+      "VUM",
+      "ProRenova"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Malerei",
+      "Denkmalpflege",
+      "Farbberatung",
+      "Fassadenrenovation",
+      "Spritzarbeiten",
+      "Lasurarbeiten",
+      "Schimmelbehandlung",
+      "Illusionsmalerei"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Akris",
+        "context": "Kunde"
+      },
+      {
+        "name": "Vitra",
+        "context": "Lieferant"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 12010
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "CHE-292.803.870",
+  "website": "https://hipercom.ch",
+  "company": {
+    "uid": "CHE-292.803.870",
+    "name": "Hipercom Digital Solutions GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Teufener Strasse 36",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von digitalen Dienstleistungen und die Erstellung von digitalen Analysen für Kunden. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 30000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://hipercom.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Quality Monitoring",
+        "description": "Transparent evaluation of customer communication",
+        "category": "service"
+      },
+      {
+        "name": "Call Recording",
+        "description": "Call recording solutions without IT infrastructure changes",
+        "category": "product"
+      },
+      {
+        "name": "Mood Analytics",
+        "description": "Analysis of customer sentiment through voice and communication",
+        "category": "service"
+      },
+      {
+        "name": "E-Mail und Chat Bewertungen",
+        "description": "Evaluation of email and chat communication with customers",
+        "category": "service"
+      },
+      {
+        "name": "Performance",
+        "description": "Development information for employees and management",
+        "category": "service"
+      },
+      {
+        "name": "Training und Seminare",
+        "description": "Training and seminars for employee development",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Customer service organizations",
+        "description": "Companies with customer-facing operations"
+      },
+      {
+        "segment": "Call centers",
+        "description": "Inbound and outbound call centers"
+      },
+      {
+        "segment": "Sales teams",
+        "description": "Sales organizations with customer interaction"
+      }
+    ],
+    "technologies": [
+      "Contact Monitoring System (CMS)",
+      "Software-supported mood analysis",
+      "IT infrastructure for email and chat communication"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Customer communication",
+      "Quality monitoring",
+      "Call recording",
+      "Mood analytics",
+      "Performance development",
+      "Training and seminars"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 26,
+  "content_chars": 12081
+}

@@ -1,0 +1,130 @@
+{
+  "uid": "CHE-492.641.999",
+  "website": "https://www.iofx.ch",
+  "company": {
+    "uid": "CHE-492.641.999",
+    "name": "I/O FX GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Sonnengartenstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Medienproduktion aller Art, insbesondere 3D, Compositing, Schnitt, Video, Foto, Audio. Die Gesellschaft kann Zweigniederlassungen im In- und Ausland errichten, Liegenschaften erwerben, verwalten und veräussern und sich an anderen Unternehmungen beteiligen, gleichartige oder verwandte Unternehmungen erwerben oder errichten, Lizenzen und Patente erwerben, verwalten und veräussern, Vertretungen übernehmen, Finanzierungen für eigene oder fremde Rechnung vornehmen, Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen und Verträge abschliessen, welche geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.iofx.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "CGI Commercials",
+        "description": "Individually designed commercials for TV, broadcast, and social media",
+        "category": "product"
+      },
+      {
+        "name": "Produktfilme",
+        "description": "Product films for various media platforms",
+        "category": "product"
+      },
+      {
+        "name": "Unternehmensfilme",
+        "description": "Corporate films for companies",
+        "category": "product"
+      },
+      {
+        "name": "Visualisierungen",
+        "description": "Visualizations for various media platforms",
+        "category": "product"
+      },
+      {
+        "name": "Interaktive VR-Präsentationen",
+        "description": "Interactive VR presentations for events and exhibitions",
+        "category": "product"
+      },
+      {
+        "name": "Digitale Erlebnisräume",
+        "description": "Digital experience spaces for events and exhibitions",
+        "category": "product"
+      },
+      {
+        "name": "3D Artist Modelling",
+        "description": "3D modeling services for various projects",
+        "category": "service"
+      },
+      {
+        "name": "Animation",
+        "description": "Animation services for various projects",
+        "category": "service"
+      },
+      {
+        "name": "Rendering",
+        "description": "Rendering services for 3D models and animations",
+        "category": "service"
+      },
+      {
+        "name": "Compositing",
+        "description": "Compositing services for video and film productions",
+        "category": "service"
+      },
+      {
+        "name": "Technical Advisory",
+        "description": "Technical consulting services for video and film productions",
+        "category": "service"
+      },
+      {
+        "name": "Postproduktion",
+        "description": "Post-production services for video and film productions",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Advertising agencies",
+        "description": "Companies that produce commercials and advertisements"
+      },
+      {
+        "segment": "Film and television production companies",
+        "description": "Companies that produce films and television shows"
+      },
+      {
+        "segment": "Event and exhibition organizers",
+        "description": "Companies that organize events and exhibitions"
+      },
+      {
+        "segment": "Corporate companies",
+        "description": "Companies that need corporate films and visualizations"
+      }
+    ],
+    "technologies": [
+      "CGI",
+      "3D modeling",
+      "Animation",
+      "Rendering",
+      "Compositing",
+      "VR technology",
+      "Digital experience spaces"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "CGI",
+      "3D modeling",
+      "Animation",
+      "Rendering",
+      "Compositing",
+      "VR technology",
+      "Digital experience spaces",
+      "Film production",
+      "Video production",
+      "Post-production",
+      "Corporate films",
+      "Event and exhibition organization"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 2286
+}

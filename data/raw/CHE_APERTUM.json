@@ -1,0 +1,107 @@
+{
+  "uid": "CHE-_AP.ERT.UM",
+  "website": "https://apertum.ch",
+  "company": {
+    "uid": "CHE-_AP.ERT.UM",
+    "name": "real estate brokerage St. Gallen Immobilienvermittlung",
+    "website_url": "https://apertum.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Immobilienkauf",
+        "description": "Service for buying properties in Ostschweiz",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverkauf",
+        "description": "Service for selling properties in Ostschweiz",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienvermittlung",
+        "description": "Real estate brokerage service in Ostschweiz",
+        "category": "service"
+      },
+      {
+        "name": "Netzwerk",
+        "description": "Network for finding and selling properties in Ostschweiz",
+        "category": "product"
+      },
+      {
+        "name": "Marktpreise",
+        "description": "Market price information for properties in Ostschweiz",
+        "category": "service"
+      },
+      {
+        "name": "Koordination",
+        "description": "Coordination service for property buying and selling",
+        "category": "service"
+      },
+      {
+        "name": "Besichtigung",
+        "description": "Property viewing service",
+        "category": "service"
+      },
+      {
+        "name": "Abwicklung",
+        "description": "Property transaction handling service",
+        "category": "service"
+      },
+      {
+        "name": "Hilfe bei Finanzierung",
+        "description": "Financial assistance service for property buying",
+        "category": "service"
+      },
+      {
+        "name": "Grundstückgewinnsteuer",
+        "description": "Land gain tax service",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "People looking to buy or sell properties in Ostschweiz"
+      },
+      {
+        "segment": "Property owners",
+        "description": "Individuals and companies owning properties in Ostschweiz"
+      },
+      {
+        "segment": "Real estate investors",
+        "description": "Investors looking to buy or sell properties in Ostschweiz"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Ostschweiz",
+      "Kauf",
+      "Verkauf",
+      "Vermittlung",
+      "Netzwerk",
+      "Marktpreise",
+      "Koordination",
+      "Besichtigung",
+      "Abwicklung",
+      "Finanzierung",
+      "Grundstückgewinnsteuer"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Apertum GmbH",
+        "context": "group_member"
+      },
+      {
+        "name": "GMTC Treuhand & Consulting AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 6401
+}

@@ -1,0 +1,174 @@
+{
+  "uid": "CHE-212.741.713",
+  "website": "https://www.extravirgin.ch",
+  "company": {
+    "uid": "CHE-212.741.713",
+    "name": "extra virgin gmbh",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Neugasse 12",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Werbe- und Marketingdienstleistungen sowie die Entwicklung, den Betrieb und die Vermarktung von Software- und Webapplikationen. Die Gesellschaft kann alle Geschäfte besorgen, die mit diesem Zweck direkt oder indirekt zusammenhängen. Die Gesellschaft kann Rechte und Patente aller Art erwerben, die von ihr geschaffene oder unterhaltene Infrastruktur Dritten zur Verfügung stellen, Veranstaltungen jeder Art, welche mit ihrem Zweck im Zusammenhang stehen, fördern unterstützen oder selber durchführen, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für verbundene Gesellschaften und Dritte abgeben.",
+    "capital": 45000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.extravirgin.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Corporate Website Development",
+        "description": "Comprehensive and first-class quality care for corporate websites",
+        "category": "service"
+      },
+      {
+        "name": "E-Commerce Solutions",
+        "description": "Development of e-commerce marketplaces with ongoing maintenance and development",
+        "category": "service"
+      },
+      {
+        "name": "Mobile Application Development",
+        "description": "Development of mobile applications for sales support with dynamic prices and live stock",
+        "category": "service"
+      },
+      {
+        "name": "AI Consulting",
+        "description": "Identification of challenges and development of tailored AI solutions to increase efficiency and performance",
+        "category": "service"
+      },
+      {
+        "name": "Quality Control",
+        "description": "Ensuring products or services meet quality standards through testing and audits",
+        "category": "service"
+      },
+      {
+        "name": "Backend Development",
+        "description": "Server-side development for web and application development",
+        "category": "service"
+      },
+      {
+        "name": "Fullstack Development",
+        "description": "Development of end-to-end web applications and systems",
+        "category": "service"
+      },
+      {
+        "name": "Solution Architecture",
+        "description": "Designing software architecture and overseeing technology solution implementation",
+        "category": "service"
+      },
+      {
+        "name": "PIM Solution",
+        "description": "Consolidation of product data in an organized way and adaptation to various platforms",
+        "category": "service"
+      },
+      {
+        "name": "Cloud-Based Applications",
+        "description": "Development of cloud-based applications with seamless API integrations",
+        "category": "service"
+      },
+      {
+        "name": "Digital Brand Configurator",
+        "description": "Development of digital brand configurators for employees",
+        "category": "service"
+      },
+      {
+        "name": "Headless CMS",
+        "description": "Development of headless content management systems",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "E-Commerce Owners",
+        "description": "Operators of online stores and e-commerce marketplaces"
+      },
+      {
+        "segment": "Corporate Businesses",
+        "description": "Large and small corporations requiring website development and maintenance"
+      },
+      {
+        "segment": "Manufacturers",
+        "description": "Producers of goods requiring e-commerce and website solutions"
+      },
+      {
+        "segment": "Service Providers",
+        "description": "Businesses offering services and requiring website development and maintenance"
+      },
+      {
+        "segment": "Healthcare Providers",
+        "description": "Hospitals and healthcare organizations requiring website development and maintenance"
+      }
+    ],
+    "technologies": [
+      "Headless Technology",
+      "Strapi CMS",
+      "WordPress",
+      "Shopify",
+      "PHP",
+      "NodeJS",
+      "Laravel",
+      "Angular",
+      "Google Cloud Platform",
+      "Amazon Web Services (AWS)",
+      "Jasper AI",
+      "Golang"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "E-Commerce Solutions",
+      "Corporate Website Development",
+      "Mobile Application Development",
+      "AI Consulting",
+      "Quality Control",
+      "Backend Development",
+      "Fullstack Development",
+      "Solution Architecture",
+      "PIM Solution",
+      "Cloud-Based Applications"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Wirz Group",
+        "context": "partner"
+      },
+      {
+        "name": "Repus 62",
+        "context": "customer"
+      },
+      {
+        "name": "Tellco Bank AG",
+        "context": "customer"
+      },
+      {
+        "name": "Honestum",
+        "context": "customer"
+      },
+      {
+        "name": "Saropack AG",
+        "context": "customer"
+      },
+      {
+        "name": "SPC Electronics",
+        "context": "customer"
+      },
+      {
+        "name": "ae Vision",
+        "context": "customer"
+      },
+      {
+        "name": "Arana Care",
+        "context": "customer"
+      },
+      {
+        "name": "proPlacement AG",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 40,
+  "content_chars": 12064
+}

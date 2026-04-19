@@ -1,0 +1,87 @@
+{
+  "uid": "CHE-210.832.339",
+  "website": "https://bieligmbh.ch/",
+  "company": {
+    "uid": "CHE-210.832.339",
+    "name": "Ingenieurbüro Bieli GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Konkordiastrasse 23",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen im Ingenieurwesen, insbesondere im Verkehrsingenieurwesen sowie im Softwarebereich. Kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen, Grundstücke, Urheberrechte, Patente und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://bieligmbh.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Verkehrstechnik",
+        "description": "Planung und Realisierung von intelligenter Verkehrstechnik wie Lichtsignalanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Verkehrsplanung",
+        "description": "Erstellung von funktionale Strassenraumgestaltungen, intermodale Verkehrskonzepte und verkehrliche Gutachten",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Beratung öffentlicher und privater Institutionen in verkehrlichen Fragen",
+        "category": "service"
+      },
+      {
+        "name": "Simulation",
+        "description": "Simulation von Verkehrsszenarien mit Tools wie VISSIM und ptv",
+        "category": "service"
+      },
+      {
+        "name": "Koordination",
+        "description": "Koordination von Verkehrsprojekten mit Tools wie Transyt und trl",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Behörden",
+        "description": "Öffentliche Institutionen"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Private Institutionen und Unternehmen im Bauwesen"
+      },
+      {
+        "segment": "Öffentliche Institutionen",
+        "description": "Institutionen des öffentlichen Sektors"
+      }
+    ],
+    "technologies": [
+      "VISSIM",
+      "ptv",
+      "Transyt",
+      "trl"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Verkehrstechnik",
+      "Verkehrsplanung",
+      "Lichtsignalanlagen",
+      "Strassenraumgestaltung",
+      "Intermodale Verkehrskonzepte",
+      "Verkehrliche Gutachten"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Modo GmbH",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 2567
+}

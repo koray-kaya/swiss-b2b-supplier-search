@@ -1,0 +1,87 @@
+{
+  "uid": "CHE-302.874.253",
+  "website": "https://delegibus.com",
+  "company": {
+    "uid": "CHE-302.874.253",
+    "name": "De Legibus Limited",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Multergasse 2a",
+    "address_city": "St. Gallen",
+    "address_zip": "9004",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist das Management und die Finanzierung von Rechtsstreitigkeiten Dritter im In- und Ausland. Die Gesellschaft kann ferner alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten und sich im In- und Ausland an anderen Unternehmen beteiligen, solche erwerben oder mit solchen fusionieren. Sie kann Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann im In- und Ausland Immobilien und Lizenzen erwerben, belasten, verwalten oder veräussern sowie in irgendeiner Form Patente, Marken, Designrechte, Urheberrechte sowie andere gewerbliche Schutzrechte erwerben, verwerten oder veräussern.[Anpassung aufgrund geänderter Eintragungsvorschriften]",
+    "capital": 500000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://delegibus.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Legal Research",
+        "description": "Provides in-depth analysis of legal topics",
+        "category": "service"
+      },
+      {
+        "name": "Historisch-synoptische Editionen",
+        "description": "Publishes comprehensive editions of historical laws and regulations",
+        "category": "product"
+      },
+      {
+        "name": "Urheberrechtsgesetz Kommentar",
+        "description": "Offers commentary on copyright law",
+        "category": "product"
+      },
+      {
+        "name": "Arbeitsrecht Kommentar",
+        "description": "Provides commentary on labor law",
+        "category": "product"
+      },
+      {
+        "name": "Rechtsberatung",
+        "description": "Offers legal consulting services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Law firms",
+        "description": "Provides legal research and consulting services to law firms"
+      },
+      {
+        "segment": "Academic institutions",
+        "description": "Offers historical editions of laws and regulations to academic institutions"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Provides legal consulting services to businesses"
+      }
+    ],
+    "technologies": [
+      "Datenbankherstellerrecht",
+      "Urheberrecht",
+      "Arbeitsrecht",
+      "Rechtsberatungsgesetz"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Recht",
+      "Urheberrecht",
+      "Arbeitsrecht",
+      "Rechtsberatung",
+      "Datenbankherstellerrecht",
+      "Historisch-synoptische Editionen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "lexetius.com",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 12077
+}

@@ -1,0 +1,91 @@
+{
+  "uid": "CHE-395.980.687",
+  "website": "https://www.inmind-consulting.ch/",
+  "company": {
+    "uid": "CHE-395.980.687",
+    "name": "INMIND Consulting GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Pestalozzistrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Unternehmensberatung; dazu gehört insbesondere die Analyse und Optimierung von Geschäftsprozessen, um Effizienz und Produktivität zu steigern, sowie die strategische Beratung, um Wachstumspotenziale zu identifizieren und Wettbewerbsvorteile zu erlangen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.inmind-consulting.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Marketing-Transformation mit KI",
+        "description": "Marketing strategisch neu ausrichten und KI wirksam in Strukturen, Prozesse und Entscheidungen integrieren",
+        "category": "service"
+      },
+      {
+        "name": "Wachstums- & Positionierungsarchitektur",
+        "description": "Unternehmen ihre Marktrolle schärfen und ihr Potenzial systematisch heben",
+        "category": "service"
+      },
+      {
+        "name": "Marktpotenzial- und Kaufentscheidungsanalyse",
+        "description": "Unternehmen verstehen, wo relevante Marktchancen liegen und welche Faktoren Nachfrage und Kaufentscheidungen tatsächlich treiben",
+        "category": "service"
+      },
+      {
+        "name": "Strategic Review Sessions",
+        "description": "Verwaltungsräte, CEOs und Geschäftsleitungen strategische Vorhaben, Marktveränderungen und Wachstumsfragen auf Führungsniveau spiegeln",
+        "category": "service"
+      },
+      {
+        "name": "Strategisches Sparring & Positionierung",
+        "description": "CEOs, Geschäftsleitungen und Führungsteams vor strategischen Weichenstellungen Klarheit schaffen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "CEOs",
+        "description": "Unterstützung bei strategischen Entscheidungen"
+      },
+      {
+        "segment": "Geschäftsleitungen",
+        "description": "Unterstützung bei strategischen Entscheidungen"
+      },
+      {
+        "segment": "Verwaltungsräte",
+        "description": "Unterstützung bei strategischen Entscheidungen"
+      },
+      {
+        "segment": "Führungsteams",
+        "description": "Unterstützung bei strategischen Entscheidungen"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Unterstützung bei Marketing, Strategie und Wachstum"
+      }
+    ],
+    "technologies": [
+      "KI",
+      "Automatisierung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Marketing",
+      "Strategie",
+      "Innovation",
+      "Business Development",
+      "Sales",
+      "Markendesign",
+      "Wachstum",
+      "Differenzierung",
+      "Wertschöpfung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 4140
+}

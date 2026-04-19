@@ -1,0 +1,77 @@
+{
+  "uid": "CHE-479.087.664",
+  "website": "https://www.bonifaz.ch/",
+  "company": {
+    "uid": "CHE-479.087.664",
+    "name": "BONIFAZ GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Oberer Graben 46",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Entwicklung, Herstellung, Handel mit und Vermarktung von landwirtschaftlichen Erzeugnissen, Lebens- und Genussmitteln und Getränken sowie Anbieten von Dienstleistungen in den Bereichen Beratung und Consulting von Unternehmen, Organisationen, Institutionen etc. und im Interimsmanagement. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bonifaz.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "BONIFAZ Dry Gin 20cl",
+        "description": "A handcrafted dry gin with a balanced recipe of botanicals",
+        "category": "product"
+      },
+      {
+        "name": "BONIFAZ Dry Gin 50cl",
+        "description": "A 50cl bottle of handcrafted BONIFAZ DRY GIN",
+        "category": "product"
+      },
+      {
+        "name": "GIN-Stängeli",
+        "description": "Edle Gin-Stängeli with a delicate chocolate coating",
+        "category": "product"
+      },
+      {
+        "name": "Geschenkspaket",
+        "description": "A gift package containing a bottle of BONIFAZ DRY GIN and a pack of GIN-Stengeli",
+        "category": "product"
+      },
+      {
+        "name": "Cocktail recipes",
+        "description": "Exclusive recipes for cocktails using BONIFAZ Dry Gin",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Restaurants and bars",
+        "description": "Establishments serving high-end drinks and looking for unique gin offerings"
+      },
+      {
+        "segment": "Individual customers",
+        "description": "People looking for premium gin products and exclusive cocktail recipes"
+      }
+    ],
+    "technologies": [
+      "Distillation",
+      "Handcrafting"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Gin",
+      "Dry Gin",
+      "Handcrafted",
+      "Botanicals",
+      "Cocktail recipes",
+      "Premium quality",
+      "Swiss made"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 24,
+  "content_chars": 12144
+}

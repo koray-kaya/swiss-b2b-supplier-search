@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-102.036.742",
+  "website": "https://www.pfister-baubuero.ch/",
+  "company": {
+    "uid": "CHE-102.036.742",
+    "name": "Max Pfister Baubüro AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Burgstrasse 108",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Erwerb, die Überbauung, die Verwaltung und die Veräusserung von Liegenschaften sowie die Führung eines Baugeschäftes. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften errichten und sich an anderen Unternehmen beteiligen, wobei diese Unternehmen in der Regel den gleichen Zweck verfolgen müssen. Weiter kann sie alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche nach Ansicht des Verwaltungsrates mit dem Zweck der Gesellschaft direkt oder indirekt im Zusammenhang stehen. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 4000000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.pfister-baubuero.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Mietwohnungen",
+        "description": "Rental apartments in various locations",
+        "category": "product"
+      },
+      {
+        "name": "Hauswartservice",
+        "description": "Building maintenance and repair services",
+        "category": "service"
+      },
+      {
+        "name": "Neubau- und Sanierungsprojekte",
+        "description": "New construction and renovation projects",
+        "category": "product"
+      },
+      {
+        "name": "Warteliste",
+        "description": "Waiting list for rental apartments",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Real estate management services",
+        "category": "service"
+      },
+      {
+        "name": "Innensanierung",
+        "description": "Interior renovation services",
+        "category": "service"
+      },
+      {
+        "name": "Energetische Sanierung",
+        "description": "Energy-efficient renovation services",
+        "category": "service"
+      },
+      {
+        "name": "Photovoltaik-Anlagen",
+        "description": "Solar panel installation services",
+        "category": "product"
+      },
+      {
+        "name": "Wärmepumpen-Heizung",
+        "description": "Heat pump heating systems",
+        "category": "product"
+      },
+      {
+        "name": "Eigenverbrauchsgemeinschaft",
+        "description": "Community-based energy consumption services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "Renters and buyers of apartments and houses"
+      },
+      {
+        "segment": "Families",
+        "description": "Families with children looking for apartments and houses"
+      },
+      {
+        "segment": "Seniors",
+        "description": "Senior citizens looking for age-friendly apartments and services"
+      },
+      {
+        "segment": "Young professionals",
+        "description": "Young professionals looking for apartments and services in urban areas"
+      }
+    ],
+    "technologies": [
+      "Photovoltaik-Anlagen",
+      "Wärmepumpen-Heizung",
+      "Minergie Standard",
+      "Erdwärme"
+    ],
+    "certifications": [
+      "Minergie Standard"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Mietwohnungen",
+      "Immobilien",
+      "Sanierung",
+      "Energetische Sanierung",
+      "Photovoltaik",
+      "Wärmepumpen-Heizung",
+      "Minergie Standard",
+      "Eigenverbrauchsgemeinschaft"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Pfister + Pfister Dipl. ETH",
+        "context": "partner"
+      },
+      {
+        "name": "Nicola Pfister",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12110
+}

@@ -1,0 +1,159 @@
+{
+  "uid": "CHE-333.460.261",
+  "website": "https://www.inomed.com/",
+  "company": {
+    "uid": "CHE-333.460.261",
+    "name": "inomed Medizintechnik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rosenbergstrasse 42",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Entwicklung, die Produktion, den Vertrieb sowie die Installation medizintechnischer Systeme für alle chirurgischen Bereiche zum Schutz und zur Therapie neurologischer Funktionen, erbringt Service- und andere Dienstleistungen, beteiligt sich an Forschungsprojekten und bietet Lehrgänge und Workshops an. Die Gesellschaft kann alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen sowie Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann im In- und Ausland Grundeigentum, Urheberrechte, Patente erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.inomed.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "ISIS IOM System",
+        "description": "Intraoperative neuromonitoring system for neurosurgery and other applications",
+        "category": "product"
+      },
+      {
+        "name": "SUSy Stereotactic Ultralight System",
+        "description": "Stereotactic system for neurosurgery with high stability and precision",
+        "category": "product"
+      },
+      {
+        "name": "VIVA RF System",
+        "description": "Radiofrequency ablation system for uterine fibroids and other applications",
+        "category": "product"
+      },
+      {
+        "name": "FLUOBEAM LX Integrated Solution",
+        "description": "Fluorescence imaging system for surgical applications",
+        "category": "product"
+      },
+      {
+        "name": "C2 Xplore",
+        "description": "Neuromonitoring technology for thyroid and ENT surgery",
+        "category": "product"
+      },
+      {
+        "name": "ISIS MER System",
+        "description": "System for microelectrode recording and test stimulation in functional neurosurgery",
+        "category": "product"
+      },
+      {
+        "name": "NeuroExplorer 8.1",
+        "description": "Software for intraoperative neuromonitoring with advanced features and user-friendly interface",
+        "category": "product"
+      },
+      {
+        "name": "Inomed Planning System",
+        "description": "System for planning and navigation in neurosurgery and other applications",
+        "category": "product"
+      },
+      {
+        "name": "IONM-Zubehör",
+        "description": "Accessories for intraoperative neuromonitoring, including electrodes and cables",
+        "category": "product"
+      },
+      {
+        "name": "Schmerztherapie-Zubehör",
+        "description": "Accessories for pain therapy, including RF generators and cryoablation systems",
+        "category": "product"
+      },
+      {
+        "name": "Stereotaxie-Zubehör",
+        "description": "Accessories for stereotaxy, including frames and instruments",
+        "category": "product"
+      },
+      {
+        "name": "Intraoperative Neuromonitoring",
+        "description": "Service for monitoring neural activity during surgery",
+        "category": "service"
+      },
+      {
+        "name": "Customized Solutions",
+        "description": "Service for developing tailored solutions for patient safety and surgical success",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Hospitals",
+        "description": "Medical institutions requiring advanced surgical equipment and services"
+      },
+      {
+        "segment": "Clinics",
+        "description": "Private or public healthcare facilities needing specialized medical technology"
+      },
+      {
+        "segment": "Research Institutions",
+        "description": "Organizations involved in medical research and development"
+      },
+      {
+        "segment": "Neurosurgeons",
+        "description": "Medical professionals specializing in brain and nervous system surgery"
+      },
+      {
+        "segment": "ENT Surgeons",
+        "description": "Medical professionals specializing in ear, nose, and throat surgery"
+      },
+      {
+        "segment": "Pain Management Specialists",
+        "description": "Medical professionals treating chronic pain conditions"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "Radiofrequency ablation",
+      "Cryoablation",
+      "Fluorescence imaging",
+      "Stereotaxy",
+      "Intraoperative neuromonitoring",
+      "Microelectrode recording",
+      "Test stimulation"
+    ],
+    "certifications": [
+      "ISO 13485",
+      "CE marking",
+      "FDA clearance"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Neurosurgery",
+      "Stereotaxy",
+      "Intraoperative neuromonitoring",
+      "Radiofrequency ablation",
+      "Cryoablation",
+      "Fluorescence imaging",
+      "Pain management",
+      "ENT surgery",
+      "Customized solutions"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Vodafone",
+        "context": "partner"
+      },
+      {
+        "name": "University of Leipzig",
+        "context": "partner"
+      },
+      {
+        "name": "Charité Berlin",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12035
+}

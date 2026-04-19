@@ -1,0 +1,107 @@
+{
+  "uid": "CHE-110.029.394",
+  "website": "https://herzig-controlling.ch",
+  "company": {
+    "uid": "CHE-110.029.394",
+    "name": "Herzig Controlling GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Heusserstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Ausführung von sämtlichen elektrischen Kontrollfunktionen, elektrischen Installationen, Handel mit Waren aller Art, insbesondere der Elektro Branche. Die Gesellschaft kann sich an Geschäften und Unternehmungen im In- und Ausland beteiligen sowie Liegenschaften und Gebäude an- und verkaufen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://herzig-controlling.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Elektroinstallationskontrolle",
+        "description": "Inspection and measurement of electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Periodische Elektrokontrolle",
+        "description": "Regular electrical control and safety certification",
+        "category": "service"
+      },
+      {
+        "name": "Sicherheitsnachweis",
+        "description": "Safety certification for electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Energieberatung",
+        "description": "Energy consulting for efficient electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Abnahmekontrollen",
+        "description": "Acceptance control for electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Schlusskontrollen",
+        "description": "Final control for electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Photovoltaik-Anlagen Abnahmekontrollen",
+        "description": "Acceptance control for photovoltaic systems",
+        "category": "service"
+      },
+      {
+        "name": "Mängelbericht",
+        "description": "Defect report for electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Bootskontrollen",
+        "description": "Control and inspection of boats",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatpersonen",
+        "description": "Private individuals"
+      },
+      {
+        "segment": "Elektroinstallateure",
+        "description": "Electrical installers"
+      },
+      {
+        "segment": "Gewerbe",
+        "description": "Commercial businesses"
+      },
+      {
+        "segment": "Landwirtschaft",
+        "description": "Agricultural businesses"
+      }
+    ],
+    "technologies": [
+      "Elektroinstallation",
+      "Photovoltaik-Anlagen",
+      "Bootskontrollen"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Elektroinstallationskontrolle",
+      "Elektrokontrolle",
+      "Sicherheitsnachweis",
+      "Energieberatung",
+      "Abnahmekontrollen",
+      "Schlusskontrollen",
+      "Photovoltaik-Anlagen",
+      "Bootskontrollen"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 4451
+}

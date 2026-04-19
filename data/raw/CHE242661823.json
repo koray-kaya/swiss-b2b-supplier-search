@@ -1,0 +1,132 @@
+{
+  "uid": "CHE-242.661.823",
+  "website": "https://art-of-cake-factory.ch/",
+  "company": {
+    "uid": "CHE-242.661.823",
+    "name": "Art of Cake Factory GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Metzgergasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Ausführen von Dienstleistungen wie Erstellen von Gebäck wie Torten und Patisserie. Ebenfalls führt sie einen Restaurationsbetrieb. Sie handelt mit Waren aller Art. Die Gesellschaft kann auf alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit in Zusammenhang stehen. Ferner kann sie Zweigniederlassungen im In- und Ausland errichten, und sich an anderen Unternehmungen beteiligen oder sich mit diesen zusammenschliessen. Sie ist auch befugt, im Rahmen des Gesellschaftszwecks Liegenschaften im In- und Ausland zu erwerben, zu verwalten, zu veräussern, zu mieten und zu vermieten oder zu pachten und zu verpachten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://art-of-cake-factory.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Backmischungen",
+        "description": "Pre-mixed baking blends for various cakes and pastries",
+        "category": "product"
+      },
+      {
+        "name": "Lebensmittelfarben",
+        "description": "Food coloring for baking and decorating",
+        "category": "product"
+      },
+      {
+        "name": "Aromen / Glasur",
+        "description": "Flavorings and glazes for baking and decorating",
+        "category": "product"
+      },
+      {
+        "name": "Tortenständer",
+        "description": "Cake stands for displaying and serving cakes",
+        "category": "product"
+      },
+      {
+        "name": "Backformen und -Förmchen",
+        "description": "Baking molds and forms for various cakes and pastries",
+        "category": "product"
+      },
+      {
+        "name": "Spritztüllen",
+        "description": "Piping bags and tips for decorating cakes and pastries",
+        "category": "product"
+      },
+      {
+        "name": "Spachtel",
+        "description": "Spreads and spatulas for baking and decorating",
+        "category": "product"
+      },
+      {
+        "name": "Cupcakes-Ständer",
+        "description": "Cupcake stands for displaying and serving cupcakes",
+        "category": "product"
+      },
+      {
+        "name": "Tortenschneider",
+        "description": "Cake cutters and slicers for serving cakes",
+        "category": "product"
+      },
+      {
+        "name": "Workshop",
+        "description": "Customizable baking workshops and classes",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Home bakers",
+        "description": "Individuals who bake for personal consumption or as a hobby"
+      },
+      {
+        "segment": "Professional bakers",
+        "description": "Bakeries, cafes, and restaurants that require baking supplies and ingredients"
+      },
+      {
+        "segment": "Cake decorators",
+        "description": "Individuals and businesses that specialize in cake decorating and design"
+      }
+    ],
+    "technologies": [
+      "Silikon-Backmatten",
+      "Digitaler Lebensmittelthermometer",
+      "Kuchen-Drehteller",
+      "Modellierwerkzeug",
+      "Quetschflasche",
+      "Silikon Torten-Schaber"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Backzutaten",
+      "Backmischungen",
+      "Lebensmittelfarben",
+      "Aromen",
+      "Glasur",
+      "Tortenständer",
+      "Backformen",
+      "Spritztüllen",
+      "Spachtel",
+      "Cupcakes-Ständer",
+      "Tortenschneider",
+      "Workshop"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FunCakes",
+        "context": "supplier"
+      },
+      {
+        "name": "Katy Sue",
+        "context": "supplier"
+      },
+      {
+        "name": "Silikomart",
+        "context": "supplier"
+      },
+      {
+        "name": "Disney",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 23,
+  "content_chars": 11359
+}

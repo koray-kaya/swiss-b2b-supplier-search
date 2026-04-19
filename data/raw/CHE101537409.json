@@ -1,0 +1,152 @@
+{
+  "uid": "CHE-101.537.409",
+  "website": "https://www.a-csg.com",
+  "company": {
+    "uid": "CHE-101.537.409",
+    "name": "ACSG Consulting AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Goldbrunnenstrasse 42",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Beratungsdienstleistungen aller Art im kaufmännischen und technischen Bereich sowie Immobilien zu erwerben, zu verwalten und zu verkaufen, Grundstücke zu überbauen und Immobiliengeschäfte zu finanzieren. Die Gesellschaft kann Liegenschaften erwerben und sich an anderen Unternehmungen beteiligen, gleichartige oder verwandte Unternehmungen erwerben oder errichten sowie alle Geschäfte eingehen und Verträge abschliessen, welche geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Zweigniederlassungen im In- und Ausland errichten. [Eintrag aufgrund geänderter Praxis.]",
+    "capital": 145000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.a-csg.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "ICT Services",
+        "description": "Offering cutting-edge ICT services to transform organizations",
+        "category": "service"
+      },
+      {
+        "name": "Solutions",
+        "description": "Providing total solutions from needs assessment to system integration and employee training",
+        "category": "service"
+      },
+      {
+        "name": "Supply",
+        "description": "Providing high-quality products through business partnerships",
+        "category": "product"
+      },
+      {
+        "name": "Consulting Services",
+        "description": "Offering strategy management, program management, and business process re-engineering",
+        "category": "service"
+      },
+      {
+        "name": "Outsourcing Services",
+        "description": "Enhancing productivity, quality, and business value through outsourcing",
+        "category": "service"
+      },
+      {
+        "name": "Data Analytics",
+        "description": "Providing data analytics services, including application development and infrastructure security",
+        "category": "service"
+      },
+      {
+        "name": "Application Outsourcing",
+        "description": "Offering business process outsourcing, infrastructure outsourcing, and back-office operations",
+        "category": "service"
+      },
+      {
+        "name": "Telecom Services",
+        "description": "Providing turnkey solutions for fixed and mobile networks",
+        "category": "service"
+      },
+      {
+        "name": "Telecom Equipment",
+        "description": "Supplying high-end generators, solar panels, and telecom equipment",
+        "category": "product"
+      },
+      {
+        "name": "IT Equipments",
+        "description": "Supplying high-end servers, routers, and backup devices",
+        "category": "product"
+      },
+      {
+        "name": "Security Equipment",
+        "description": "Supplying CCTV cameras, access controls, and biometrics",
+        "category": "product"
+      },
+      {
+        "name": "Data Solutions",
+        "description": "Providing data management, data entry, and data migration services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Telecom",
+        "description": "Telecom companies, such as Optus and Jazz"
+      },
+      {
+        "segment": "IT",
+        "description": "IT companies and organizations"
+      },
+      {
+        "segment": "Finance",
+        "description": "Financial institutions, such as banks and insurance companies"
+      },
+      {
+        "segment": "Government",
+        "description": "Government agencies, such as ATO and Home Affairs"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "Teradata",
+      "AWS",
+      "Cognos",
+      "Tableau",
+      "TM1",
+      "ITIL V4"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "ICT services",
+      "consulting",
+      "outsourcing",
+      "telecom services",
+      "data analytics",
+      "application outsourcing",
+      "IT equipment",
+      "security equipment",
+      "data solutions"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Optus",
+        "context": "customer"
+      },
+      {
+        "name": "Jazz",
+        "context": "customer"
+      },
+      {
+        "name": "MTPL Financials Australia",
+        "context": "customer"
+      },
+      {
+        "name": "DHA Teleman",
+        "context": "customer"
+      },
+      {
+        "name": "Impagno",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12032
+}

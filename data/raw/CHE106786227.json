@@ -1,0 +1,126 @@
+{
+  "uid": "CHE-106.786.227",
+  "website": "https://www.bgg-engineering.ch",
+  "company": {
+    "uid": "CHE-106.786.227",
+    "name": "BGG Engineering AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schokoladenweg 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Projektierung von Elektro-, Mess-, Steuerungs-, Regelungseinrichtungen (EMSR) sowie von Prozessautomatisierungs- und Leitsystemen für Abwasserreinigungsanlagen, Kanalisationssystemen, Trinkwasser- und Erdgasversorgungen sowie für die Industrie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bgg-engineering.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "EMSRL Projektierung",
+        "description": "Planung von Elektro-, Mess-, Steuerungs-, Regelungs- und Automatisierungstechnik",
+        "category": "service"
+      },
+      {
+        "name": "Automatisierungs- und Prozessleitsysteme",
+        "description": "Entwicklung und Planung von Automatisierungs- und Prozessleitsystemen",
+        "category": "product"
+      },
+      {
+        "name": "Fernwirktechnik",
+        "description": "Entwicklung und Planung von Fernwirktechnik für kritische Infrastruktur",
+        "category": "product"
+      },
+      {
+        "name": "Photovoltaikanlagen",
+        "description": "Planung und Realisierung von Photovoltaikanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Energieparks",
+        "description": "Planung und Realisierung von Energieparks",
+        "category": "product"
+      },
+      {
+        "name": "Biomasseanlagen",
+        "description": "Planung und Realisierung von Biomasseanlagen",
+        "category": "product"
+      },
+      {
+        "name": "ICT Lösungen",
+        "description": "Konzeptionierung und Einhaltung der IKT Vorgaben für kritische Infrastrukturanlagen",
+        "category": "service"
+      },
+      {
+        "name": "Systemerneuerungen",
+        "description": "Umbau und Sanierung von bestehenden Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Retrofit-Fähigkeit",
+        "description": "Anpassung von Systemen für ältere Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Prozessleit- und Betriebsdatenerfassungssysteme",
+        "description": "Entwicklung und Planung von Prozessleit- und Betriebsdatenerfassungssystemen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Kantone und Gemeinden",
+        "description": "Öffentliche Einrichtungen"
+      },
+      {
+        "segment": "Zweckverbände",
+        "description": "Zusammenschlüsse von Gemeinden oder Kantone"
+      },
+      {
+        "segment": "Wasserversorgungen",
+        "description": "Betreiber von Wasserversorgungsanlagen"
+      },
+      {
+        "segment": "Ingenieurbüros und -unternehmen",
+        "description": "Private Unternehmen im Bereich Ingenieurwesen"
+      },
+      {
+        "segment": "General- und Totalunternehmen",
+        "description": "Private Unternehmen im Bereich Bau und Anlagenbau"
+      },
+      {
+        "segment": "Private",
+        "description": "Private Personen oder Unternehmen"
+      }
+    ],
+    "technologies": [
+      "EMSRL",
+      "Automatisierungs- und Prozessleitsysteme",
+      "Fernwirktechnik",
+      "Photovoltaikanlagen",
+      "Energieparks",
+      "Biomasseanlagen",
+      "ICT",
+      "Prozessleit- und Betriebsdatenerfassungssysteme"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "EMSRL",
+      "Automatisierung",
+      "Prozessleitsysteme",
+      "Fernwirktechnik",
+      "Photovoltaikanlagen",
+      "Energieparks",
+      "Biomasseanlagen",
+      "ICT",
+      "Prozessleit- und Betriebsdatenerfassungssysteme"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 31,
+  "content_chars": 12045
+}

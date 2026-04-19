@@ -1,0 +1,58 @@
+{
+  "uid": "CHE-148.004.020",
+  "website": "https://www.itnoa.ch/",
+  "company": {
+    "uid": "CHE-148.004.020",
+    "name": "ITNOA Pharmaceuticals GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Favrestrasse 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt Entwicklungen, Herstellung und Handel von Medizinprodukten wie auch biologischen, pharmazeutischen und diagnostischen Produkten und Technologien. Dienstleistungen, Beratungen, Handel und Vertrieb im Bereich von pharmazeutischen, biologischen und medizinal Produkten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 21000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.itnoa.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Pharmaceutical Distribution",
+        "description": "Distribution of high-quality pharmaceutical products",
+        "category": "service"
+      },
+      {
+        "name": "Medications",
+        "description": "Supply of top-tier medications",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Healthcare Providers",
+        "description": "Hospitals, clinics, and medical institutions"
+      },
+      {
+        "segment": "Patients",
+        "description": "Individuals seeking pharmaceutical treatments"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Pharmaceuticals",
+      "Medications",
+      "Healthcare",
+      "Quality",
+      "Safety",
+      "Swiss Excellence"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 1182
+}

@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-102.559.000",
+  "website": "https://www.interplan.de",
+  "company": {
+    "uid": "CHE-102.559.000",
+    "name": "Interplan Schiller AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schiller 29",
+    "address_city": "Brunnen",
+    "address_zip": "6440",
+    "address_canton": "SZ",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die General- und Detailplanung sowie Projektberatungen im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Anpassung aufgrund geänderter Eintragungsvorschriften]",
+    "capital": 50000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.interplan.de"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Congress Organisation",
+        "description": "Organisation of congresses and events",
+        "category": "service"
+      },
+      {
+        "name": "Exhibition and Sponsoring Management",
+        "description": "Management of exhibitions and sponsorships",
+        "category": "service"
+      },
+      {
+        "name": "Hotel Services",
+        "description": "Hotel management and booking services",
+        "category": "service"
+      },
+      {
+        "name": "DMC and Event-Management",
+        "description": "Destination management and event planning",
+        "category": "service"
+      },
+      {
+        "name": "Delegate Management",
+        "description": "Management of delegates and participants",
+        "category": "service"
+      },
+      {
+        "name": "Association Management",
+        "description": "Management of associations and societies",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Pharmaceutical industry",
+        "description": "Companies and organizations in the pharmaceutical sector"
+      },
+      {
+        "segment": "Medical research institutions",
+        "description": "Institutions and organizations involved in medical research"
+      },
+      {
+        "segment": "Scientific associations",
+        "description": "Associations and societies of scientists and researchers"
+      },
+      {
+        "segment": "Event organizers",
+        "description": "Companies and individuals organizing events and conferences"
+      },
+      {
+        "segment": "Hotels and venues",
+        "description": "Hotels, conference centers, and other venues hosting events"
+      }
+    ],
+    "technologies": [
+      "Digital event management tools",
+      "Online registration systems",
+      "Chatbot technology",
+      "Virtual event platforms"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Congress organization",
+      "Event management",
+      "Exhibition management",
+      "Sponsoring",
+      "Hotel services",
+      "Delegate management",
+      "Association management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Novartis Pharma Services AG",
+        "context": "customer"
+      },
+      {
+        "name": "Hilton Hotels",
+        "context": "partner"
+      },
+      {
+        "name": "ACCOR Hotels",
+        "context": "partner"
+      },
+      {
+        "name": "Novo Nordisk A/S",
+        "context": "customer"
+      },
+      {
+        "name": "European Respiratory Society",
+        "context": "customer"
+      },
+      {
+        "name": "The Transplantation Society",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 22,
+  "content_chars": 11752
+}

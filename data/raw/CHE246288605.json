@@ -1,0 +1,117 @@
+{
+  "uid": "CHE-246.288.605",
+  "website": "https://www.konsilia.ch/",
+  "company": {
+    "uid": "CHE-246.288.605",
+    "name": "konsilia GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Merkurstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen in den Bereichen Buchführung, Unternehmens- und Steuerberatung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.konsilia.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Finanz- und Rechnungswesen",
+        "description": "Financial and accounting services for businesses and individuals",
+        "category": "service"
+      },
+      {
+        "name": "Lohnadministration",
+        "description": "Payroll administration services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensberatung",
+        "description": "Business consulting services for entrepreneurs and companies",
+        "category": "service"
+      },
+      {
+        "name": "Firmengründung",
+        "description": "Company formation and setup services for startups",
+        "category": "service"
+      },
+      {
+        "name": "Nachfolgeregelung",
+        "description": "Succession planning and management services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Steuerberatung",
+        "description": "Tax consulting and planning services for businesses and individuals",
+        "category": "service"
+      },
+      {
+        "name": "IT-Beratung",
+        "description": "IT consulting and implementation services for businesses",
+        "category": "service"
+      },
+      {
+        "name": "Buchhaltungs-Software Einrichtung",
+        "description": "Setup and implementation of accounting software for businesses",
+        "category": "service"
+      },
+      {
+        "name": "ABACUS-Installation und Betreuung",
+        "description": "Installation and maintenance of ABACUS accounting software",
+        "category": "service"
+      },
+      {
+        "name": "Sage Installation und Betreuung",
+        "description": "Installation and maintenance of Sage accounting software",
+        "category": "service"
+      },
+      {
+        "name": "ERP-System Evaluation",
+        "description": "Evaluation and implementation of Enterprise Resource Planning (ERP) systems for businesses",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Kleine und mittelgroße Unternehmen",
+        "description": "Small and medium-sized enterprises (SMEs) in various industries"
+      },
+      {
+        "segment": "Einzelunternehmen",
+        "description": "Sole proprietors and individual entrepreneurs"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Private individuals with financial and tax consulting needs"
+      }
+    ],
+    "technologies": [
+      "ABACUS",
+      "Sage",
+      "ERP-Systeme"
+    ],
+    "certifications": [
+      "EXPERTsuisse zertifiziert"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Finanz- und Rechnungswesen",
+      "Steuerberatung",
+      "Unternehmensberatung",
+      "Firmengründung",
+      "Nachfolgeregelung",
+      "IT-Beratung",
+      "Buchhaltungs-Software",
+      "ABACUS",
+      "Sage",
+      "ERP-Systeme"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 6,
+  "content_chars": 9844
+}

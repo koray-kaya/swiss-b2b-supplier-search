@@ -1,0 +1,148 @@
+{
+  "uid": "CHE-389.610.437",
+  "website": "https://engineeredwatersystems.com",
+  "company": {
+    "uid": "CHE-389.610.437",
+    "name": "Engineered Water Systems AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Pestalozzistrasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Herstellung, Vertrieb und Vermarktung von Plastikprodukten speziell im Bereich Entwässerung von Oberflächenwasser, Abwassersysteme sowie Kühlsysteme in der Industrie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen sowie Grundstücke, beschränkte dingliche Rechte und Immaterialgüterrechte erwerben, halten und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://engineeredwatersystems.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Commercial Water Softeners",
+        "description": "Industry leading softener systems designed for a wide range of local water conditions and individual customer needs.",
+        "category": "product"
+      },
+      {
+        "name": "Commercial Reverse Osmosis",
+        "description": "Better, safer drinking water right at your tap.",
+        "category": "product"
+      },
+      {
+        "name": "Portable & Skid Mounted Solutions",
+        "description": "Portable and skid mounted water treatment solutions for various applications.",
+        "category": "product"
+      },
+      {
+        "name": "Filtration Systems",
+        "description": "High quality filtered water systems for commercial applications.",
+        "category": "product"
+      },
+      {
+        "name": "Ultraviolet Disinfection Systems",
+        "description": "UV technology to control microbiological issues in water.",
+        "category": "product"
+      },
+      {
+        "name": "MTS Systems",
+        "description": "Responsive Flow Multi-Tank Systems for commercial water conditioning.",
+        "category": "product"
+      },
+      {
+        "name": "Components",
+        "description": "Various components for water treatment systems, including membranes and tanks.",
+        "category": "product"
+      },
+      {
+        "name": "Smart & Connected Solutions",
+        "description": "Remote monitoring and real-time data analysis for water treatment systems.",
+        "category": "service"
+      },
+      {
+        "name": "Equipment Maintenance",
+        "description": "Scheduled maintenance services for water treatment equipment.",
+        "category": "service"
+      },
+      {
+        "name": "Water Testing",
+        "description": "Water testing services for various applications, including well and city water.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Commercial",
+        "description": "Businesses and organizations requiring water treatment solutions."
+      },
+      {
+        "segment": "Industrial",
+        "description": "Industrial facilities requiring water treatment solutions for process and manufacturing applications."
+      },
+      {
+        "segment": "Municipal",
+        "description": "Municipalities and government agencies requiring water treatment solutions for public water supplies."
+      },
+      {
+        "segment": "Healthcare",
+        "description": "Hospitals and healthcare facilities requiring water treatment solutions for patient care and safety."
+      },
+      {
+        "segment": "Hospitality",
+        "description": "Hotels, restaurants, and other hospitality businesses requiring water treatment solutions for guest comfort and safety."
+      },
+      {
+        "segment": "Recreation",
+        "description": "Recreation centers, pools, and other recreational facilities requiring water treatment solutions for water quality and safety."
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "UV technology",
+      "Reverse Osmosis",
+      "Microfiltration",
+      "Ultrafiltration",
+      "IoT",
+      "Remote monitoring",
+      "Real-time data analysis"
+    ],
+    "certifications": [
+      "ISO 17025",
+      "NSF/ANSI 55",
+      "Class A"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "water treatment",
+      "commercial water softeners",
+      "reverse osmosis",
+      "filtration systems",
+      "uv disinfection",
+      "mts systems",
+      "smart water solutions",
+      "remote monitoring",
+      "water testing"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Peregrine IoT",
+        "context": "partner"
+      },
+      {
+        "name": "Circle G Innovation",
+        "context": "partner"
+      },
+      {
+        "name": "Luminor",
+        "context": "partner"
+      },
+      {
+        "name": "National Testing Laboratories",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 29,
+  "content_chars": 11193
+}

@@ -1,0 +1,89 @@
+{
+  "uid": "CHE-114.737.946",
+  "website": "https://allgoewer.ch/",
+  "company": {
+    "uid": "CHE-114.737.946",
+    "name": "Allgoewer & Co. AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Klosterweidlistrasse 19a",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Durchführung von Interims- und Part-Time-Management, Übernahme von Projektleitungsaufträgen sowie Erbringung von anderen, ähnlichen Dienstleistungen für das Management von Unternehmen und anderen Organisationen im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://allgoewer.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Management Development",
+        "description": "Development of management skills and strategies",
+        "category": "service"
+      },
+      {
+        "name": "Part-Time- und Interim-Management",
+        "description": "Temporary management services for companies",
+        "category": "service"
+      },
+      {
+        "name": "Strategie- und Organisationsentwicklung",
+        "description": "Development of company strategies and organizations",
+        "category": "service"
+      },
+      {
+        "name": "Controlling und Finanzen",
+        "description": "Financial controlling and management services",
+        "category": "service"
+      },
+      {
+        "name": "Marketing und Personal",
+        "description": "Marketing and human resources services",
+        "category": "service"
+      },
+      {
+        "name": "Vermittlung von Kontakten",
+        "description": "Arrangement of contacts with investors and business partners",
+        "category": "service"
+      },
+      {
+        "name": "Unterstützung bei der Internationalisierung",
+        "description": "Support for companies expanding internationally",
+        "category": "service"
+      },
+      {
+        "name": "Unterstützung bei der Nachfolgeregelung oder Verkauf des Unternehmens",
+        "description": "Support for companies in succession planning or sale",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Mittelständische Unternehmen",
+        "description": "Medium-sized companies"
+      },
+      {
+        "segment": "Unternehmen in verschiedenen Branchen",
+        "description": "Companies from various industries"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Management Development",
+      "Strategie- und Organisationsentwicklung",
+      "Controlling und Finanzen",
+      "Marketing und Personal",
+      "Internationalisierung",
+      "Nachfolgeregelung",
+      "Verkauf des Unternehmens"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 4150
+}

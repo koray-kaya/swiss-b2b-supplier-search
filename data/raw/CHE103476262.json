@@ -1,0 +1,118 @@
+{
+  "uid": "CHE-103.476.262",
+  "website": "https://bet-ag.ch/",
+  "company": {
+    "uid": "CHE-103.476.262",
+    "name": "Breitenmoser-Edelmann Treuhand AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Wassergasse 39",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Beratung- und Treuhandbüros; kann weitere Tätigkeitsgebiete angliedern. Die Gesellschaft kann sich an anderen Unternehmungen im In- und Ausland beteiligen, gleichartige oder verwandte Unternehmungen im In- und Ausland erwerben oder errichten sowie Grundstücke erwerben, verkaufen, belasten und verwalten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://bet-ag.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Steuerberatung",
+        "description": "Umfassende Steuerexperten für natürliche und juristische Personen",
+        "category": "service"
+      },
+      {
+        "name": "Finanz- und Rechnungswesen",
+        "description": "Professionelle Unterstützung bei der Buchhaltung und Finanzplanung",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Verwaltung und Betreuung von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensberatung",
+        "description": "Beratung zur Optimierung von Geschäftsprozessen und -strategien",
+        "category": "service"
+      },
+      {
+        "name": "Abacus Business Software",
+        "description": "Vertrieb von Abacus-Softwarelizenzen",
+        "category": "product"
+      },
+      {
+        "name": "Lohnwesen und Personaladministration",
+        "description": "Dienstleistungen für Lohn- und Sozialversicherungswesen",
+        "category": "service"
+      },
+      {
+        "name": "Nachlassplanung",
+        "description": "Beratung und Planung für Nachlässe",
+        "category": "service"
+      },
+      {
+        "name": "Buchführung",
+        "description": "Erstellung von Buchhaltungsunterlagen",
+        "category": "service"
+      },
+      {
+        "name": "Abschlusserstellung/Abschlussberatung",
+        "description": "Erstellung von Jahresabschlüssen und Beratung",
+        "category": "service"
+      },
+      {
+        "name": "MWST-Abrechnung",
+        "description": "Abrechnung von Mehrwertsteuer",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Klein- und Mittelunternehmen"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Natürliche Personen"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Juristische Personen"
+      }
+    ],
+    "technologies": [
+      "Abacus Business Software",
+      "DeepBox",
+      "DeepSign",
+      "AbaWEB"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Steuerberatung",
+      "Finanz- und Rechnungswesen",
+      "Immobilienverwaltung",
+      "Unternehmensberatung",
+      "Abacus Business Software",
+      "Lohnwesen",
+      "Personaladministration",
+      "Nachlassplanung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Abacus Research AG",
+        "context": "partner"
+      },
+      {
+        "name": "Breitenmoser-Edelmann Treuhand AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 14,
+  "content_chars": 10196
+}

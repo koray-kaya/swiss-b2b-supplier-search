@@ -1,0 +1,123 @@
+{
+  "uid": "CHE-203.730.372",
+  "website": "https://www.hug.ch",
+  "company": {
+    "uid": "CHE-203.730.372",
+    "name": "Hug Gastro GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Speicherstrasse 141",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Erbringen von Dienstleistungen im Gastronomiebereich. Die Gesellschaft ist berechtigt, alle mit dem Gesellschaftszweck direkt oder indirekt zusammenhängenden oder diese fördernden Geschäfte zu tätigen. Sie kann Zweigniederlassungen oder Betriebsstätten im In- und Ausland errichten, sich an anderen Unternehmen und Institutionen direkt oder indirekt beteiligen oder diesen Finanzdienstleistungen erbringen. Die Gesellschaft kann Grundstücke und Immaterialgüterrechte erwerben, verwalten und veräussern.[Anpassung aufgrund geänderter Eintragungsvorschriften]",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hug.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Consultation",
+        "description": "Medical consultation services for various specialties",
+        "category": "service"
+      },
+      {
+        "name": "Chirurgie",
+        "description": "Surgical services for various specialties",
+        "category": "service"
+      },
+      {
+        "name": "Médecine de premier recours",
+        "description": "Primary care medical services",
+        "category": "service"
+      },
+      {
+        "name": "Médecine de spécialité",
+        "description": "Specialized medical services for various conditions",
+        "category": "service"
+      },
+      {
+        "name": "Réadaptation",
+        "description": "Rehabilitation services for patients",
+        "category": "service"
+      },
+      {
+        "name": "Soins intensifs",
+        "description": "Intensive care services for critically ill patients",
+        "category": "service"
+      },
+      {
+        "name": "Laboratoire d'analyses médicales",
+        "description": "Medical laboratory analysis services",
+        "category": "service"
+      },
+      {
+        "name": "Imagerie médicale",
+        "description": "Medical imaging services",
+        "category": "service"
+      },
+      {
+        "name": "Pharmacie",
+        "description": "Pharmacy services for patients",
+        "category": "service"
+      },
+      {
+        "name": "Urgence ambulatoire",
+        "description": "Emergency outpatient services",
+        "category": "service"
+      },
+      {
+        "name": "Hospitalisation",
+        "description": "Inpatient hospitalization services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patients",
+        "description": "Individuals seeking medical care and treatment"
+      },
+      {
+        "segment": "Families",
+        "description": "Family members of patients seeking medical care and treatment"
+      },
+      {
+        "segment": "Healthcare professionals",
+        "description": "Doctors, nurses, and other medical staff seeking specialized services"
+      }
+    ],
+    "technologies": [
+      "CNC",
+      "SAP ERP",
+      "Imagerie médicale",
+      "Laboratoire d'analyses médicales",
+      "Pharmacie",
+      "Réseau informatique de santé"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001",
+      "Certification de qualité des soins"
+    ],
+    "employee_range": "250+",
+    "keywords": [
+      "Médecine",
+      "Chirurgie",
+      "Réadaptation",
+      "Soins intensifs",
+      "Laboratoire d'analyses médicales",
+      "Imagerie médicale",
+      "Pharmacie",
+      "Urgence ambulatoire",
+      "Hospitalisation",
+      "Qualité des soins"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 7986
+}

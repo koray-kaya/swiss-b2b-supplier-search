@@ -1,0 +1,128 @@
+{
+  "uid": "CHE-106.037.002",
+  "website": "https://www.hirsch-consulting.ch",
+  "company": {
+    "uid": "CHE-106.037.002",
+    "name": "Hirsch Consulting AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zürcher Strasse 202",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen aller Art, insbesondere für das Motorfahrzeuggewerbe. Sie kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmungen beteiligen. Die Gesellschaft kann Grundstücke erwerben, halten, veräussern und belasten. Die Gesellschaft kann an Konzernfinanzierungen teilnehmen, insbesondere in dem sie ihren direkten oder indirekten Gesellschaftern oder andere Konzerngesellschaften Kredite gewährt oder für deren Verbindlichkeiten gegenüber Dritten Garantien oder andere Sicherheiten aller Art gewährt, auch wenn diese Kredite oder Sicherheiten im ausschliesslichen Interesse ihrer direkten oder indirekten Gesellschaftern oder anderer Konzerngesellschaften liegen und unentgeltlich gewährt werden. Ferner kann sie alle Geschäfte eingehen, Verträge abschliessen und Darlehen gewähren, die geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit in Zusammenhang stehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hirsch-consulting.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Automobile Sales",
+        "description": "Sales of Mercedes-Benz, AMG, smart, Lamborghini, and other luxury car brands",
+        "category": "product"
+      },
+      {
+        "name": "Automobile Service",
+        "description": "Maintenance and repair services for various car brands",
+        "category": "service"
+      },
+      {
+        "name": "Treuhand Services",
+        "description": "Trustee services including bookkeeping, tax declarations, and invoice management",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensberatung",
+        "description": "Business consulting services including strategy planning and controlling",
+        "category": "service"
+      },
+      {
+        "name": "Imobilienverwaltung",
+        "description": "Real estate management including rental, maintenance, and administration",
+        "category": "service"
+      },
+      {
+        "name": "Marketing Services",
+        "description": "Marketing planning, concept development, and customer retention services",
+        "category": "service"
+      },
+      {
+        "name": "Personalwesen",
+        "description": "Human resources services including personnel administration and payroll management",
+        "category": "service"
+      },
+      {
+        "name": "Hirsch Performance",
+        "description": "Vehicle tuning and customization services for various car brands",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Automobil-Gewerbe",
+        "description": "Automotive industry businesses"
+      },
+      {
+        "segment": "Luxury Car Owners",
+        "description": "Individuals owning high-end vehicles"
+      },
+      {
+        "segment": "Small and Medium-sized Enterprises",
+        "description": "SMEs requiring business consulting and trustee services"
+      }
+    ],
+    "technologies": [
+      "CI/CD Entwicklung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Automobil",
+      "Luxury Cars",
+      "Treuhand",
+      "Unternehmensberatung",
+      "Marketing",
+      "Personalwesen",
+      "Imobilienverwaltung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Mercedes-Benz",
+        "context": "partner"
+      },
+      {
+        "name": "Lamborghini",
+        "context": "partner"
+      },
+      {
+        "name": "Bentley",
+        "context": "partner"
+      },
+      {
+        "name": "Saab",
+        "context": "partner"
+      },
+      {
+        "name": "Volvo",
+        "context": "partner"
+      },
+      {
+        "name": "Buick",
+        "context": "partner"
+      },
+      {
+        "name": "AMG",
+        "context": "partner"
+      },
+      {
+        "name": "smart",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 1526
+}

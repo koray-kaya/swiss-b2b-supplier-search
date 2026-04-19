@@ -1,0 +1,126 @@
+{
+  "uid": "CHE-115.712.682",
+  "website": "https://www.bavariatech.ch/",
+  "company": {
+    "uid": "CHE-115.712.682",
+    "name": "BavariaTech AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Speicherstrasse 60",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Beratung und Handel von und mit audiovisuellen Produkten und Systemen. Die Gesellschaft kann Zweigniederlassungen oder Betriebsstätten im In- und Ausland errichten, sich an anderen Firmen und Institutionen direkt oder indirekt beteiligen oder diesen Finanzdienstleistungen erbringen sowie Grundstücke und Immaterialgüterrechte erwerben, verwalten und veräussern.",
+    "capital": 120000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bavariatech.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Smart Home Steuerung",
+        "description": "Einfache und benutzerfreundliche Steuerung von Heizung, Klima, Beschattung, Videoüberwachung, Licht, Ton und Bild",
+        "category": "product"
+      },
+      {
+        "name": "EVAK Anlagen und Beschallung",
+        "description": "Zertifizierte Notfall- und Evakuierungsbeschallungssysteme",
+        "category": "product"
+      },
+      {
+        "name": "Digital Signage",
+        "description": "Moderne, schnelle und einfache digitale Präsentation von Information und Werbung",
+        "category": "product"
+      },
+      {
+        "name": "Konferenz- und Präsentationstechnik",
+        "description": "Professionelle Ton- und Bildübertragung für Besprechungen und Präsentationen",
+        "category": "product"
+      },
+      {
+        "name": "Betriebliche Informationen und Kommunikation",
+        "description": "Visualisierung von betrieblichen Abläufen und Mitarbeiter-Informationen",
+        "category": "service"
+      },
+      {
+        "name": "Kundeninformation und Etagenhinweise",
+        "description": "Informieren von Kunden und Besuchern durch Displays und Orientierungshilfen",
+        "category": "service"
+      },
+      {
+        "name": "Wartungs- und Serviceverträge",
+        "description": "Regelmäßige Wartung und Instandhaltung von Anlagen und Systemen",
+        "category": "service"
+      },
+      {
+        "name": "Installationsplanung",
+        "description": "Individuelle Planung von Installationen und Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Beratung und Projektbegleitung",
+        "description": "Begleitung von Kunden bei der Planung und Umsetzung von Projekten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Immobilienverwaltungen",
+        "description": "Unterstützung bei der digitalen Kommunikation mit Mietern und Besuchern"
+      },
+      {
+        "segment": "Schulen",
+        "description": "Lösungen für die digitale Präsentation von Informationen und Werbung"
+      },
+      {
+        "segment": "Lagerhallen",
+        "description": "Lösungen für die digitale Präsentation von Informationen und Werbung"
+      },
+      {
+        "segment": "Stadien",
+        "description": "Lösungen für die digitale Präsentation von Informationen und Werbung"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Lösungen für die digitale Präsentation von Informationen und Werbung"
+      }
+    ],
+    "technologies": [
+      "Control4",
+      "Digital Signage",
+      "EVAK Anlagen",
+      "Beschallungssysteme",
+      "Videoüberwachung",
+      "Ton- und Bildübertragung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Smart Home",
+      "Digital Signage",
+      "EVAK Anlagen",
+      "Beschallung",
+      "Konferenz- und Präsentationstechnik",
+      "Betriebliche Informationen",
+      "Kundeninformation",
+      "Immobilienverwaltungen",
+      "Schulen",
+      "Lagerhallen",
+      "Stadien"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Fortimo AG",
+        "context": "Kunde"
+      },
+      {
+        "name": "Restaurant Brauwerk SG",
+        "context": "Kunde"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 10,
+  "content_chars": 5294
+}

@@ -1,0 +1,246 @@
+{
+  "uid": "CHE-102.570.674",
+  "website": "https://www.acrevis.ch",
+  "company": {
+    "uid": "CHE-102.570.674",
+    "name": "acrevis Management AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Marktplatz 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9004",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Verwaltung von Liegenschaften; die Gesellschaft kann im Inland Liegenschaften erwerben und veräussern, sich an anderen Unternehmungen beteiligen, Handels- und Finanzgeschäfte betreiben sowie Beratungen und Verwaltungen anbieten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.acrevis.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Paket Jugend",
+        "description": "Banking package for young individuals",
+        "category": "product"
+      },
+      {
+        "name": "Paket Smart",
+        "description": "Banking package with smart features",
+        "category": "product"
+      },
+      {
+        "name": "Paket Classic",
+        "description": "Classic banking package",
+        "category": "product"
+      },
+      {
+        "name": "Paket Light",
+        "description": "Light banking package",
+        "category": "product"
+      },
+      {
+        "name": "Paket Member",
+        "description": "Banking package for members",
+        "category": "product"
+      },
+      {
+        "name": "Paket Member Premium",
+        "description": "Premium banking package for members",
+        "category": "product"
+      },
+      {
+        "name": "Paket Gemeinschaft",
+        "description": "Banking package for communities",
+        "category": "product"
+      },
+      {
+        "name": "Privatkonto",
+        "description": "Private bank account",
+        "category": "product"
+      },
+      {
+        "name": "Kontokorrent Privat",
+        "description": "Private current account",
+        "category": "product"
+      },
+      {
+        "name": "Vereinskonto",
+        "description": "Club account",
+        "category": "product"
+      },
+      {
+        "name": "Sparkonto Classic",
+        "description": "Classic savings account",
+        "category": "product"
+      },
+      {
+        "name": "Sparkonto Plus",
+        "description": "Plus savings account",
+        "category": "product"
+      },
+      {
+        "name": "Anlagesparen Privat",
+        "description": "Private investment savings",
+        "category": "product"
+      },
+      {
+        "name": "Sparkonto Member Smart",
+        "description": "Smart savings account for members",
+        "category": "product"
+      },
+      {
+        "name": "Sparkonto Member",
+        "description": "Savings account for members",
+        "category": "product"
+      },
+      {
+        "name": "Sparkonto Member Premium",
+        "description": "Premium savings account for members",
+        "category": "product"
+      },
+      {
+        "name": "Anlagelösungen",
+        "description": "Investment solutions",
+        "category": "product"
+      },
+      {
+        "name": "Vermögensverwaltung",
+        "description": "Wealth management",
+        "category": "service"
+      },
+      {
+        "name": "Anlegen mit Beratung",
+        "description": "Investment with consulting",
+        "category": "service"
+      },
+      {
+        "name": "Anlegen in Eigenregie",
+        "description": "Self-directed investment",
+        "category": "service"
+      },
+      {
+        "name": "Anlagemodell acrevis spektrum",
+        "description": "Investment model",
+        "category": "product"
+      },
+      {
+        "name": "Nachhaltig anlegen mit acrevis",
+        "description": "Sustainable investment with acrevis",
+        "category": "product"
+      },
+      {
+        "name": "Anlage-App Kaspar&acrevis",
+        "description": "Investment app",
+        "category": "product"
+      },
+      {
+        "name": "E-Banking",
+        "description": "Electronic banking",
+        "category": "service"
+      },
+      {
+        "name": "Mobile Banking App",
+        "description": "Mobile banking application",
+        "category": "product"
+      },
+      {
+        "name": "Tresorfach",
+        "description": "Safe deposit box",
+        "category": "product"
+      },
+      {
+        "name": "Edelmetalle",
+        "description": "Precious metals",
+        "category": "product"
+      },
+      {
+        "name": "Hypotheken",
+        "description": "Mortgages",
+        "category": "product"
+      },
+      {
+        "name": "Baukredit",
+        "description": "Construction loan",
+        "category": "product"
+      },
+      {
+        "name": "Nachhaltige Hypothek",
+        "description": "Sustainable mortgage",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "Individuals with personal bank accounts"
+      },
+      {
+        "segment": "Communities",
+        "description": "Groups of people with shared bank accounts"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies with business bank accounts"
+      },
+      {
+        "segment": "Young individuals",
+        "description": "People under 21 years old"
+      },
+      {
+        "segment": "Junge Erwachsene",
+        "description": "Young adults between 18 and 35 years old"
+      },
+      {
+        "segment": "Erwachsene",
+        "description": "Adults over 18 years old"
+      },
+      {
+        "segment": "Aktionärinnen & Aktionäre",
+        "description": "Shareholders"
+      },
+      {
+        "segment": "Gemeinsame Haushalte",
+        "description": "Shared households"
+      }
+    ],
+    "technologies": [
+      "Online banking",
+      "Mobile banking",
+      "E-Banking",
+      "Digital banking",
+      "Mobile payment",
+      "Apple Pay",
+      "Debit Mastercard",
+      "Kreditkarte",
+      "Prepaid-Lösungen"
+    ],
+    "certifications": [],
+    "employee_range": "250+",
+    "keywords": [
+      "Banking",
+      "Finance",
+      "Investment",
+      "Wealth management",
+      "Mobile banking",
+      "Online banking",
+      "Digital banking",
+      "Payment solutions",
+      "Mortgages",
+      "Construction loan",
+      "Sustainable investment"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Mastercard",
+        "context": "partner"
+      },
+      {
+        "name": "Apple",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11998
+}

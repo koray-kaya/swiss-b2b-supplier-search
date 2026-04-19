@@ -1,0 +1,63 @@
+{
+  "uid": "CHE-374.591.819",
+  "website": "https://www.casaswissimmo.ch/",
+  "company": {
+    "uid": "CHE-374.591.819",
+    "name": "Casa Swissimmo AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Klosterweidlistrasse 19c",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt Erbringung von Beratungs- und Supportleistungen in Marketing und Management, insbesondere Dienstleistungen im Zusammenhang mit Handel von Immobilien und Vermittlung von Finanzanlagen, sowie Beteiligung an Unternehmen gleicher oder verwandter Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.casaswissimmo.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wohnungsvermietung",
+        "description": "Vermietung von sanierten Wohnungen in Mehrfamilienhäusern",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienentwicklung",
+        "description": "Sanierung und Entwicklung von Mehrfamilienhäusern",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienberatung",
+        "description": "Beratung rund um die Immobilie",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Mieter",
+        "description": "Personen, die eine Wohnung mieten möchten"
+      },
+      {
+        "segment": "Immobilienkäufer",
+        "description": "Personen, die eine Immobilie kaufen möchten"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Wohnungen",
+      "Mehrfamilienhäuser",
+      "Sanierung",
+      "Vermietung",
+      "Beratung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 2191
+}

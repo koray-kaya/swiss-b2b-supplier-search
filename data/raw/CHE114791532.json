@@ -1,0 +1,108 @@
+{
+  "uid": "CHE-114.791.532",
+  "website": "https://www.multikraft.com/de",
+  "company": {
+    "uid": "CHE-114.791.532",
+    "name": "Multikraft Handels GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Goethestrasse 84",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Import von und Handel mit Waren aller Art im In- und Ausland. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen beteiligen, andere Unternehmen errichten oder erwerben oder errichtete bzw. erworbene Unternehmen verkaufen, Liegenschaften und Wertschriften erwerben, verwalten und verkaufen, Darlehen aufnehmen und gewähren, Garantien und andere Sicherheiten stellen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen, Garantien und andere Sicherheiten stellen sowie Immaterialgüterrechte erwerben, verwalten und verwerten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.multikraft.com/de"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Mikrobiologische Lösungen",
+        "description": "Multikraft entwickelt und vertreibt mikrobiologische Lösungen für die Landwirtschaft und den Gartenbau.",
+        "category": "product"
+      },
+      {
+        "name": "Pflanzenbau-Produkte",
+        "description": "Multikraft bietet Produkte für den Pflanzenbau, wie z.B. Düngemittel und Pflanzenschutzmittel.",
+        "category": "product"
+      },
+      {
+        "name": "Tierhaltungs-Produkte",
+        "description": "Multikraft bietet Produkte für die Tierhaltung, wie z.B. Futterzusätze und Gesundheitsprodukte.",
+        "category": "product"
+      },
+      {
+        "name": "Garten- und Haushaltsprodukte",
+        "description": "Multikraft bietet Produkte für den Garten und den Haushalt, wie z.B. Reinigungsmittel und Pflegemittel.",
+        "category": "product"
+      },
+      {
+        "name": "Beratung und Schulung",
+        "description": "Multikraft bietet Beratung und Schulung für Landwirte, Gärtner und Tierhalter.",
+        "category": "service"
+      },
+      {
+        "name": "Forschung und Entwicklung",
+        "description": "Multikraft betreibt Forschung und Entwicklung im Bereich der mikrobiologischen Lösungen.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Landwirte",
+        "description": "Multikraft bietet Produkte und Dienstleistungen für Landwirte und die Landwirtschaft."
+      },
+      {
+        "segment": "Gärtner",
+        "description": "Multikraft bietet Produkte und Dienstleistungen für Gärtner und den Gartenbau."
+      },
+      {
+        "segment": "Tierhalter",
+        "description": "Multikraft bietet Produkte und Dienstleistungen für Tierhalter und die Tierhaltung."
+      },
+      {
+        "segment": "Haushalte",
+        "description": "Multikraft bietet Produkte und Dienstleistungen für Haushalte und den Garten."
+      },
+      {
+        "segment": "Forschungseinrichtungen",
+        "description": "Multikraft kooperiert mit Forschungseinrichtungen im Bereich der mikrobiologischen Lösungen."
+      }
+    ],
+    "technologies": [
+      "EM-Technologie",
+      "Mikrobiologische Lösungen",
+      "Pflanzenextrakten",
+      "Bio-Kompost"
+    ],
+    "certifications": [
+      "Premium-Partner von 'Natur im Garten'",
+      "Zertifizierungen nach ISO-Standards"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "mikrobiologische Lösungen",
+      "Landwirtschaft",
+      "Gartenbau",
+      "Tierhaltung",
+      "Haushalt",
+      "Nachhaltigkeit",
+      "Umweltschutz"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Land schafft Leben",
+        "context": "Partner"
+      },
+      {
+        "name": "Natur im Garten",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 16,
+  "content_chars": 12011
+}

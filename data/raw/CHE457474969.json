@@ -1,0 +1,98 @@
+{
+  "uid": "CHE-457.474.969",
+  "website": "https://aimotronix.com/",
+  "company": {
+    "uid": "CHE-457.474.969",
+    "name": "AIMotroniX AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lerchenfeldstrasse 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Ingenieurdienstleistungen, insbesondere in den Bereichen der Mess-, Steuerungs- und Regelungstechnik, der Diagnose, des maschinel-len Lernens und der künstlichen Intelligenz sowie die Entwicklung von Produkten in vorge-nannten Bereichen. Des Weiteren bezweckt die Gesellschaft den Handel mit Waren aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Ge-schäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Ge-sellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und ver-walten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://aimotronix.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Model-based Controls",
+        "description": "Support and solutions for the entire development cycle of model-based control functions",
+        "category": "product"
+      },
+      {
+        "name": "Tech Consulting",
+        "description": "Guidance and support for establishing or improving development processes for model-based control solutions",
+        "category": "service"
+      },
+      {
+        "name": "Engineering Services",
+        "description": "Development of model-based functions and tools for controls and diagnostics",
+        "category": "service"
+      },
+      {
+        "name": "AIMotroniX Toolbox (atb)",
+        "description": "A product for energy systems, propulsion systems, combustion engines, and exhaust gas aftertreatment systems",
+        "category": "product"
+      },
+      {
+        "name": "Model-based Design",
+        "description": "Methodology for developing complex systems such as motion control, industrial equipment, aerospace, or automotive applications",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Energy Industry",
+        "description": "Companies involved in energy production, transmission, and distribution"
+      },
+      {
+        "segment": "Automotive Industry",
+        "description": "Manufacturers of vehicles and automotive components"
+      },
+      {
+        "segment": "Aerospace Industry",
+        "description": "Companies involved in the design, manufacture, and operation of aircraft and spacecraft"
+      },
+      {
+        "segment": "Industrial Equipment Manufacturers",
+        "description": "Companies that produce equipment for various industries such as manufacturing, construction, and agriculture"
+      }
+    ],
+    "technologies": [
+      "Model-based Design (MBD)",
+      "Model-based Controls",
+      "Simulation",
+      "Machine Learning",
+      "Optimization Algorithms"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Model-based Controls",
+      "Energy Systems",
+      "Automotive Industry",
+      "Aerospace Industry",
+      "Industrial Equipment",
+      "Simulation",
+      "Optimization",
+      "Machine Learning"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Euro VI",
+        "context": "partner"
+      },
+      {
+        "name": "point break GmbH",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 21,
+  "content_chars": 11997
+}

@@ -1,0 +1,129 @@
+{
+  "uid": "CHE-268.730.615",
+  "website": "https://www.ju-medical.com/",
+  "company": {
+    "uid": "CHE-268.730.615",
+    "name": "JU Medical AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schokoladenweg 5",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den weltweiten Handel mit Medizinprodukten sowie die Erbringung aller damit zusammenhängenden Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ju-medical.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hämoperfusionskartuschen",
+        "description": "Hämoperfusionskartuschen für die effiziente Toxin-Entfernung",
+        "category": "product"
+      },
+      {
+        "name": "VNP-32P Extraktions- & Reinigungssystem",
+        "description": "Extraktions- & Reinigungssystem für DNA/RNA",
+        "category": "product"
+      },
+      {
+        "name": "WEIRICH HC3 Water Heater/Cooler",
+        "description": "Wasserheizer/Kühler für medizinische Anwendungen",
+        "category": "product"
+      },
+      {
+        "name": "COVID-19-Produkte",
+        "description": "Produkte für die Bekämpfung von COVID-19",
+        "category": "product"
+      },
+      {
+        "name": "OP-Bauchtücher",
+        "description": "Sterile Bauchtücher für Operationen",
+        "category": "product"
+      },
+      {
+        "name": "STARSIL HEMOSTAT",
+        "description": "Hämostase- und Adhäsionsprophylaxe-Produkt",
+        "category": "product"
+      },
+      {
+        "name": "Vein-Finder-System",
+        "description": "System zur Venenfindung",
+        "category": "product"
+      },
+      {
+        "name": "Chirurgie-Produkte",
+        "description": "Produkte für chirurgische Anwendungen",
+        "category": "product"
+      },
+      {
+        "name": "Labor-Produkte",
+        "description": "Produkte für Laboranwendungen",
+        "category": "product"
+      },
+      {
+        "name": "DNA/RNA-Extraktionskit",
+        "description": "Kit für die Extraktion von DNA/RNA",
+        "category": "product"
+      },
+      {
+        "name": "Beratung und Support",
+        "description": "Beratung und Support für Kunden",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Krankenhäuser",
+        "description": "Krankenhäuser und Gesundheitseinrichtungen"
+      },
+      {
+        "segment": "Labore",
+        "description": "Forschungs- und Diagnoselabore"
+      },
+      {
+        "segment": "Chirurgische Einrichtungen",
+        "description": "Chirurgische Kliniken und Einrichtungen"
+      },
+      {
+        "segment": "Pharmaindustrie",
+        "description": "Pharmazeutische Unternehmen"
+      },
+      {
+        "segment": "Biotechnologie",
+        "description": "Biotechnologie-Unternehmen"
+      }
+    ],
+    "technologies": [
+      "DNA/RNA-Extraktion",
+      "Magnet-Bead-Technologie",
+      "UV-Dekontamination",
+      "Adsorptionsmaterial",
+      "Kältegerät",
+      "Touchscreen-Technologie"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "EN ISO 13485",
+      "CE",
+      "ISO 10993"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Medizintechnik",
+      "Labortechnik",
+      "Chirurgie",
+      "Pharmaindustrie",
+      "Biotechnologie",
+      "DNA/RNA-Extraktion",
+      "Hämostase",
+      "Adhäsionsprophylaxe"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 16,
+  "content_chars": 10042
+}

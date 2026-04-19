@@ -1,0 +1,179 @@
+{
+  "uid": "CHE-109.420.202",
+  "website": "https://bewehrungen.ch",
+  "company": {
+    "uid": "CHE-109.420.202",
+    "name": "Debrunner Acifer Bewehrungen AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Raiffeisenplatz 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Handel mit Stahl, Metallen und Kunststoffen sowie deren Verarbeitung, ferner die Konstruktion von bzw. der Handel mit Eisenwaren, Schrauben, Werkzeugen, Maschinen und weiteren technischen Artikeln. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen sowie Grundstücke erwerben, übertragen, verwalten und belasten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://bewehrungen.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "BAMTEC",
+        "description": "Bewehrungstechnologie for high-quality armature products",
+        "category": "product"
+      },
+      {
+        "name": "Top700",
+        "description": "Acciaio per cemento armato ad alta resistenza for high-strength reinforced concrete",
+        "category": "product"
+      },
+      {
+        "name": "Top12",
+        "description": "Acciaio d'armatura inossidabile for stainless steel armature",
+        "category": "product"
+      },
+      {
+        "name": "ACIGRIP 362 / ACIGRIP 462",
+        "description": "Acciai per cemento armato inossidabili for stainless steel reinforced concrete",
+        "category": "product"
+      },
+      {
+        "name": "PREZINC 500",
+        "description": "Acciaio per cemento armato zincato for galvanized reinforced concrete",
+        "category": "product"
+      },
+      {
+        "name": "MAGEX",
+        "description": "Acciaio per cemento armato smagnetizzato for demagnetized reinforced concrete",
+        "category": "product"
+      },
+      {
+        "name": "Reti metalliche",
+        "description": "Metallic meshes for armature",
+        "category": "product"
+      },
+      {
+        "name": "Reti metalliche zincate",
+        "description": "Galvanized metallic meshes for armature",
+        "category": "product"
+      },
+      {
+        "name": "Reti speciali",
+        "description": "Special meshes for armature",
+        "category": "product"
+      },
+      {
+        "name": "Distanziatori e accessori",
+        "description": "Spacers and accessories for armature",
+        "category": "product"
+      },
+      {
+        "name": "ACINOXplus",
+        "description": "Raccordi termoisolanti per solette a sbalzo for thermal insulation connections",
+        "category": "product"
+      },
+      {
+        "name": "BARTEC",
+        "description": "Giunzioni a vite for screw connections",
+        "category": "product"
+      },
+      {
+        "name": "ACITOP",
+        "description": "Elementi di ripresa dell'acciaio d'armatura for armature recovery elements",
+        "category": "product"
+      },
+      {
+        "name": "ACIDORN",
+        "description": "Spinotto per forze di taglio for shear force pins",
+        "category": "product"
+      },
+      {
+        "name": "PYRATOP",
+        "description": "Elementi di ripresa dell'acciaio d'armatura for armature recovery elements",
+        "category": "product"
+      },
+      {
+        "name": "Nexigen B500B",
+        "description": "High-strength reinforced concrete",
+        "category": "product"
+      },
+      {
+        "name": "forwa 2000",
+        "description": "Sistemi di collegamento for armature connections",
+        "category": "product"
+      },
+      {
+        "name": "PYRABAR",
+        "description": "Schraubbare Bewehrungsanschlüsse for screwable armature connections",
+        "category": "product"
+      },
+      {
+        "name": "PYRAFLEX",
+        "description": "Abschalbleche for formwork sheets",
+        "category": "product"
+      },
+      {
+        "name": "PYRAPAN",
+        "description": "Abschalkörbe for formwork baskets",
+        "category": "product"
+      },
+      {
+        "name": "Istruzioni per il montaggio",
+        "description": "Instructions for the assembly of products",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Construction industry",
+        "description": "Companies and individuals involved in building construction, civil engineering, and infrastructure projects"
+      },
+      {
+        "segment": "Architecture and engineering firms",
+        "description": "Firms that design and plan buildings, bridges, and other structures"
+      },
+      {
+        "segment": "Contractors and builders",
+        "description": "Companies and individuals that construct buildings, bridges, and other structures"
+      }
+    ],
+    "technologies": [
+      "BAMTEC",
+      "Top700",
+      "Top12",
+      "ACIGRIP 362 / ACIGRIP 462",
+      "PREZINC 500",
+      "MAGEX",
+      "ACINOXplus",
+      "BARTEC",
+      "ACITOP",
+      "ACIDORN",
+      "PYRATOP",
+      "Nexigen B500B",
+      "forwa 2000",
+      "PYRABAR",
+      "PYRAFLEX",
+      "PYRAPAN"
+    ],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "armature",
+      "reinforced concrete",
+      "stainless steel",
+      "galvanized",
+      "demagnetized",
+      "thermal insulation",
+      "screw connections",
+      "armature recovery elements",
+      "shear force pins",
+      "formwork sheets",
+      "formwork baskets"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11903
+}

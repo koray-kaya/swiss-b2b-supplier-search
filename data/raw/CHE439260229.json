@@ -1,0 +1,138 @@
+{
+  "uid": "CHE-439.260.229",
+  "website": "https://foto-lautenschlager.ch/",
+  "company": {
+    "uid": "CHE-439.260.229",
+    "name": "Foto Lautenschlager GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Schützengasse 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Fotofachgeschäftes. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an andern Unternehmen im In- und Ausland beteiligen sowie Grundstücke und Liegenschaften erwerben, verwalten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://foto-lautenschlager.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fotostudio",
+        "description": "Offers various photography services including business, composing, and portrait shooting",
+        "category": "service"
+      },
+      {
+        "name": "Passbild",
+        "description": "Provides passport photo services",
+        "category": "service"
+      },
+      {
+        "name": "Fotoservice",
+        "description": "Offers film development, archiving, printing, and framing services",
+        "category": "service"
+      },
+      {
+        "name": "Kameraservice",
+        "description": "Provides camera repair, sensor cleaning, and data recovery services",
+        "category": "service"
+      },
+      {
+        "name": "Workshop",
+        "description": "Offers photography workshops and courses",
+        "category": "service"
+      },
+      {
+        "name": "PhotoArt Gallery",
+        "description": "Displays and sells photographic art",
+        "category": "product"
+      },
+      {
+        "name": "Fotobücher",
+        "description": "Creates and sells photo books",
+        "category": "product"
+      },
+      {
+        "name": "Geschenksartikel",
+        "description": "Sells gift items related to photography",
+        "category": "product"
+      },
+      {
+        "name": "Equipment Sales",
+        "description": "Sells photography equipment and accessories",
+        "category": "product"
+      },
+      {
+        "name": "Mietservice",
+        "description": "Rents out photography equipment",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "People looking for photography services and products"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies needing photography services for advertising and marketing purposes"
+      },
+      {
+        "segment": "Art enthusiasts",
+        "description": "People interested in photographic art and collectibles"
+      }
+    ],
+    "technologies": [
+      "Film development",
+      "Digital printing",
+      "Camera repair",
+      "Sensor cleaning",
+      "Data recovery",
+      "Photography equipment sales"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Photography",
+      "Photostudio",
+      "Passport photos",
+      "Film development",
+      "Camera repair",
+      "Photo books",
+      "Gift items",
+      "Photography equipment",
+      "Workshops",
+      "Courses"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Sony",
+        "context": "partner"
+      },
+      {
+        "name": "Canon",
+        "context": "partner"
+      },
+      {
+        "name": "Leica",
+        "context": "partner"
+      },
+      {
+        "name": "Nikon",
+        "context": "partner"
+      },
+      {
+        "name": "Zeiss",
+        "context": "partner"
+      },
+      {
+        "name": "Swarovski Optik",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 11997
+}

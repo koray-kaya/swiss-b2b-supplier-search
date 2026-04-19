@@ -1,0 +1,111 @@
+{
+  "uid": "CHE-116.062.415",
+  "website": "https://www.immo-treuhand.ch/",
+  "company": {
+    "uid": "CHE-116.062.415",
+    "name": "Immo-Treuhand AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Vadianstrasse 37",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Durchführung von Treuhandgeschäften aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.immo-treuhand.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Verwaltung von Mietliegenschaften, einschließlich administrativer, technischer und organisatorischer Tätigkeiten",
+        "category": "service"
+      },
+      {
+        "name": "Portfolio Management",
+        "description": "Professionelles Management von Immobilienportfolios, einschließlich Effizienzsteigerung und Optimierung",
+        "category": "service"
+      },
+      {
+        "name": "Projektentwicklungen mit Erstvermietung",
+        "description": "Begleitung von Immobilienentwicklungen von der ersten Idee bis zur erfolgreichen Vermietung",
+        "category": "service"
+      },
+      {
+        "name": "Mietrecht und Steuerrecht",
+        "description": "Rechtliche Beratung in den Bereichen Mietrecht und Steuerrecht",
+        "category": "service"
+      },
+      {
+        "name": "Liegenschaftsbuchhaltung",
+        "description": "Buchhaltung und Abrechnung von Liegenschaften",
+        "category": "service"
+      },
+      {
+        "name": "Vermarktung von Immobilien",
+        "description": "Vermarktung von Immobilien, einschließlich Besichtigungsterminen und Wohnungsübergaben",
+        "category": "service"
+      },
+      {
+        "name": "Mieterportal",
+        "description": "Online-Portal für Mieter, um wichtige Anliegen schnell und unkompliziert zu erledigen",
+        "category": "product"
+      },
+      {
+        "name": "Immobilienangebote",
+        "description": "Angebote von Immobilien, einschließlich Wohnungen und Parkplätzen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Mieter",
+        "description": "Natürliche Personen, die eine Immobilie mieten"
+      },
+      {
+        "segment": "Gewerbliche Mieter",
+        "description": "Unternehmen, die eine Immobilie mieten"
+      },
+      {
+        "segment": "Immobilienbesitzer",
+        "description": "Natürliche oder juristische Personen, die eine Immobilie besitzen und verwalten lassen möchten"
+      },
+      {
+        "segment": "Investoren",
+        "description": "Natürliche oder juristische Personen, die in Immobilien investieren"
+      }
+    ],
+    "technologies": [
+      "Immobiliensoftware",
+      "Online-Portal-Technologie",
+      "Finanz- und Buchhaltungssysteme"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilienverwaltung",
+      "Portfolio Management",
+      "Projektentwicklungen",
+      "Mietrecht",
+      "Steuerrecht",
+      "Liegenschaftsbuchhaltung",
+      "Vermarktung von Immobilien",
+      "Mieterportal",
+      "Immobilienangebote"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Immo-Treuhand AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12102
+}

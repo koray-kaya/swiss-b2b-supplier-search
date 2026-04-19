@@ -1,0 +1,121 @@
+{
+  "uid": "CHE-114.781.870",
+  "website": "https://mosaik-agentur.ch",
+  "company": {
+    "uid": "CHE-114.781.870",
+    "name": "Mosaik GmbH, Agentur für Kommunikation und Organisation",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Apfelbergweg 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Beratung, Schulung, Coaching und Projektleitung in den Bereichen Kommunikation, Marketing, PR sowie Eventmanagement.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://mosaik-agentur.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Eventmanagement",
+        "description": "Planung und Umsetzung von Events wie Jubiläen, Tagungen und Teamevents",
+        "category": "service"
+      },
+      {
+        "name": "Projektleitung",
+        "description": "Führung von Projekten von der Konzeption bis zur Umsetzung",
+        "category": "service"
+      },
+      {
+        "name": "Kommunikationsmassnahmen",
+        "description": "Planung und Umsetzung von Kommunikationsmassnahmen wie Kampagnen und PR",
+        "category": "service"
+      },
+      {
+        "name": "Organisationsaufbau",
+        "description": "Aufbau und Begleitung von Organisationen und Geschäftsstellen",
+        "category": "service"
+      },
+      {
+        "name": "Berufswahl und Berufsbildung",
+        "description": "Unterstützung bei der Berufswahl und Berufsbildung durch Workshops und Berufsbesichtigungen",
+        "category": "service"
+      },
+      {
+        "name": "Employer Branding",
+        "description": "Aufbau und Pflege der Arbeitgebermarke durch gezielte Kommunikation und Events",
+        "category": "service"
+      },
+      {
+        "name": "Generationentalk",
+        "description": "Durchführung von Gesprächen zwischen Jung und Alt zur Förderung des Nachwuchses",
+        "category": "service"
+      },
+      {
+        "name": "Konzeption und Organisationsaufbau",
+        "description": "Erarbeitung von Konzepten und Aufbau von Organisationen und Geschäftsstellen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Unternehmen aus der Industrie und dem Dienstleistungssektor"
+      },
+      {
+        "segment": "Bildungseinrichtungen",
+        "description": "Schulen und Ausbildungsbetriebe"
+      },
+      {
+        "segment": "Finanzinstitute",
+        "description": "Banken und Sparkassen"
+      },
+      {
+        "segment": "Gewerbe- und Arbeitgeberverbände",
+        "description": "Verbände und Organisationen der Wirtschaft"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Eventmanagement",
+      "Projektleitung",
+      "Kommunikationsmassnahmen",
+      "Organisationsaufbau",
+      "Berufswahl",
+      "Berufsbildung",
+      "Employer Branding",
+      "Generationentalk",
+      "Konzeption",
+      "Unternehmenskommunikation"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Raiffeisen Schweiz",
+        "context": "Kunde"
+      },
+      {
+        "name": "Migros Luzern",
+        "context": "Partner"
+      },
+      {
+        "name": "Aepli Metallbau AG",
+        "context": "Kunde"
+      },
+      {
+        "name": "IBG Engineering AG",
+        "context": "Partner"
+      },
+      {
+        "name": "Briner AG",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 12003
+}

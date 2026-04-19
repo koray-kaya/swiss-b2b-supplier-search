@@ -1,0 +1,101 @@
+{
+  "uid": "CHE-108.752.363",
+  "website": "https://www.bogen-immobilien.ch/",
+  "company": {
+    "uid": "CHE-108.752.363",
+    "name": "Bogen Immobilien AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Turmgasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Halten sowie das Verwalten und Vermieten von Immobilien aller Art. Sie bezweckt zudem Projektentwicklung, Bebauung, Handel und Vermittlung von Immobilien. Die Gesellschaft kann im Übrigen alle Geschäfte tätigen welche geeignet sind, die Entwicklung des Unternehmens und die Erreichung des Gesellschaftszwecks zu fördern oder zu erleichtern. Die Gesellschaft kann sich an anderen Unternehmen im In- und Ausland beteiligen, solche finanzieren sowie Tochtergesellschaften und Zweigniederlassungen im In- und Ausland errichten. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen.",
+    "capital": 500000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bogen-immobilien.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "workspace9000",
+        "description": "Flexible coworking space for young entrepreneurs and businesses",
+        "category": "product"
+      },
+      {
+        "name": "Immobilienvermittlung",
+        "description": "Real estate brokerage services",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienvermarktung",
+        "description": "Real estate marketing services",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Real estate management services",
+        "category": "service"
+      },
+      {
+        "name": "Professionelle Immobilienfotografie",
+        "description": "Professional real estate photography services",
+        "category": "service"
+      },
+      {
+        "name": "Erstellung von Verkaufsdokumentationen",
+        "description": "Creation of sales documentation for real estate",
+        "category": "service"
+      },
+      {
+        "name": "Persönliche Beratung und Betreuung",
+        "description": "Personal consulting and support for real estate clients",
+        "category": "service"
+      },
+      {
+        "name": "Kaufmännische Immobilienverwaltung",
+        "description": "Commercial real estate management services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Young entrepreneurs",
+        "description": "Start-ups and small businesses looking for flexible office space"
+      },
+      {
+        "segment": "Small and medium-sized businesses",
+        "description": "Companies seeking commercial real estate solutions"
+      },
+      {
+        "segment": "Real estate investors",
+        "description": "Individuals and companies investing in rental properties"
+      }
+    ],
+    "technologies": [
+      "WiFi"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Coworking",
+      "Gewerbeimmobilien",
+      "Mietliegenschaften",
+      "Rendite-Liegenschaften",
+      "Immobilienverwaltung",
+      "Immobilienvermittlung",
+      "Immobilienvermarktung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Turm Kaffee",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 1811
+}

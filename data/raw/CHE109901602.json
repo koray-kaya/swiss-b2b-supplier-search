@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-109.901.602",
+  "website": "https://www.alco-elektroanlagen.ch/installationskontrollen",
+  "company": {
+    "uid": "CHE-109.901.602",
+    "name": "ALCO Installationskontrollen GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Burgstrasse 66",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Kontrolle von elektrischen Installationen. Die Gesellschaft kann sich an anderen Unternehmen beteiligen, im In- und Ausland Zweigniederlassungen errichten, Liegenschaften erwerben, verwalten und veräussern, Erfindungen, Patente und sonstige Immaterialgüterrechte auswerten und vermitteln sowie Kapitalanlagen aller Art erwerben, vermitteln und veräussern.",
+    "capital": 21000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.alco-elektroanlagen.ch/installationskontrollen"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Elektroinstallationen",
+        "description": "Installation of electrical systems for homes and industries",
+        "category": "product"
+      },
+      {
+        "name": "Service und Unterhalt",
+        "description": "Maintenance and repair services for electrical systems",
+        "category": "service"
+      },
+      {
+        "name": "Installationskontrollen",
+        "description": "Inspections of electrical installations",
+        "category": "service"
+      },
+      {
+        "name": "Beleuchtung / Lichtdesign",
+        "description": "Lighting design and installation services",
+        "category": "product"
+      },
+      {
+        "name": "Verteilanlagen / Steuerungen / KNX",
+        "description": "Distribution systems, control systems, and KNX installations",
+        "category": "product"
+      },
+      {
+        "name": "Ladestationen Elektro Auto",
+        "description": "Electric vehicle charging station installations",
+        "category": "product"
+      },
+      {
+        "name": "Netzwerk / IP Telefonie",
+        "description": "Network and IP telephony installations",
+        "category": "product"
+      },
+      {
+        "name": "Haushaltsgeräte",
+        "description": "Installation and maintenance of household appliances",
+        "category": "product"
+      },
+      {
+        "name": "Sprechanlagen / Sicherheitsanlagen",
+        "description": "Intercom and security system installations",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Residential",
+        "description": "Homeowners and residents"
+      },
+      {
+        "segment": "Commercial",
+        "description": "Businesses and industries"
+      },
+      {
+        "segment": "Industrial",
+        "description": "Industrial facilities and plants"
+      },
+      {
+        "segment": "Institutional",
+        "description": "Institutions and organizations"
+      }
+    ],
+    "technologies": [
+      "KNX",
+      "European Installation Bus (EIB)",
+      "IP Telefonie",
+      "Ethernet",
+      "Zumtobel Leuchten",
+      "Regent Leuchten",
+      "TKL Licht GmbH",
+      "Fluora Leuchten"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Elektroinstallationen",
+      "Service und Unterhalt",
+      "Installationskontrollen",
+      "Beleuchtung",
+      "Lichtdesign",
+      "Verteilanlagen",
+      "Steuerungen",
+      "KNX",
+      "Ladestationen",
+      "Elektro Auto",
+      "Netzwerk",
+      "IP Telefonie",
+      "Haushaltsgeräte",
+      "Sprechanlagen",
+      "Sicherheitsanlagen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "MIGROS",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 26,
+  "content_chars": 7667
+}

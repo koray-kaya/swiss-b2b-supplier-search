@@ -1,0 +1,114 @@
+{
+  "uid": "CHE-114.489.872",
+  "website": "https://fiducial.ch",
+  "company": {
+    "uid": "CHE-114.489.872",
+    "name": "FIDUCIAL Consulting GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Letzistrasse 25",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führung eines Treuhandbüros zur Erbringung von Dienstleistungen und Beratungen insbesondere in den Bereichen Buchhaltung, Kredit- und Versicherungsvermittlungen, Übersetzungen, Fahrzeuge, Treuhandschaft. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen beteiligen oder solche übernehmen sowie im In- und Ausland Liegenschaften erwerben, verwalten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://fiducial.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Comptabilité et gestion financière",
+        "description": "Gestion de la comptabilité, des salaires, de la TVA et des obligations fiscales",
+        "category": "service"
+      },
+      {
+        "name": "Fiscalité et planification fiscale",
+        "description": "Conseils et accompagnement en matière de fiscalité et de planification fiscale",
+        "category": "service"
+      },
+      {
+        "name": "Gestion sociale et administrative",
+        "description": "Gestion des aspects sociaux et administratifs de l'entreprise",
+        "category": "service"
+      },
+      {
+        "name": "Audit et contrôle",
+        "description": "Mission de contrôle, de vérification ou de revue des informations comptables",
+        "category": "service"
+      },
+      {
+        "name": "Création et transformation d'entreprises",
+        "description": "Accompagnement lors de la création, de la transformation ou de la liquidation d'une entreprise",
+        "category": "service"
+      },
+      {
+        "name": "Transmission et cessation d'entreprise",
+        "description": "Accompagnement lors de la transmission ou de la cessation d'une entreprise",
+        "category": "service"
+      },
+      {
+        "name": "Optimisation de l'organisation",
+        "description": "Conseils et accompagnement pour optimiser l'organisation de l'entreprise",
+        "category": "service"
+      },
+      {
+        "name": "Protection financière",
+        "description": "Assurance responsabilité civile professionnelle pour les clients",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Petites et très petites entreprises",
+        "description": "Entreprises de moins de 250 employés"
+      },
+      {
+        "segment": "Professionnels libéraux",
+        "description": "Personnes exerçant une profession libérale"
+      },
+      {
+        "segment": "Indépendants",
+        "description": "Personnes travaillant de manière indépendante"
+      },
+      {
+        "segment": "Associations",
+        "description": "Organisations à but non lucratif"
+      },
+      {
+        "segment": "Sociétés",
+        "description": "Entreprises de toutes tailles et de tous secteurs"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "comptabilité",
+      "fiscalité",
+      "gestion financière",
+      "gestion sociale",
+      "audit",
+      "contrôle",
+      "création d'entreprise",
+      "transformation d'entreprise",
+      "liquidation d'entreprise",
+      "transmission d'entreprise",
+      "cessation d'entreprise"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FIDUCIAL Holding SA",
+        "context": "group_member"
+      },
+      {
+        "name": "FIDUCIAL Staffing",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 11,
+  "content_chars": 11935
+}

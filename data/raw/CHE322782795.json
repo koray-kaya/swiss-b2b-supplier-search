@@ -1,0 +1,194 @@
+{
+  "uid": "CHE-322.782.795",
+  "website": "https://www.b2venture.vc",
+  "company": {
+    "uid": "CHE-322.782.795",
+    "name": "b2venture Advisor GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Unterstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen als Anlageberaterin bzw. als Vermögensverwalterin gemäss Art. 24 Abs. 2 i.V.m. Art. 17 Abs. 1 FINIG für kollektive Kapitalanlagen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.b2venture.vc"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Venture Capital Investment",
+        "description": "Investment in startups and early-stage companies",
+        "category": "service"
+      },
+      {
+        "name": "Portfolio Management",
+        "description": "Management of investments in portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Strategy Development",
+        "description": "Development of strategies for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Product Management",
+        "description": "Management of products and services for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Fundraising",
+        "description": "Assistance with fundraising for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Go-to-market Strategy",
+        "description": "Development of go-to-market strategies for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Finance and Accounting",
+        "description": "Financial and accounting services for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Operations Management",
+        "description": "Management of operations for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "HR and Talent Management",
+        "description": "Human resources and talent management services for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "Legal and Regulatory",
+        "description": "Legal and regulatory services for portfolio companies",
+        "category": "service"
+      },
+      {
+        "name": "ESG Consulting",
+        "description": "Environmental, social, and governance consulting services for portfolio companies",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Startups",
+        "description": "Early-stage companies in various industries"
+      },
+      {
+        "segment": "Growth-stage Companies",
+        "description": "Companies looking to scale and expand their operations"
+      },
+      {
+        "segment": "Venture-backed Companies",
+        "description": "Companies that have received venture capital investment"
+      },
+      {
+        "segment": "Technology Companies",
+        "description": "Companies in the technology sector, including software, hardware, and IT"
+      },
+      {
+        "segment": "Sustainable Companies",
+        "description": "Companies focused on environmental sustainability and social responsibility"
+      }
+    ],
+    "technologies": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Analytics",
+      "Cloud Computing",
+      "Internet of Things",
+      "Cybersecurity",
+      "Blockchain",
+      "Renewable Energy",
+      "Green Technology"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "ESG Certification"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Venture Capital",
+      "Startup Investing",
+      "Growth-stage Investing",
+      "Technology Investing",
+      "Sustainable Investing",
+      "ESG Investing",
+      "Portfolio Management",
+      "Strategy Development",
+      "Product Management",
+      "Fundraising",
+      "Go-to-market Strategy"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Aleph Farms",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Assemblean",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Atlas Metrics",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Blacklane",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Calvin Risk",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Demoboost",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Hive Robotics",
+        "context": "portfolio company"
+      },
+      {
+        "name": "LatticeFlow",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Marvel Fusion",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Nautica Technologies",
+        "context": "portfolio company"
+      },
+      {
+        "name": "PAVE Space",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Predium",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Raisin",
+        "context": "portfolio company"
+      },
+      {
+        "name": "SumUp",
+        "context": "portfolio company"
+      },
+      {
+        "name": "Uber",
+        "context": "acquirer of Blacklane"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 58,
+  "content_chars": 11858
+}

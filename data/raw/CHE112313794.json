@@ -1,0 +1,149 @@
+{
+  "uid": "CHE-112.313.794",
+  "website": "https://www.alea-iacta.ch",
+  "company": {
+    "uid": "CHE-112.313.794",
+    "name": "alea iacta AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rosenbergstrasse 85",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Beraten von Unternehmen und Institutionen in Strategie und Organisation und Anbieten von allen Dienstleistungen der integrierten Kommunikation, insbesondere die Bereiche Public Relations, Marketing und Werbung sowie Event-Kreation; ferner Führen und Beraten von Verbänden; Konzipieren und Realisieren von Projekten in Weiterbildung, Publizistik und Verlagswesen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen sowie im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.alea-iacta.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Strategie- und Kommunikationsberatung",
+        "description": "Beratungsdienstleistungen für Unternehmen in den Bereichen Strategie und Kommunikation",
+        "category": "service"
+      },
+      {
+        "name": "Verbandsmanagement",
+        "description": "Management-Dienstleistungen für Verbände und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Kreation und Organisation von Events",
+        "description": "Planung und Durchführung von Veranstaltungen und Events",
+        "category": "service"
+      },
+      {
+        "name": "Markenführung & Gestaltung",
+        "description": "Entwicklung und Umsetzung von Markenstrategien und -designs",
+        "category": "service"
+      },
+      {
+        "name": "Eventkreation & Eventmanagement",
+        "description": "Planung und Durchführung von Veranstaltungen und Events",
+        "category": "service"
+      },
+      {
+        "name": "Redaktion & Text",
+        "description": "Erstellung von Texten und Inhalten für Unternehmen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Geschäftsführung & Public Affairs",
+        "description": "Geschäftsführung und Public-Affairs-Dienstleistungen für Unternehmen und Organisationen",
+        "category": "service"
+      },
+      {
+        "name": "Web & Social Media",
+        "description": "Entwicklung und Umsetzung von Digitalstrategien und -lösungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Unternehmen mit weniger als 250 Mitarbeitern"
+      },
+      {
+        "segment": "Öffentliche Hand",
+        "description": "Behörden und öffentliche Einrichtungen"
+      },
+      {
+        "segment": "Non-Profit-Organisationen",
+        "description": "Organisationen ohne Gewinnstreben"
+      },
+      {
+        "segment": "Verbände",
+        "description": "Interessenverbände und Branchenverbände"
+      },
+      {
+        "segment": "Einzelpersonen",
+        "description": "Selbstständige und Freiberufler"
+      }
+    ],
+    "technologies": [
+      "SEO",
+      "Web-Entwicklung",
+      "Social-Media-Marketing",
+      "Content-Management",
+      "Event-Management-Software"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Kommunikation",
+      "Marketing",
+      "PR",
+      "Eventmanagement",
+      "Markenführung",
+      "Digitalstrategie",
+      "Content-Erstellung",
+      "Public Affairs"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Hälg Group",
+        "context": "Kunde"
+      },
+      {
+        "name": "Kliniken Valens",
+        "context": "Kunde"
+      },
+      {
+        "name": "Thurwerke AG",
+        "context": "Kunde"
+      },
+      {
+        "name": "Wienerberg Wohn- und Pflegehaus",
+        "context": "Kunde"
+      },
+      {
+        "name": "Schweizer KMU-Tag",
+        "context": "Kunde"
+      },
+      {
+        "name": "Universität St.Gallen",
+        "context": "Kunde"
+      },
+      {
+        "name": "Wirtschaft Region St.Gallen (WISG)",
+        "context": "Kunde"
+      },
+      {
+        "name": "PizolCare",
+        "context": "Kunde"
+      },
+      {
+        "name": "Schalter&Walter",
+        "context": "Partner"
+      },
+      {
+        "name": "Klub der guten Seiten",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 29,
+  "content_chars": 11753
+}

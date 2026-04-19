@@ -1,0 +1,102 @@
+{
+  "uid": "CHE-475.924.410",
+  "website": "https://www.hma-architekten.ch",
+  "company": {
+    "uid": "CHE-475.924.410",
+    "name": "HMA Architekten GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Lerchentalstrasse 2b",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Beratung, Planung und Ausführung von Aufgaben im Bereich Architektur, Betrieb eines Architekturbüros und Erbringen sämtlicher damit zusammenhängenden Dienstleistungen. Erbringung von Dienstleistungen in den Bereichen Marketing, Public Relations und Kommunikation. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hma-architekten.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Architektenleistungen",
+        "description": "Individuelle Planung und Ausführung von Architekturprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Vorprojekt",
+        "description": "Erstellung eines individuellen Vorprojekts auf die Bedürfnisse der Bauherrschaft abgestimmt",
+        "category": "service"
+      },
+      {
+        "name": "Bauprojekt",
+        "description": "Erstellung eines vollständigen Bauprojekts in enger Zusammenarbeit mit Behörden und Fachplanern",
+        "category": "service"
+      },
+      {
+        "name": "Ausführungsplanung",
+        "description": "Erstellung von Ausführungsplänen für Architektur- und Ausführungspläne",
+        "category": "service"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Begleitung des Bauprozesses bei Bedarf engmaschig für Qualität, die Bestand hat",
+        "category": "service"
+      },
+      {
+        "name": "Totalunternehmung",
+        "description": "Übernahme der kompletten Projektabwicklung von der ersten Skizze bis zur schlüsselfertigen Übergabe",
+        "category": "service"
+      },
+      {
+        "name": "CAD-Zeichnerleistungen",
+        "description": "Professionelle CAD-Zeichnerleistungen für Architektur- und Ausführungspläne",
+        "category": "service"
+      },
+      {
+        "name": "Architekten-Honorarrechner",
+        "description": "Unverbindliche Kostenschätzung für Architektenleistungen auf Basis des Bauvolumens und der gewünschten SIA-Leistungsphasen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Bauherren",
+        "description": "Eigentümer von Einfamilienhäusern, Mehrfamilienhäusern und anderen privaten Immobilien"
+      },
+      {
+        "segment": "Gewerbliche Bauherren",
+        "description": "Unternehmen und Institutionen, die gewerbliche Immobilien errichten oder sanieren"
+      },
+      {
+        "segment": "Öffentliche Bauherren",
+        "description": "Öffentliche Einrichtungen und Behörden, die öffentliche Gebäude und Anlagen errichten oder sanieren"
+      }
+    ],
+    "technologies": [
+      "CAD-Software",
+      "Architektur-Software",
+      "Bauprojektmanagement-Software"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "SIA-Zertifizierung"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Architektur",
+      "Bauprojekt",
+      "Vorprojekt",
+      "Ausführungsplanung",
+      "Bauleitung",
+      "Totalunternehmung",
+      "CAD-Zeichnerleistungen",
+      "Nachhaltigkeit",
+      "Architekten-Honorarrechner"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 5728
+}

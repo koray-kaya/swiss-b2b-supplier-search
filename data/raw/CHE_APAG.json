@@ -1,0 +1,66 @@
+{
+  "uid": "CHE-_AP.AG.",
+  "website": "https://www.apag-personalplanung.ch",
+  "company": {
+    "uid": "CHE-_AP.AG.",
+    "name": "personnel planning recruitment St. Gallen",
+    "website_url": "https://www.apag-personalplanung.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Personalberatung",
+        "description": "Beratungsdienstleistungen für Personalplanung und -vermittlung",
+        "category": "service"
+      },
+      {
+        "name": "Temporärarbeit",
+        "description": "Vermittlung von temporären Arbeitskräften",
+        "category": "service"
+      },
+      {
+        "name": "Personalplanung",
+        "description": "Planung und Organisation von Personalprozessen",
+        "category": "service"
+      },
+      {
+        "name": "Beteiligungskapital",
+        "description": "Bereitstellung von Kapital für Unternehmensgründungen oder -erweiterungen",
+        "category": "product"
+      },
+      {
+        "name": "Backoffice-Dienstleistungen",
+        "description": "Administrative Unterstützung für Unternehmen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Mittelstand",
+        "description": "Unternehmen mit 10-500 Mitarbeitern"
+      },
+      {
+        "segment": "Kleinunternehmen",
+        "description": "Unternehmen mit weniger als 10 Mitarbeitern"
+      },
+      {
+        "segment": "Großunternehmen",
+        "description": "Unternehmen mit mehr als 500 Mitarbeitern"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Personalberatung",
+      "Temporärarbeit",
+      "Personalplanung",
+      "Beteiligungskapital",
+      "Backoffice-Dienstleistungen"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 5,
+  "content_chars": 3720
+}

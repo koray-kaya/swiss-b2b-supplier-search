@@ -1,0 +1,127 @@
+{
+  "uid": "CHE-113.315.933",
+  "website": "https://cofox.ch/",
+  "company": {
+    "uid": "CHE-113.315.933",
+    "name": "Cofox Office- und Bürotechnik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bionstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Handel mit Bürogeräten und Büromaterialien aller Art, EDV-Dienstleistungen und Beratungen in Zusammenhang mit Büroorganisation; kann Grundstücke erwerben, weiterveräussern sowie mieten und vermieten, Zweigniederlassungen im In- oder Ausland errichten und sich an anderen Unternehmungen beteiligen sowie Patente und Lizenzen erwerben und verwalten.",
+    "capital": 250000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://cofox.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Druck- und Scanlösungen",
+        "description": "Bürotechnik-Lösungen für Drucken und Scannen",
+        "category": "product"
+      },
+      {
+        "name": "Softwarelösungen",
+        "description": "Intelligente Softwarelösungen für Druck und Dokumente",
+        "category": "product"
+      },
+      {
+        "name": "COFOXBOX",
+        "description": "Eine Software für Datensicherheit und Bürotechnik",
+        "category": "product"
+      },
+      {
+        "name": "Beratung und Analysen",
+        "description": "Beratung und Analyse für Bürotechnik und Digitalisierung",
+        "category": "service"
+      },
+      {
+        "name": "Services",
+        "description": "Bürotechnik-Services wie Geräteservice und Support",
+        "category": "service"
+      },
+      {
+        "name": "Occasionen",
+        "description": "Gebrauchte Bürotechnik-Geräte",
+        "category": "product"
+      },
+      {
+        "name": "Office Shop",
+        "description": "Online-Shop für Bürotechnik und Zubehör",
+        "category": "product"
+      },
+      {
+        "name": "Fleet Management",
+        "description": "Software-Lösung für das Management von Druckgeräten",
+        "category": "product"
+      },
+      {
+        "name": "COFOX Fleet Management",
+        "description": "Software-Lösung für das Management von Druckgeräten",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Kleine und mittelständische Unternehmen"
+      },
+      {
+        "segment": "Schulen",
+        "description": "Bildungseinrichtungen"
+      },
+      {
+        "segment": "Verwaltungen",
+        "description": "Öffentliche Verwaltungen"
+      },
+      {
+        "segment": "internationale Unternehmen",
+        "description": "Große Unternehmen mit internationaler Ausrichtung"
+      }
+    ],
+    "technologies": [
+      "Teamviewer",
+      "Anydesk",
+      "Princity-Agent",
+      "SNMP",
+      "NPAP",
+      "HTTP",
+      "HTTPS",
+      "SSL/TLS"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO/IEC 27001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Bürotechnik",
+      "Druck- und Scanlösungen",
+      "Softwarelösungen",
+      "Digitalisierung",
+      "Datensicherheit",
+      "Fleet Management",
+      "COFOXBOX"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Princity",
+        "context": "partner"
+      },
+      {
+        "name": "Faigle AG",
+        "context": "partner"
+      },
+      {
+        "name": "ITS Group",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 18,
+  "content_chars": 12047
+}

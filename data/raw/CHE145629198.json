@@ -1,0 +1,127 @@
+{
+  "uid": "CHE-145.629.198",
+  "website": "https://maederimholz.ch/",
+  "company": {
+    "uid": "CHE-145.629.198",
+    "name": "Mäder Imholz Architektur GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Burgstrasse 45",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb eines Architekturbüros, insbesondere Projektierung und Ausführung von Bauten jeglicher Art, Umbau- und Renovationsarbeiten, Möbeldesign sowie Beratungen, Gestaltungen und Realisierungen im Innen- und Aussenbereich. Des Weiteren bezweckt die Gesellschaft die Entwicklung, die Herstellung und den Vertrieb von zugehörigen Produkten sowie den Handel mit Waren aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://maederimholz.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Architekturplanung",
+        "description": "Planung und Realisierung von Architekturprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Innenarchitektur",
+        "description": "Planung und Gestaltung von Innenräumen",
+        "category": "service"
+      },
+      {
+        "name": "Umbau und Renovation",
+        "description": "Planung und Ausführung von Umbau- und Renovationsprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Neubau",
+        "description": "Planung und Realisierung von Neubauvorhaben",
+        "category": "service"
+      },
+      {
+        "name": "Raumkonzept",
+        "description": "Erstellung von Raumkonzepten für Büros und Wohnräume",
+        "category": "service"
+      },
+      {
+        "name": "Farb- und Materialkonzept",
+        "description": "Erstellung von Farb- und Materialkonzepten für Innenräume",
+        "category": "service"
+      },
+      {
+        "name": "Grundrisskonzept",
+        "description": "Erstellung von Grundrisskonzepten für Wohn- und Gewerberäume",
+        "category": "service"
+      },
+      {
+        "name": "Büroplanung",
+        "description": "Planung und Gestaltung von Büroeinrichtungen",
+        "category": "service"
+      },
+      {
+        "name": "Wohnungsumbau",
+        "description": "Planung und Ausführung von Wohnungsumbauten",
+        "category": "service"
+      },
+      {
+        "name": "Hausumbau",
+        "description": "Planung und Ausführung von Hausumbauten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Haushalte",
+        "description": "Eigentümer von Einfamilienhäusern und Wohnungen"
+      },
+      {
+        "segment": "Gewerbe und Industrie",
+        "description": "Unternehmen und Institutionen mit Bedarf an Architektur- und Innenarchitekturleistungen"
+      },
+      {
+        "segment": "Öffentliche Einrichtungen",
+        "description": "Schulen, Kindergärten und andere öffentliche Einrichtungen"
+      }
+    ],
+    "technologies": [
+      "AutoCAD",
+      "SketchUp",
+      "Adobe Creative Suite"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "SN 50500-1"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Architektur",
+      "Innenarchitektur",
+      "Umbau",
+      "Renovation",
+      "Neubau",
+      "Raumkonzept",
+      "Farb- und Materialkonzept",
+      "Grundrisskonzept",
+      "Büroplanung",
+      "Wohnungsumbau",
+      "Hausumbau"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Harder Spreyermann Architekten",
+        "context": "partner"
+      },
+      {
+        "name": "Kaufmann Oberholzer",
+        "context": "partner"
+      },
+      {
+        "name": "Lista Office LO",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 24,
+  "content_chars": 11776
+}

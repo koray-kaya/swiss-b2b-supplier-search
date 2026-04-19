@@ -1,0 +1,147 @@
+{
+  "uid": "CHE-105.966.933",
+  "website": "https://www.haug.ch/de/index.html",
+  "company": {
+    "uid": "CHE-105.966.933",
+    "name": "HAUG Sauer Kompressoren AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Industriestrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Fabrikation von Maschinen sowie Handel mit Fertigfabrikaten der Maschinenbranche sowie Beteiligung an anderen Unternehmungen. Die Gesellschaft kann Grundstücke erwerben sowie Zweigniederlassungen im In- und Ausland errichten.",
+    "capital": 900000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.haug.ch/de/index.html"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "HAUG.Pluto",
+        "description": "Gas compressor with a power range of 0.5 - 2.2 kW",
+        "category": "product"
+      },
+      {
+        "name": "HAUG.Mercure",
+        "description": "Gas compressor with a power range of 3.0 - 5.5 kW",
+        "category": "product"
+      },
+      {
+        "name": "HAUG.Neptune",
+        "description": "Gas compressor with a power range of 2.0 - 7.5 kW",
+        "category": "product"
+      },
+      {
+        "name": "HAUG.Sirius",
+        "description": "Gas compressor with a power range of 7.5 - 30 kW",
+        "category": "product"
+      },
+      {
+        "name": "OEM compressors",
+        "description": "Customized compressors for gas recovery and recompression",
+        "category": "product"
+      },
+      {
+        "name": "HAUG piston compressors",
+        "description": "Air compressors with a power range of 0.37 - 30 kW",
+        "category": "product"
+      },
+      {
+        "name": "HAUG.Uranus scroll-compressors",
+        "description": "Air compressors with a scroll design",
+        "category": "product"
+      },
+      {
+        "name": "MARK screw compressors",
+        "description": "Oil-free and oil-lubricated screw compressors",
+        "category": "product"
+      },
+      {
+        "name": "Technical support",
+        "description": "Assistance with compressor maintenance and repair",
+        "category": "service"
+      },
+      {
+        "name": "Spare parts sales",
+        "description": "Sales of replacement parts for compressors",
+        "category": "service"
+      },
+      {
+        "name": "Commissioning",
+        "description": "Installation and startup of compressors",
+        "category": "service"
+      },
+      {
+        "name": "Maintenance",
+        "description": "Regular maintenance of compressors",
+        "category": "service"
+      },
+      {
+        "name": "Repairs",
+        "description": "Repair of compressors",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industry",
+        "description": "Manufacturing and processing industries"
+      },
+      {
+        "segment": "Medicine",
+        "description": "Hospitals and medical research institutions"
+      },
+      {
+        "segment": "Chemical industry",
+        "description": "Chemical processing and production"
+      },
+      {
+        "segment": "Energy and gas supply",
+        "description": "Power plants and gas distribution companies"
+      },
+      {
+        "segment": "Research institutions",
+        "description": "Universities and research centers"
+      }
+    ],
+    "technologies": [
+      "Kolbenkompressoren",
+      "Scroll-Kompressoren",
+      "Schraubenkompressoren",
+      "Ölfreie Kompressoren",
+      "Gasdichte Kompressoren",
+      "CNC milling",
+      "SAP ERP"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Kompressoren",
+      "Druckluft",
+      "Gasverdichtung",
+      "Ölfreie Kompressoren",
+      "Gasdichte Kompressoren",
+      "Kolbenkompressoren",
+      "Scroll-Kompressoren",
+      "Schraubenkompressoren"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "CERN",
+        "context": "customer"
+      },
+      {
+        "name": "Sauer Compressors Group",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12092
+}

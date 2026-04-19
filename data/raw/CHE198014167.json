@@ -1,0 +1,134 @@
+{
+  "uid": "CHE-198.014.167",
+  "website": "https://bauplannaturag.ch/",
+  "company": {
+    "uid": "CHE-198.014.167",
+    "name": "Bauplan Natur AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Gaiserwaldweg 56",
+    "address_city": "Abtwil SG",
+    "address_zip": "9030",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Architekturdienstleistungen. Neben entwurfsarchitektonischen Leistungen bezweckt die Gesellschaft die Erstellung energieautarker Gebäude und den Bau nach harmonikalen Grundsätzen. Daneben investiert die Gesellschaft in Liegenschaften, Anlagen und Betriebe, welche der Grundversorgung mit Lebensmitteln dienen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://bauplannaturag.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Architektur Dienstleistungen",
+        "description": "Comprehensive architectural services from feasibility studies to construction completion",
+        "category": "service"
+      },
+      {
+        "name": "Harmonikales Bauen",
+        "description": "Harmonious building design and construction services",
+        "category": "service"
+      },
+      {
+        "name": "Holzbau",
+        "description": "Wooden building construction services",
+        "category": "service"
+      },
+      {
+        "name": "Umbauten",
+        "description": "Renovation and refurbishment services",
+        "category": "service"
+      },
+      {
+        "name": "Energieautarke Gebäude",
+        "description": "Energy-independent building design and construction services",
+        "category": "service"
+      },
+      {
+        "name": "Baubiologie",
+        "description": "Building biology services for healthy and sustainable buildings",
+        "category": "service"
+      },
+      {
+        "name": "Landwirtschaft",
+        "description": "Agricultural services including farm management and consulting",
+        "category": "service"
+      },
+      {
+        "name": "Agroforst",
+        "description": "Agroforestry services including tree planting and management",
+        "category": "service"
+      },
+      {
+        "name": "Agrotourismus",
+        "description": "Agricultural tourism services including farm stays and workshops",
+        "category": "service"
+      },
+      {
+        "name": "Vorträge",
+        "description": "Lectures and workshops on various topics including numerology and sustainable building",
+        "category": "service"
+      },
+      {
+        "name": "Die Zahlenmatrix des Lebens",
+        "description": "Book on numerology and its applications in various fields",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private homeowners",
+        "description": "Individuals looking for architectural and construction services for their homes"
+      },
+      {
+        "segment": "Farmers and agricultural businesses",
+        "description": "Agricultural enterprises seeking consulting and management services"
+      },
+      {
+        "segment": "Environmentally conscious consumers",
+        "description": "Individuals and businesses prioritizing sustainable and eco-friendly practices"
+      },
+      {
+        "segment": "Health-oriented individuals",
+        "description": "People interested in healthy living and sustainable building practices"
+      }
+    ],
+    "technologies": [
+      "Holzbau",
+      "Lehm",
+      "Geometrie",
+      "Numerologie",
+      "Harmonikales Bauen",
+      "Energieautarke Systeme"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Architektur",
+      "Holzbau",
+      "Umbauten",
+      "Energieautarke Gebäude",
+      "Landwirtschaft",
+      "Agroforst",
+      "Agrotourismus",
+      "Numerologie",
+      "Harmonikales Bauen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "La Prisette SA",
+        "context": "group_member"
+      },
+      {
+        "name": "Ne'Na'Na",
+        "context": "partner"
+      },
+      {
+        "name": "Google",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 13,
+  "content_chars": 6393
+}

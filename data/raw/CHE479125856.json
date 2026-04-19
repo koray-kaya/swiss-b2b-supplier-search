@@ -1,0 +1,214 @@
+{
+  "uid": "CHE-479.125.856",
+  "website": "https://digitalisto.ch/",
+  "company": {
+    "uid": "CHE-479.125.856",
+    "name": "Digitalisto GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Haggenstrasse 88",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Beratung von Unternehmen sowie die Erbringung von Dienstleistungen insbesondere im Bereich Marketing (Digital-, Online-Marketing, Marketing-Automation und E-Commerce) und im Bereich Unternehmensstrategie. Weiter bezweckt die Gesellschaft den Handel mit Waren aller Art sowie den Aufbau und das Betreiben von Online-Shops. Die Gesellschaft kann sich an anderen Unternehmen irgendwelcher Art im In- und Ausland beteiligen, solche gründen, übernehmen und mit ihnen fusionieren, Liegenschaften und Immaterialgüterrechte im In- und Ausland erwerben, verwalten, belasten und veräussern, Zweigniederlassungen im In- und Ausland errichten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 21000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://digitalisto.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "E-Commerce-Lösungen",
+        "description": "Flexible, kosteneffiziente E-Commerce-Lösungen, die wachsen, wenn dein Business wächst",
+        "category": "product"
+      },
+      {
+        "name": "Marketing",
+        "description": "Kombination aus cleverem Storytelling und messerscharfen Kampagnen",
+        "category": "service"
+      },
+      {
+        "name": "Content-Services",
+        "description": "Erstellung von Inhalten, die deine Marke stärken",
+        "category": "service"
+      },
+      {
+        "name": "Social Media",
+        "description": "Erstellung und Betreuung von Social Media-Kanälen",
+        "category": "service"
+      },
+      {
+        "name": "Web- und Online-Dienste",
+        "description": "SEO-Optimierung und benutzerfreundliche Webentwicklung",
+        "category": "service"
+      },
+      {
+        "name": "Design & Branding",
+        "description": "Visuelle Konzepte, die deine Marke stärken",
+        "category": "service"
+      },
+      {
+        "name": "Business Support & Beratung",
+        "description": "Struktur fürs Wachstum und Klarheit für deinen Alltag",
+        "category": "service"
+      },
+      {
+        "name": "Google Ads",
+        "description": "Erstellung und Betreuung von Google Ads-Kampagnen",
+        "category": "service"
+      },
+      {
+        "name": "SEO",
+        "description": "Suchmaschinenoptimierung, um deine Sichtbarkeit zu erhöhen",
+        "category": "service"
+      },
+      {
+        "name": "Analytics",
+        "description": "Analyse von Daten, um deine Marketingstrategie zu optimieren",
+        "category": "service"
+      },
+      {
+        "name": "E-Mail Marketing",
+        "description": "Erstellung und Betreuung von E-Mail-Marketing-Kampagnen",
+        "category": "service"
+      },
+      {
+        "name": "CRO",
+        "description": "Conversion Rate Optimierung, um deine Website zu optimieren",
+        "category": "service"
+      },
+      {
+        "name": "Website",
+        "description": "Erstellung und Betreuung von Websites",
+        "category": "product"
+      },
+      {
+        "name": "Online-Shop",
+        "description": "Erstellung und Betreuung von Online-Shops",
+        "category": "product"
+      },
+      {
+        "name": "Branding",
+        "description": "Erstellung von Markenidentitäten",
+        "category": "service"
+      },
+      {
+        "name": "Print",
+        "description": "Erstellung von Print-Materialien",
+        "category": "service"
+      },
+      {
+        "name": "Video",
+        "description": "Erstellung von Videos",
+        "category": "service"
+      },
+      {
+        "name": "Fotografie",
+        "description": "Erstellung von Fotografien",
+        "category": "service"
+      },
+      {
+        "name": "Animation",
+        "description": "Erstellung von Animationsvideos",
+        "category": "service"
+      },
+      {
+        "name": "Automatisierungen",
+        "description": "Automatisierung von Prozessen",
+        "category": "service"
+      },
+      {
+        "name": "Schnittstellen",
+        "description": "Erstellung von Schnittstellen",
+        "category": "service"
+      },
+      {
+        "name": "Business-Sparring",
+        "description": "Strategische Beratung für Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Fullfillment",
+        "description": "Logistische Abwicklung von Bestellungen",
+        "category": "service"
+      },
+      {
+        "name": "Galaxus-Listing",
+        "description": "Erstellung und Betreuung von Galaxus-Listings",
+        "category": "service"
+      },
+      {
+        "name": "App Entwicklung",
+        "description": "Erstellung von Apps",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Kleine und mittelständische Unternehmen"
+      },
+      {
+        "segment": "Unternehmer",
+        "description": "Selbstständige und Unternehmer"
+      },
+      {
+        "segment": "Marketingabteilungen",
+        "description": "Marketingabteilungen von Unternehmen"
+      }
+    ],
+    "technologies": [
+      "Google Ads",
+      "SEO",
+      "Analytics",
+      "E-Mail Marketing",
+      "CRO",
+      "WordPress",
+      "Shopify",
+      "Galaxus",
+      "Facebook Ads",
+      "Instagram Ads"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Digital Marketing",
+      "E-Commerce",
+      "Marketing",
+      "Content Creation",
+      "Social Media",
+      "Webentwicklung",
+      "SEO",
+      "Analytics",
+      "Google Ads",
+      "Facebook Ads",
+      "Instagram Ads"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Fairservice GmbH",
+        "context": "Kunde"
+      },
+      {
+        "name": "Gesund Natürlich",
+        "context": "Kunde"
+      },
+      {
+        "name": "Auto Lang",
+        "context": "Kunde"
+      },
+      {
+        "name": "Spielmix",
+        "context": "Kunde"
+      },
+      {
+        "name": "Proteinjäger",
+        "context": "Kunde"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 9280
+}

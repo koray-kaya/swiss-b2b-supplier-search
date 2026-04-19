@@ -1,0 +1,82 @@
+{
+  "uid": "CHE-184.619.826",
+  "website": "https://www.hellasgreekfood-sg.ch/",
+  "company": {
+    "uid": "CHE-184.619.826",
+    "name": "Hellas Greek Food GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Buchentalstrasse 18",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen im Gastronomie- und Hotelgewerbe sowie Herstellung von als auch Handel mit Lebensmitteln und Getränken. Die Gesellschaft kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hellasgreekfood-sg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Greek Food",
+        "description": "Traditional Greek cuisine for takeaway or delivery",
+        "category": "product"
+      },
+      {
+        "name": "Tischreservierung",
+        "description": "Table reservation service for in-restaurant dining",
+        "category": "service"
+      },
+      {
+        "name": "Lieferdienst",
+        "description": "Food delivery service to customers' homes",
+        "category": "service"
+      },
+      {
+        "name": "Abholung",
+        "description": "Food pickup service from the restaurant",
+        "category": "service"
+      },
+      {
+        "name": "Online-Bestellung",
+        "description": "Online ordering system for food and drinks",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "People ordering food for personal consumption"
+      },
+      {
+        "segment": "Families",
+        "description": "Families ordering food for home consumption"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies ordering food for events or meetings"
+      }
+    ],
+    "technologies": [
+      "Online-Bestellungsanwendung",
+      "Kredit- und Debitkartenverarbeitung",
+      "Mobile Apps (App Store, Google Play)"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Greek Food",
+      "Takeaway",
+      "Delivery",
+      "Table Reservation",
+      "Online Ordering",
+      "Food Service",
+      "Restaurant"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 11916
+}

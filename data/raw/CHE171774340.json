@@ -1,0 +1,84 @@
+{
+  "uid": "CHE-171.774.340",
+  "website": "https://iotaccelerator.ch",
+  "company": {
+    "uid": "CHE-171.774.340",
+    "name": "IoT Accelerator GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Peter-und-Paul-Strasse 37",
+    "address_city": "St. Gallen",
+    "address_zip": "9010",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Beratungsdienstleistungen und Projektbearbeitungen, insbesondere in der Kommunikations-, Datenmanagement- und Technologiebranche sowie Import, Export und Handel mit Sensoren und anderen elektronischen Geräten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://iotaccelerator.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "BeerIoTech",
+        "description": "A LoRa-based sensor solution for breweries to track beer kegs and improve decision-making",
+        "category": "product"
+      },
+      {
+        "name": "Decision Intelligence",
+        "description": "A service to provide insights and support decision-making for breweries and restaurants",
+        "category": "service"
+      },
+      {
+        "name": "Beratung & Workshops",
+        "description": "Consulting and workshop services to support businesses in digitalization and decision-making",
+        "category": "service"
+      },
+      {
+        "name": "Restaurant Projekt",
+        "description": "A project to support restaurants in improving customer satisfaction and decision-making",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Breweries",
+        "description": "Companies that produce and distribute beer"
+      },
+      {
+        "segment": "Restaurants",
+        "description": "Establishments that serve food and drinks to customers"
+      },
+      {
+        "segment": "Bars",
+        "description": "Establishments that serve drinks to customers"
+      },
+      {
+        "segment": "Hotels",
+        "description": "Establishments that provide accommodation and services to guests"
+      }
+    ],
+    "technologies": [
+      "LoRa",
+      "Low Power Wide Area Networks",
+      "Blockchain",
+      "Industrie 4.0",
+      "GPS",
+      "Geo-Fencing"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "IoT",
+      "Digitalization",
+      "Decision Intelligence",
+      "LoRa",
+      "BeerIoTech",
+      "Restaurant Projekt",
+      "Beratung & Workshops"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 8254
+}

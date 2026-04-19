@@ -1,0 +1,91 @@
+{
+  "uid": "CHE-114.947.231",
+  "website": "https://dileis.ch",
+  "company": {
+    "uid": "CHE-114.947.231",
+    "name": "Dileis GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Mövenstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen in den Bereichen Fassaden-, Metall- und Glasbau, insbesondere Ausführung von Projektierungs-, Beratungs- und Planungsarbeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://dileis.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fassadenbau",
+        "description": "Development and construction of facades in glass and metal",
+        "category": "service"
+      },
+      {
+        "name": "Metallbau",
+        "description": "Metal construction services",
+        "category": "service"
+      },
+      {
+        "name": "Glasbau",
+        "description": "Glass construction services",
+        "category": "service"
+      },
+      {
+        "name": "Beratung und Planung",
+        "description": "Consulting and planning services for facades and construction projects",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Architekten",
+        "description": "Architects"
+      },
+      {
+        "segment": "Generalunternehmer",
+        "description": "General contractors"
+      },
+      {
+        "segment": "Metallbauer",
+        "description": "Metal builders"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Building owners"
+      },
+      {
+        "segment": "Fassadenbauer",
+        "description": "Facade builders"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Fassadenbau",
+      "Metallbau",
+      "Glasbau",
+      "Beratung",
+      "Planung",
+      "Architekten",
+      "Generalunternehmer",
+      "Bauherren"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Bühler AG",
+        "context": "customer"
+      },
+      {
+        "name": "Baukontor Architekten",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 1220
+}

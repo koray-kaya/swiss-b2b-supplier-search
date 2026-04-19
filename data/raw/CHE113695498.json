@@ -1,0 +1,178 @@
+{
+  "uid": "CHE-113.695.498",
+  "website": "https://www.bechinger.ch",
+  "company": {
+    "uid": "CHE-113.695.498",
+    "name": "Bechinger Spezialitäten-Metzgerei AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "St. Georgenstrasse 76",
+    "address_city": "St. Gallen",
+    "address_zip": "9011",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb einer Spezialitätenmetzgerei. Die Gesellschaft kann sich an anderen Unternehmungen beteiligen, gleichartige oder verwandte Unternehmen erwerben oder errichten, Grundstücke erwerben, verkaufen und belasten sowie Zweigniederlassungen im In- und Ausland errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bechinger.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Rindfleischspiess mit Pfeffermarinade",
+        "description": "A type of beef skewer with pepper marinade",
+        "category": "product"
+      },
+      {
+        "name": "Lammspiess mit Kräuter Knoblauchmarinade",
+        "description": "A type of lamb skewer with herb and garlic marinade",
+        "category": "product"
+      },
+      {
+        "name": "Pouletspiess mit Orangenmarinade",
+        "description": "A type of chicken skewer with orange marinade",
+        "category": "product"
+      },
+      {
+        "name": "Pouletspiess mit Curry-Sesammarinade",
+        "description": "A type of chicken skewer with curry and sesame marinade",
+        "category": "product"
+      },
+      {
+        "name": "Lemonspiess vom Schweinsnierstück",
+        "description": "A type of pork skewer with lemon",
+        "category": "product"
+      },
+      {
+        "name": "Schweinsfiletspiess mit Pfeffermarinade",
+        "description": "A type of pork fillet skewer with pepper marinade",
+        "category": "product"
+      },
+      {
+        "name": "Lammhackfleischspiess",
+        "description": "A type of lamb mince skewer",
+        "category": "product"
+      },
+      {
+        "name": "Kalbfleischspiess mit Kräutermarinade",
+        "description": "A type of veal skewer with herb marinade",
+        "category": "product"
+      },
+      {
+        "name": "Rindshohrücken mit Pfeffermarinade",
+        "description": "A type of beef back with pepper marinade",
+        "category": "product"
+      },
+      {
+        "name": "Costini mit Honigmarinade",
+        "description": "A type of costini with honey marinade",
+        "category": "product"
+      },
+      {
+        "name": "Pouletschenkelsteak gewürzt",
+        "description": "A type of chicken thigh steak with seasoning",
+        "category": "product"
+      },
+      {
+        "name": "Pouletjägersteak gewürzt",
+        "description": "A type of chicken hunter steak with seasoning",
+        "category": "product"
+      },
+      {
+        "name": "Rindshamburger",
+        "description": "A type of beef hamburger",
+        "category": "product"
+      },
+      {
+        "name": "Salsiccia",
+        "description": "A type of Italian sausage",
+        "category": "product"
+      },
+      {
+        "name": "Merguez",
+        "description": "A type of North African sausage",
+        "category": "product"
+      },
+      {
+        "name": "Ratsherren-Schüblig",
+        "description": "A type of Swiss sausage",
+        "category": "product"
+      },
+      {
+        "name": "St.Galler Stumpen",
+        "description": "A type of Swiss sausage",
+        "category": "product"
+      },
+      {
+        "name": "St.Galler OLMA-Bratwurst",
+        "description": "A type of Swiss sausage",
+        "category": "product"
+      },
+      {
+        "name": "Kinderfest-Bratwurst",
+        "description": "A type of children's festival sausage",
+        "category": "product"
+      },
+      {
+        "name": "Chinoise",
+        "description": "A type of Asian-style grill dish",
+        "category": "product"
+      },
+      {
+        "name": "Tischgrill",
+        "description": "A type of table grill",
+        "category": "product"
+      },
+      {
+        "name": "Bourguignonne",
+        "description": "A type of French stew",
+        "category": "product"
+      },
+      {
+        "name": "Fleischlieferung",
+        "description": "Meat delivery service",
+        "category": "service"
+      },
+      {
+        "name": "Gutschein-Bestellung",
+        "description": "Gift voucher ordering service",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private individuals",
+        "description": "People buying meat products for personal consumption"
+      },
+      {
+        "segment": "Restaurants and catering services",
+        "description": "Businesses buying meat products for resale or use in their establishments"
+      },
+      {
+        "segment": "Event organizers",
+        "description": "Companies or individuals organizing events and needing meat products for their guests"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Metzgerei",
+      "Fleisch",
+      "Wurst",
+      "Grill",
+      "Chinoise",
+      "Tischgrill",
+      "Schwein",
+      "Rind",
+      "Lamm",
+      "Kalb",
+      "Poulet",
+      "Spezialitäten"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 10,
+  "content_chars": 6511
+}

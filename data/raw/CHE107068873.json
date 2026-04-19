@@ -1,0 +1,156 @@
+{
+  "uid": "CHE-107.068.873",
+  "website": "https://www.eurotreuhand.com",
+  "company": {
+    "uid": "CHE-107.068.873",
+    "name": "Euro Treuhand Hospitality Consulting AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Webergasse 21",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Support von anderen Unternehmen (KMU's) mit Beratungen, Finanzierungsberatungen, Serviceleistungen und verwandten Leistungen, welche dem Gesellschaftszweck dienlich sind. Die Gesellschaft kann Beteiligungen im In- und Ausland erwerben und veräussern sowie Finanzgeschäfte und Rechtsgeschäfte aller Art tätigen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten.",
+    "capital": 50000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.eurotreuhand.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fiduciary services",
+        "description": "Financial and payroll accounting, personnel administration, and tax declaration for the hotel and restaurant industry",
+        "category": "service"
+      },
+      {
+        "name": "Trusts",
+        "description": "Part of estate and succession planning",
+        "category": "service"
+      },
+      {
+        "name": "Corporate structures",
+        "description": "In different jurisdictions",
+        "category": "service"
+      },
+      {
+        "name": "Protectorate mandates",
+        "description": "For clients",
+        "category": "service"
+      },
+      {
+        "name": "Board of Directors mandates",
+        "description": "For companies",
+        "category": "service"
+      },
+      {
+        "name": "Family Office",
+        "description": "Implementing charitable and philanthropic strategies",
+        "category": "service"
+      },
+      {
+        "name": "Consulting services",
+        "description": "For specific projects or as an independent audit of existing agreements",
+        "category": "service"
+      },
+      {
+        "name": "Accounting and Auditing",
+        "description": "Financial and payroll accounting, personnel administration, and tax return",
+        "category": "service"
+      },
+      {
+        "name": "Asset Management",
+        "description": "Investment products for clients",
+        "category": "service"
+      },
+      {
+        "name": "Company formation and start-up",
+        "description": "Partnership for small and medium-sized companies",
+        "category": "service"
+      },
+      {
+        "name": "Real estate services",
+        "description": "Sale and purchase of properties",
+        "category": "service"
+      },
+      {
+        "name": "Debt collection",
+        "description": "Part of the company's services",
+        "category": "service"
+      },
+      {
+        "name": "Tax consulting",
+        "description": "Part of the company's services",
+        "category": "service"
+      },
+      {
+        "name": "Execution of wills",
+        "description": "Part of the company's services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Hotel and restaurant industry",
+        "description": "Companies in the hotel and restaurant industry"
+      },
+      {
+        "segment": "Small and medium-sized companies",
+        "description": "Owners and managers of small and medium-sized companies"
+      },
+      {
+        "segment": "International clientele",
+        "description": "Clients from different countries and jurisdictions"
+      },
+      {
+        "segment": "Financial market participants",
+        "description": "Banks, financial institutions, and other market participants"
+      }
+    ],
+    "technologies": [
+      "ABACUS web solutions",
+      "ABACUS software AbaWeb",
+      "FinTech",
+      "Blockchain"
+    ],
+    "certifications": [
+      "Licensed by the Swiss Federal Audit Oversight Authority",
+      "Licensed by the Financial Market Authority Liechtenstein",
+      "FINMA"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Fiduciary services",
+      "Trusts",
+      "Corporate structures",
+      "Asset Management",
+      "Company formation",
+      "Real estate",
+      "Hotel and restaurant industry",
+      "Financial market participants",
+      "FinTech",
+      "Blockchain"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Euro Treuhand AG",
+        "context": "group_member"
+      },
+      {
+        "name": "Euro Treuhand Services (ETS) AG",
+        "context": "group_member"
+      },
+      {
+        "name": "Euro Treuhand Vermögensverwaltung (ETV) AG",
+        "context": "group_member"
+      },
+      {
+        "name": "Eurevio",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 28,
+  "content_chars": 12044
+}

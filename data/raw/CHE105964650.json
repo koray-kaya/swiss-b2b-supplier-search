@@ -1,0 +1,168 @@
+{
+  "uid": "CHE-105.964.650",
+  "website": "https://www.ibg.ch/",
+  "company": {
+    "uid": "CHE-105.964.650",
+    "name": "IBG Engineering AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Flurhofstrasse 158d",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt ganzheitliche Engineering-Dienstleistungen sowie Beratung, Betreuung und Planung in den Bereichen Gebäude und Energie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften errichten und sich an anderen Unternehmen beteiligen. Weiter kann sie Grundstücke erwerben, halten und veräussern, sonst wie abtreten oder anderweitig zur Nutzung Dritten überlassen sowie alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche nach Ansicht des Verwaltungsrates mit dem Zweck der Gesellschaft im Zusammenhang stehen.",
+    "capital": 200000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ibg.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Gebäudeplanung",
+        "description": "Planung und Beratung für Gebäude und Infrastruktur",
+        "category": "service"
+      },
+      {
+        "name": "Energieversorgung",
+        "description": "Planung und Beratung für Energieversorgung und -verteilung",
+        "category": "service"
+      },
+      {
+        "name": "Inspektionen",
+        "description": "Inspektionen und Kontrollen für Gebäude und Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Elektroplanung",
+        "description": "Planung und Beratung für Elektroanlagen und -installationen",
+        "category": "service"
+      },
+      {
+        "name": "Gebäudeautomation",
+        "description": "Planung und Beratung für Gebäudeautomation und -steuerung",
+        "category": "service"
+      },
+      {
+        "name": "Brandschutz",
+        "description": "Planung und Beratung für Brandschutz und -vorbeugung",
+        "category": "service"
+      },
+      {
+        "name": "Photovoltaik",
+        "description": "Planung und Beratung für Photovoltaik-Anlagen und -systeme",
+        "category": "service"
+      },
+      {
+        "name": "Energieeffizienz",
+        "description": "Beratung und Optimierung von Energieeffizienz in Gebäuden und Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Türfachplanung",
+        "description": "Planung und Beratung für Türen und Zargen",
+        "category": "service"
+      },
+      {
+        "name": "BIM (Building Information Modeling)",
+        "description": "Planung und Beratung für BIM und digitale Gebäudeplanung",
+        "category": "service"
+      },
+      {
+        "name": "Betriebsführung",
+        "description": "Betriebsführung und -optimierung für Energieversorgung und -verteilung",
+        "category": "service"
+      },
+      {
+        "name": "Netzdokumentation",
+        "description": "Dokumentation und Verwaltung von Netzen und Anlagen",
+        "category": "service"
+      },
+      {
+        "name": "Netzentwicklung",
+        "description": "Planung und Beratung für Netzentwicklung und -erweiterung",
+        "category": "service"
+      },
+      {
+        "name": "Netz- und Energiewirtschaft",
+        "description": "Beratung und Optimierung von Netz- und Energiewirtschaft",
+        "category": "service"
+      },
+      {
+        "name": "Messdatenmanagement",
+        "description": "Sammlung, Verwaltung und Auswertung von Messdaten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Energieversorgungsunternehmen",
+        "description": "Unternehmen, die Energie produzieren, verteilen und verkaufen"
+      },
+      {
+        "segment": "Gebäudeeigentümer und -verwalter",
+        "description": "Eigentümer und Verwalter von Gebäuden und Immobilien"
+      },
+      {
+        "segment": "Industrie und Gewerbe",
+        "description": "Unternehmen aus der Industrie und dem Gewerbe, die Energie und Gebäude benötigen"
+      },
+      {
+        "segment": "Öffentliche Verwaltung",
+        "description": "Behörden und öffentliche Einrichtungen, die Energie und Gebäude benötigen"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "BIM (Building Information Modeling)",
+      "Photovoltaik-Anlagen",
+      "Elektroanlagen und -installationen",
+      "Gebäudeautomation und -steuerung",
+      "Netz- und Energiewirtschaft"
+    ],
+    "certifications": [
+      "EN ISO 9001/1994",
+      "CyberSeal-Gütesiegel"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Energieversorgung",
+      "Gebäudeplanung",
+      "Inspektionen",
+      "Elektroplanung",
+      "Gebäudeautomation",
+      "Brandschutz",
+      "Photovoltaik",
+      "Energieeffizienz",
+      "Türfachplanung",
+      "BIM",
+      "Betriebsführung",
+      "Netzdokumentation",
+      "Netzentwicklung",
+      "Netz- und Energiewirtschaft",
+      "Messdatenmanagement"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Swiss Olympic",
+        "context": "partner"
+      },
+      {
+        "name": "Google",
+        "context": "technologie-partner"
+      },
+      {
+        "name": "Citrix",
+        "context": "technologie-partner"
+      },
+      {
+        "name": "Qualitywerk",
+        "context": "zertifizierungs-partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 12141
+}

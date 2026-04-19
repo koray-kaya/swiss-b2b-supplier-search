@@ -1,0 +1,116 @@
+{
+  "uid": "CHE-227.031.313",
+  "website": "https://www.geodome-manufaktur.ch/",
+  "company": {
+    "uid": "CHE-227.031.313",
+    "name": "Geodome Manufaktur AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Lenaustrasse 17",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Fertigung und den Verkauf von geodätischen Kuppeln. Die Gesellschaft kann sich an anderen Unternehmungen im In- und Ausland beteiligen oder solche Unternehmungen übernehmen, Grundstücke, Urheberrechte, Patente und Lizenzen aller Art erwerben, verwalten und veräussern, sowie alle Geschäfte durchführen, die mit dem Gesellschaftszweck direkt oder indirekt im Zusammenhang stehen oder ihn zu fördern geeignet sind. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen, sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.geodome-manufaktur.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "3m V2 Geodome",
+        "description": "A geodome with a diameter of 3m, available with transparent acrylic glass or insulated polycarbonate triple-layer plates",
+        "category": "product"
+      },
+      {
+        "name": "4.5m V3 Geodome",
+        "description": "A geodome with a diameter of 4.5m, available with transparent acrylic glass or insulated polycarbonate triple-layer plates",
+        "category": "product"
+      },
+      {
+        "name": "5m V3 Geodome",
+        "description": "A geodome with a diameter of 5m, available with transparent acrylic glass or insulated polycarbonate triple-layer plates",
+        "category": "product"
+      },
+      {
+        "name": "6m V3 5/8 Geodome",
+        "description": "A geodome with a diameter of 6m, available with transparent acrylic glass or insulated polycarbonate triple-layer plates",
+        "category": "product"
+      },
+      {
+        "name": "6m V3 3/8 Geodome mit Sockel",
+        "description": "A geodome with a diameter of 6m and a base, available with transparent acrylic glass or insulated polycarbonate triple-layer plates",
+        "category": "product"
+      },
+      {
+        "name": "Aquaponic system",
+        "description": "A closed-loop system that uses fish water as a nutrient source for plants",
+        "category": "product"
+      },
+      {
+        "name": "Geodome planning and construction",
+        "description": "Custom planning and construction of geodomes",
+        "category": "service"
+      },
+      {
+        "name": "Geodome maintenance and repair",
+        "description": "Maintenance and repair services for geodomes",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private garden owners",
+        "description": "Individuals who want to create a unique garden feature"
+      },
+      {
+        "segment": "Restaurants and bars",
+        "description": "Businesses looking for a unique outdoor seating area or event space"
+      },
+      {
+        "segment": "Wellness and spa centers",
+        "description": "Businesses seeking a peaceful and natural ambiance for their clients"
+      },
+      {
+        "segment": "Educational institutions",
+        "description": "Schools and universities interested in sustainable and innovative learning spaces"
+      }
+    ],
+    "technologies": [
+      "EPDM rubber sealing",
+      "Aluminium framing",
+      "Polycarbonate triple-layer plates",
+      "Acrylic glass",
+      "CNC milling"
+    ],
+    "certifications": [
+      "FSC certification",
+      "ISO 9001"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "geodome",
+      "sustainable architecture",
+      "green building",
+      "innovative design",
+      "gardening",
+      "permaculture",
+      "aquaponics",
+      "ecological construction"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "fleeds.ch",
+        "context": "partner"
+      },
+      {
+        "name": "Piazza Bar",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 9381
+}

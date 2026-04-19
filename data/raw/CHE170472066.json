@@ -1,0 +1,135 @@
+{
+  "uid": "CHE-170.472.066",
+  "website": "https://www.analygis.ch/",
+  "company": {
+    "uid": "CHE-170.472.066",
+    "name": "analyGIS GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Güterbahnhofstrasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Ingenieurdienstleistungen, Beratungen und Schulungen insbesondere in den Bereichen Geoinformatik, Raumplanung, Umwelt, Verkehr sowie Gewässer und Naturgefahren. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.analygis.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Geoinformatik",
+        "description": "Analyzing and processing geospatial data for various applications",
+        "category": "service"
+      },
+      {
+        "name": "Verkehrsberatung",
+        "description": "Providing consulting services for traffic and transportation planning",
+        "category": "service"
+      },
+      {
+        "name": "Wanderwegeplanung",
+        "description": "Planning and designing hiking trail networks",
+        "category": "service"
+      },
+      {
+        "name": "Fusswegnetzplanung",
+        "description": "Planning and designing pedestrian path networks",
+        "category": "service"
+      },
+      {
+        "name": "Velosignalisation",
+        "description": "Designing and planning bicycle traffic signalization",
+        "category": "service"
+      },
+      {
+        "name": "Verkehrsdatenanalyse",
+        "description": "Analyzing traffic data for planning and optimization purposes",
+        "category": "service"
+      },
+      {
+        "name": "GIS-Analyse",
+        "description": "Performing geographic information system analysis for various applications",
+        "category": "service"
+      },
+      {
+        "name": "Datenverarbeitung",
+        "description": "Processing and analyzing data for traffic and transportation planning",
+        "category": "service"
+      },
+      {
+        "name": "Velozähldatenzentrale",
+        "description": "Providing a centralized platform for bicycle traffic data collection and analysis",
+        "category": "product"
+      },
+      {
+        "name": "Fachapplikation Langsamverkehr",
+        "description": "Developing and implementing a specialized application for slow traffic management",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gemeinden",
+        "description": "Municipalities and local governments"
+      },
+      {
+        "segment": "Kantone",
+        "description": "Cantons and regional governments"
+      },
+      {
+        "segment": "Planungsbüros",
+        "description": "Planning and engineering offices"
+      },
+      {
+        "segment": "Vereine",
+        "description": "Associations and clubs related to hiking and cycling"
+      }
+    ],
+    "technologies": [
+      "GIS",
+      "QGIS",
+      "ESRI ArcGIS",
+      "Python",
+      "R",
+      "RStudio",
+      "Interlis",
+      "KI-gestützte Verkehrserfassung"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Geoinformatik",
+      "Verkehrsplanung",
+      "Wanderwege",
+      "Veloverkehr",
+      "Mobilität",
+      "Nachhaltige Mobilität",
+      "GIS",
+      "Datenauswertung",
+      "Verkehrsdatenanalyse"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Appenzell Ausserrhoder Wanderwege",
+        "context": "customer"
+      },
+      {
+        "name": "ASTRA",
+        "context": "partner"
+      },
+      {
+        "name": "Pro Velo Schweiz",
+        "context": "partner"
+      },
+      {
+        "name": "Rapperswil-Jona",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11977
+}

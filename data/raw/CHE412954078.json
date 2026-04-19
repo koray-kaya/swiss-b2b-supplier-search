@@ -1,0 +1,128 @@
+{
+  "uid": "CHE-412.954.078",
+  "website": "https://www.orbit.ms/",
+  "company": {
+    "uid": "CHE-412.954.078",
+    "name": "Orbit Management Services AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Teufener Strasse 36",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Beratungs- und Servicedienstleistungen für Unternehmen, Organisationen, Behörden und sonstige Institutionen. Die Gesellschaft kann Rechte und Patente aller Art erwerben, die von ihr geschaffene oder unterhaltene Infrastruktur Dritten zur Verfügung stellen, Veranstaltungen jeder Art, welche mit ihrem Zweck im Zusammenhang stehen, fördern unterstützen oder selber durchführen, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für verbundene Gesellschaften und Dritte abgeben.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.orbit.ms/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Technology Scouting",
+        "description": "Identify leading start-ups for investments and partnerships",
+        "category": "service"
+      },
+      {
+        "name": "Business and Solution Development",
+        "description": "Collaborative design and implementation of technology solutions",
+        "category": "service"
+      },
+      {
+        "name": "Technology Exploration",
+        "description": "Identification of use-cases in advanced technologies",
+        "category": "service"
+      },
+      {
+        "name": "Strategy Design",
+        "description": "Analysis of current situation to identify areas of improvement",
+        "category": "service"
+      },
+      {
+        "name": "Commercial Due Diligence",
+        "description": "Comprehensive examination of risks and opportunities for tech acquisitions or partnerships",
+        "category": "service"
+      },
+      {
+        "name": "Funding Assistance",
+        "description": "Help with securing project funding through various means",
+        "category": "service"
+      },
+      {
+        "name": "Public Funding Analysis",
+        "description": "Analyze the Public Funding Landscape to finance innovation projects",
+        "category": "service"
+      },
+      {
+        "name": "Feasibility Analysis",
+        "description": "Assessing suitability and scalability of technology options",
+        "category": "service"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "description": "Engagement for understanding and support during the tech-adoption process",
+        "category": "service"
+      },
+      {
+        "name": "Monitoring and Troubleshooting",
+        "description": "Monitoring of deployed tech solutions' performance and usage, issue troubleshooting",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Start-ups",
+        "description": "Early-stage companies in advanced technologies"
+      },
+      {
+        "segment": "Corporations",
+        "description": "Established companies in various industries"
+      },
+      {
+        "segment": "Governments",
+        "description": "Public sector organizations"
+      },
+      {
+        "segment": "Aviation industry",
+        "description": "Companies and organizations in the aviation sector"
+      },
+      {
+        "segment": "Space industry",
+        "description": "Companies and organizations in the space sector"
+      }
+    ],
+    "technologies": [
+      "Drones",
+      "Space Tech",
+      "Robotics",
+      "eVTOL"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Technology Scouting",
+      "Business and Solution Development",
+      "Advanced Air Mobility",
+      "Space Ecosystem",
+      "Drones",
+      "Robotics",
+      "Space Tech",
+      "Innovation",
+      "Strategy",
+      "Commercial Due Diligence"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "ETH Zurich",
+        "context": "partner"
+      },
+      {
+        "name": "University of St.Gallen",
+        "context": "affiliation"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 3,
+  "content_chars": 6469
+}

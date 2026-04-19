@@ -1,0 +1,105 @@
+{
+  "uid": "CHE-330.402.066",
+  "website": "https://andreasruetsche.ch/",
+  "company": {
+    "uid": "CHE-330.402.066",
+    "name": "Andreas Rütsche GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Oberhofstettenstrasse 47",
+    "address_city": "St. Gallen",
+    "address_zip": "9012",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Betrieb einer Zimmerei und Drechslerei. Die Gesellschaft kann auch Renovationen vornehmen und weitere Innenausbauten erstellen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern, vermieten, vermitteln und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://andreasruetsche.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Holzbau",
+        "description": "Construction and building with wood",
+        "category": "product"
+      },
+      {
+        "name": "Innenausbau",
+        "description": "Interior construction and design",
+        "category": "product"
+      },
+      {
+        "name": "Möbelbau",
+        "description": "Furniture construction and design",
+        "category": "product"
+      },
+      {
+        "name": "Drechselarbeiten",
+        "description": "Woodturning and woodworking services",
+        "category": "service"
+      },
+      {
+        "name": "Zimmerei",
+        "description": "Carpentry and woodworking services",
+        "category": "service"
+      },
+      {
+        "name": "Dachsanierung",
+        "description": "Roof renovation and construction services",
+        "category": "service"
+      },
+      {
+        "name": "Umbau",
+        "description": "Renovation and remodeling services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private homeowners",
+        "description": "Individuals seeking custom woodworking and construction services for their homes"
+      },
+      {
+        "segment": "Architects and designers",
+        "description": "Professionals seeking custom woodworking and construction services for their clients"
+      },
+      {
+        "segment": "Construction companies",
+        "description": "Businesses seeking subcontracting services for woodworking and construction projects"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "Woodturning",
+      "Carpentry",
+      "Woodworking"
+    ],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Holzbau",
+      "Innenausbau",
+      "Möbelbau",
+      "Drechselarbeiten",
+      "Zimmerei",
+      "Woodworking",
+      "Carpentry",
+      "Construction",
+      "Renovation",
+      "Remodeling"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Luca Cellere",
+        "context": "partner"
+      },
+      {
+        "name": "Schlatter corporate GmbH",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 11871
+}

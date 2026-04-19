@@ -1,0 +1,77 @@
+{
+  "uid": "CHE-472.637.813",
+  "website": "https://karrer-immo.ch/",
+  "company": {
+    "uid": "CHE-472.637.813",
+    "name": "Karrer Immobilien-Treuhand AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schuppisstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Übernahme und Ausführung von allgemeinen Treuhand- und Beratungsmandaten, das Erbringen von Dienstleistungen im Bereich Bewertung, Handel, Vermittlung, Bewirtschaftung, Entwicklung und Erstellung von Immobilien in der Schweiz und dem angrenzenden Ausland, insbesondere im Bereich der Wohnliegenschaften, sowie alle übrigen Arbeiten, die mit dem Geschäftsbereich in Zusammenhang stehen und die dem Unternehmen förderlich sind. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://karrer-immo.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Verwaltung von Immobilien, einschließlich Pflege und Gestaltung",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverkauf",
+        "description": "Verkauf von Immobilien, einschließlich Vermarktung und Kaufvertragsabwicklung",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienbewertung",
+        "description": "Bewertung von Immobilien, einschließlich Erstellung von Bewertungsdossiers",
+        "category": "service"
+      },
+      {
+        "name": "Steuererklärung für Grundstückgewinne",
+        "description": "Unterstützung bei der Steuererklärung für Grundstückgewinne",
+        "category": "service"
+      },
+      {
+        "name": "Grundbuchverwaltung",
+        "description": "Verwaltung von Grundbuchangelegenheiten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Immobilienbesitzer",
+        "description": "Personen, die Immobilien besitzen und verwalten lassen möchten"
+      },
+      {
+        "segment": "Investoren",
+        "description": "Personen oder Unternehmen, die in Immobilien investieren möchten"
+      },
+      {
+        "segment": "Immobilienkäufer",
+        "description": "Personen, die eine Immobilie kaufen möchten"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Immobilien",
+      "Verwaltung",
+      "Verkauf",
+      "Bewertung",
+      "Steuererklärung",
+      "Grundbuchverwaltung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 9,
+  "content_chars": 7132
+}

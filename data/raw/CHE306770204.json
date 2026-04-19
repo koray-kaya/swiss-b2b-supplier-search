@@ -1,0 +1,89 @@
+{
+  "uid": "CHE-306.770.204",
+  "website": "https://majo.menu/",
+  "company": {
+    "uid": "CHE-306.770.204",
+    "name": "MAJO Kulinarik GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Notkerstrasse 15",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen im Gastronomie- und Hotelgewerbe sowie Herstellung von als auch Handel mit Lebensmitteln und Getränken. Die Gesellschaft kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://majo.menu/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Apéro",
+        "description": "A selection of cold and warm dishes, including homemade spreads, regional cheese, pickled vegetables, bread, and small bites",
+        "category": "product"
+      },
+      {
+        "name": "Bistro-Karte",
+        "description": "A menu offering individual dishes for spontaneous visits",
+        "category": "product"
+      },
+      {
+        "name": "Vier-Gang-Menü",
+        "description": "A four-course menu with vegetarian and classical options",
+        "category": "product"
+      },
+      {
+        "name": "Drei-Gang-Menü",
+        "description": "A three-course menu offered on Wednesdays",
+        "category": "product"
+      },
+      {
+        "name": "Getränke- und Weinkarte",
+        "description": "A beverage and wine menu",
+        "category": "product"
+      },
+      {
+        "name": "Event Catering",
+        "description": "Catering services for events and gatherings in the Rathaus für Kultur",
+        "category": "service"
+      },
+      {
+        "name": "Personalized Menu Planning",
+        "description": "Customized menu planning for events and gatherings",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Foodies",
+        "description": "Individuals who appreciate high-quality, locally sourced food"
+      },
+      {
+        "segment": "Event Planners",
+        "description": "Professionals organizing events and gatherings in the Rathaus für Kultur"
+      },
+      {
+        "segment": "Local Residents",
+        "description": "People living in and around Lichtensteig who appreciate fine dining and cultural events"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Slow Food",
+      "Locally Sourced",
+      "Seasonal Menu",
+      "Vegetarian Options",
+      "Event Catering",
+      "Fine Dining",
+      "Pop-up Restaurant",
+      "Sustainable Cuisine"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 3081
+}

@@ -1,0 +1,186 @@
+{
+  "uid": "CHE-392.228.682",
+  "website": "https://www.byaris.ch/",
+  "company": {
+    "uid": "CHE-392.228.682",
+    "name": "Aris Gastronomia GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Bankgasse 14",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb von Gastronomiebetrieben aller Art. Die Gesellschaft kann sich an anderen Unternehmungen im ln- und Ausland beteiligen, gleichartige oder verwandte Unternehmungen im ln- und Ausland erwerben oder errichten sowie Grundstücke erwerben, verkaufen, belasten und verwalten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.byaris.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Sea Flavors",
+        "description": "A culinary concept offering plant-based sea flavors",
+        "category": "product"
+      },
+      {
+        "name": "Catering",
+        "description": "Customized catering services for events",
+        "category": "service"
+      },
+      {
+        "name": "Kochkurse",
+        "description": "Vegan cooking classes",
+        "category": "service"
+      },
+      {
+        "name": "Gastro-Consulting",
+        "description": "Consulting services for gastronomic businesses",
+        "category": "service"
+      },
+      {
+        "name": "Tasty Treats & Karibisch Vegan",
+        "description": "A cookbook with vegan recipes",
+        "category": "product"
+      },
+      {
+        "name": "Karibisch vegan",
+        "description": "A cookbook with vegan recipes",
+        "category": "product"
+      },
+      {
+        "name": "Mangold Magazin",
+        "description": "A magazine with creative plant-based recipes",
+        "category": "product"
+      },
+      {
+        "name": "Geschenkgutschein Kochkurs",
+        "description": "A gift voucher for cooking classes",
+        "category": "product"
+      },
+      {
+        "name": "Geschenkgutschein Sea Flavors",
+        "description": "A gift voucher for Sea Flavors products",
+        "category": "product"
+      },
+      {
+        "name": "Sea Flavors Ebook",
+        "description": "A digital cookbook with plant-based sea flavors recipes",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Vegans",
+        "description": "Individuals following a vegan diet"
+      },
+      {
+        "segment": "Non-vegans",
+        "description": "Individuals interested in trying plant-based options"
+      },
+      {
+        "segment": "Foodies",
+        "description": "Individuals interested in unique culinary experiences"
+      },
+      {
+        "segment": "Event planners",
+        "description": "Individuals organizing events and looking for catering services"
+      },
+      {
+        "segment": "Gastronomic businesses",
+        "description": "Businesses in the food industry looking for consulting services"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Vegan",
+      "Plant-based",
+      "Karibische Küche",
+      "Sea Flavors",
+      "Catering",
+      "Kochkurse",
+      "Gastro-Consulting",
+      "Foodie",
+      "Sustainability"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Tibits AG",
+        "context": "customer"
+      },
+      {
+        "name": "Oppenheim & Partner",
+        "context": "customer"
+      },
+      {
+        "name": "Kle und Dar",
+        "context": "customer"
+      },
+      {
+        "name": "On AG",
+        "context": "customer"
+      },
+      {
+        "name": "Roots",
+        "context": "customer"
+      },
+      {
+        "name": "Osswald Parfumerie",
+        "context": "customer"
+      },
+      {
+        "name": "Stiftung Vier Pfoten",
+        "context": "customer"
+      },
+      {
+        "name": "Helmhaus Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Nora Dal Cero Photography",
+        "context": "partner"
+      },
+      {
+        "name": "Krücker Architekten",
+        "context": "customer"
+      },
+      {
+        "name": "Bruna Corby",
+        "context": "customer"
+      },
+      {
+        "name": "FIZ Fachstelle Frauenhandel und Frauenmigration",
+        "context": "customer"
+      },
+      {
+        "name": "Yoga in a Bag",
+        "context": "customer"
+      },
+      {
+        "name": "Veel Good Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Sacchi Bar",
+        "context": "partner"
+      },
+      {
+        "name": "Cafe Noir",
+        "context": "partner"
+      },
+      {
+        "name": "Omnia",
+        "context": "partner"
+      },
+      {
+        "name": "Coffee and Plants",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 27,
+  "content_chars": 12086
+}

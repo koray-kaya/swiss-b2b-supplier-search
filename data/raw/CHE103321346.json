@@ -1,0 +1,71 @@
+{
+  "uid": "CHE-103.321.346",
+  "website": "https://www.und.ch",
+  "company": {
+    "uid": "CHE-103.321.346",
+    "name": "Dawi Immobilien- und Handels AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Steigerstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt den Handel mit und Verpachtung von Immobilien sowie Verkauf und Vermietung von Betriebsfahrzeugen und Betriebsmaschinen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.und.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Real Estate Development",
+        "description": "Development of real estate projects",
+        "category": "product"
+      },
+      {
+        "name": "Real Estate Management",
+        "description": "Management of real estate properties",
+        "category": "service"
+      },
+      {
+        "name": "Construction Services",
+        "description": "Construction of buildings and infrastructure",
+        "category": "service"
+      },
+      {
+        "name": "Project Planning",
+        "description": "Planning and coordination of construction projects",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Investors",
+        "description": "Individuals investing in real estate"
+      },
+      {
+        "segment": "Businesses",
+        "description": "Companies looking for office or commercial space"
+      },
+      {
+        "segment": "Public Institutions",
+        "description": "Government agencies and institutions"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Real Estate",
+      "Development",
+      "Construction",
+      "Project Planning",
+      "Management"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.7
+  },
+  "pages_scraped": 2,
+  "content_chars": 85
+}

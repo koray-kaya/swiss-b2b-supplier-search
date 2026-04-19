@@ -1,0 +1,113 @@
+{
+  "uid": "CHE-102.064.313",
+  "website": "https://www.schott-pharma.com/de",
+  "company": {
+    "uid": "CHE-102.064.313",
+    "name": "SCHOTT Pharma Schweiz AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "St.Josefen-Strasse 20",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Herstellung, den Vertrieb sowie den Handel von Primär- und Sekundärpackmitteln, besonders für die chemische und pharmazeutische Industrie. Zudem bezweckt die Gesellschaft den Handel mit und den Verkauf von Produkten des Schott Konzerns. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Die Gesellschaft kann im Interesse anderer Konzerngesellschaften Finanzierungsgeschäfte tätigen und kann auch für Verpflichtungen und im Interesse ihrer Aktionäre von verbundenen Gesellschaften Sicherheiten stellen.",
+    "capital": 2000000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.schott-pharma.com/de"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Prefillable Syringes",
+        "description": "Ready-to-use prefillable glass syringes for vaccines and biologics",
+        "category": "product"
+      },
+      {
+        "name": "Cartridges",
+        "description": "Ready-to-use pharmaceutical glass cartridges for peptide and protein-based injectables",
+        "category": "product"
+      },
+      {
+        "name": "Vials",
+        "description": "Ready-to-use pharmaceutical glass vials for injectables",
+        "category": "product"
+      },
+      {
+        "name": "Ampoules",
+        "description": "Pharmaceutical glass ampoules for safe and easy ampoule opening",
+        "category": "product"
+      },
+      {
+        "name": "Containment & Drug Delivery",
+        "description": "Development of primary packaging systems",
+        "category": "service"
+      },
+      {
+        "name": "Analytics",
+        "description": "Pharmaceutical analytical services, including delamination studies and particle analysis",
+        "category": "service"
+      },
+      {
+        "name": "Fill-and-finish",
+        "description": "Filling line compatibility verification and optimization",
+        "category": "service"
+      },
+      {
+        "name": "Regulatory",
+        "description": "Regulatory support, including Letter of Authorization and Drug Master Files",
+        "category": "service"
+      },
+      {
+        "name": "Sustainability",
+        "description": "SCHOTT Pharma sustainability assessment and product carbon footprint assessment",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Pharmaceutical companies",
+        "description": "Companies that develop and manufacture pharmaceuticals"
+      },
+      {
+        "segment": "Biotechs",
+        "description": "Companies that develop and manufacture biotechnology products"
+      },
+      {
+        "segment": "CDMOs",
+        "description": "Contract development and manufacturing organizations"
+      }
+    ],
+    "technologies": [
+      "Type I Borosilicate Glass",
+      "Polymer technology",
+      "mRNA storage",
+      "Delamination control",
+      "Container Closure Integrity Testing"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "USP <382>"
+    ],
+    "employee_range": "250+",
+    "keywords": [
+      "pharmaceutical packaging",
+      "drug containment",
+      "drug delivery",
+      "primary packaging",
+      "analytical services",
+      "regulatory support",
+      "sustainability"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "SCHOTT Pharma",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 18,
+  "content_chars": 11981
+}

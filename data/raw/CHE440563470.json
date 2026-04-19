@@ -1,0 +1,90 @@
+{
+  "uid": "CHE-440.563.470",
+  "website": "https://www.ktmetallbau.ch/",
+  "company": {
+    "uid": "CHE-440.563.470",
+    "name": "KTMetallbau GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Zürcher Strasse 499",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb eines Metallbaugeschäftes, insbesondere Planung und Bauleitung für Wintergärten sowie für Beschattungssysteme. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ktmetallbau.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Markisen",
+        "description": "Stoffmarkisen für Balkon- und Verandabeschattung",
+        "category": "product"
+      },
+      {
+        "name": "Glasdächer",
+        "description": "Rundum-Verglasung für Wintergärten und Verandas",
+        "category": "product"
+      },
+      {
+        "name": "Wintergärten im Kaltbereich",
+        "description": "Verglasung für Verandas und Wintergärten ohne Baugenehmigung",
+        "category": "product"
+      },
+      {
+        "name": "Einbruch-Beratung",
+        "description": "Beratung und Gesamtlösungen für Einbruchsicherheit",
+        "category": "service"
+      },
+      {
+        "name": "Überdachungen",
+        "description": "Rundum-Verglasung und optionale Sonnenstoren für Verandas",
+        "category": "product"
+      },
+      {
+        "name": "Schiebetürenelemente",
+        "description": "Belüftung und Schutz für Mobiliar in Verandas",
+        "category": "product"
+      },
+      {
+        "name": "Knickarmmarkisen",
+        "description": "Manuelle oder elektrische Bedienung für Markisen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Privatpersonen",
+        "description": "Eigentümer von Wohnungen und Häusern"
+      },
+      {
+        "segment": "Gewerbe",
+        "description": "Unternehmen mit Verandas und Wintergärten"
+      }
+    ],
+    "technologies": [
+      "CNC-Bearbeitung",
+      "3D-Computermodellierung",
+      "Rundum-Verglasung",
+      "Knickarmmarkisen",
+      "Schiebetürenelemente"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Markisen",
+      "Glasdächer",
+      "Wintergärten",
+      "Einbruchsicherheit",
+      "Überdachungen",
+      "Verandas",
+      "Balkonbeschattung"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 14,
+  "content_chars": 5922
+}

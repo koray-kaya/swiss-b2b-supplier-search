@@ -1,0 +1,118 @@
+{
+  "uid": "CHE-212.626.093",
+  "website": "https://www.hug.ch",
+  "company": {
+    "uid": "CHE-212.626.093",
+    "name": "HUG vision GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Schönbüelpark 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist die Planung, Gestaltung und Realisierung von Neu- und Umbauten mit Schwerpunkt in der Innenarchitektur sowie dem Innenausbau von Gewerberäumen wie Büroräumlichkeiten oder Gastronomiebetrieben sowie Privatobjekten. Die Gesellschaft kann zudem Innenraum- und Verkaufskonzepte erstellen sowie Produkte im Bereich der Innenarchitektur vertreiben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hug.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Consultation",
+        "description": "Medical consultation services for various specialties",
+        "category": "service"
+      },
+      {
+        "name": "Chirurgie",
+        "description": "Surgical services for various specialties",
+        "category": "service"
+      },
+      {
+        "name": "Médecine de premier recours",
+        "description": "Primary care medical services",
+        "category": "service"
+      },
+      {
+        "name": "Médecine de spécialité",
+        "description": "Specialized medical services for various conditions",
+        "category": "service"
+      },
+      {
+        "name": "Réadaptation",
+        "description": "Rehabilitation services for patients",
+        "category": "service"
+      },
+      {
+        "name": "Soins intensifs",
+        "description": "Intensive care services for critically ill patients",
+        "category": "service"
+      },
+      {
+        "name": "Laboratoire d'analyses médicales",
+        "description": "Medical laboratory analysis services",
+        "category": "service"
+      },
+      {
+        "name": "Imagerie médicale",
+        "description": "Medical imaging services",
+        "category": "service"
+      },
+      {
+        "name": "Pharmacie",
+        "description": "Pharmacy services for patients",
+        "category": "service"
+      },
+      {
+        "name": "Urgence ambulatoire",
+        "description": "Emergency outpatient services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Patients",
+        "description": "Individuals seeking medical care"
+      },
+      {
+        "segment": "Famille et proches",
+        "description": "Family members and caregivers of patients"
+      },
+      {
+        "segment": "Professionnels de santé",
+        "description": "Healthcare professionals seeking specialized services"
+      }
+    ],
+    "technologies": [
+      "CNC",
+      "SAP ERP",
+      "Imagerie médicale",
+      "Laboratoire d'analyses médicales",
+      "Pharmacie",
+      "Réseau informatique de santé"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "employee_range": "250+",
+    "keywords": [
+      "Médecine",
+      "Chirurgie",
+      "Réadaptation",
+      "Soins intensifs",
+      "Pharmacie",
+      "Imagerie médicale",
+      "Urgence ambulatoire",
+      "Santé",
+      "Patient",
+      "Famille",
+      "Professionnel de santé"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 7986
+}

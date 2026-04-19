@@ -1,0 +1,160 @@
+{
+  "uid": "CHE-108.551.304",
+  "website": "https://finanz-logistik.ch",
+  "company": {
+    "uid": "CHE-108.551.304",
+    "name": "Finanz-Logistik AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rosenbergstrasse 16",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringt qualitativ hochstehende Dienstleistungen an Finanzdienstleiter zur Förderung ihrer Leistungs- und Konkurrenzfähigkeit. Die Gesellschaft kann Zweigniederlassungen errichten und im Rahmen ihres Zweckes Unternehmungen gründen oder sich an solchen beteiligen sowie Grundeigentum erwerben, belehnen und veräussern.",
+    "capital": 240000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://finanz-logistik.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wertschriften-Verwaltung",
+        "description": "Administration of securities and deposits",
+        "category": "service"
+      },
+      {
+        "name": "Valorenzentrale",
+        "description": "Centralized management of securities data",
+        "category": "service"
+      },
+      {
+        "name": "Rechnungswesen / Reconciliation",
+        "description": "Accounting and reconciliation services",
+        "category": "service"
+      },
+      {
+        "name": "Zahlungsverkehr",
+        "description": "Payment transactions",
+        "category": "service"
+      },
+      {
+        "name": "Backoffice-Prozesse",
+        "description": "Outsourcing of backoffice processes",
+        "category": "service"
+      },
+      {
+        "name": "BPO-Services",
+        "description": "Business process outsourcing services",
+        "category": "service"
+      },
+      {
+        "name": "IT-Services",
+        "description": "IT services for banks and financial institutions",
+        "category": "service"
+      },
+      {
+        "name": "Finnova-Kompetenz",
+        "description": "Expertise in Finnova banking software",
+        "category": "service"
+      },
+      {
+        "name": "Wertschriftenverarbeitung",
+        "description": "Securities processing",
+        "category": "service"
+      },
+      {
+        "name": "Rechnungswesen",
+        "description": "Accounting services",
+        "category": "service"
+      },
+      {
+        "name": "Buchhaltung",
+        "description": "Bookkeeping services",
+        "category": "service"
+      },
+      {
+        "name": "Zahlungsverkehrsabwicklung",
+        "description": "Payment transaction processing",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Banks",
+        "description": "Regional and private banks"
+      },
+      {
+        "segment": "Financial institutions",
+        "description": "Institutions requiring backoffice and IT services"
+      },
+      {
+        "segment": "Export-oriented entrepreneurs",
+        "description": "Business owners requiring financial services"
+      }
+    ],
+    "technologies": [
+      "Finnova",
+      "IBIS",
+      "SIX SIS"
+    ],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "Backoffice",
+      "Outsourcing",
+      "Banken",
+      "Finanzdienstleistungen",
+      "Wertschriftenverwaltung",
+      "Rechnungswesen",
+      "Zahlungsverkehr",
+      "Finnova",
+      "IT-Services"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Bank CA St.Gallen AG",
+        "context": "partner"
+      },
+      {
+        "name": "RBA-Service AG",
+        "context": "partner"
+      },
+      {
+        "name": "BGW Logistik AG",
+        "context": "predecessor"
+      },
+      {
+        "name": "Clientis Banken",
+        "context": "customer"
+      },
+      {
+        "name": "Regiobank Solothurn AG",
+        "context": "customer"
+      },
+      {
+        "name": "BTV VIER LÄNDER BANK",
+        "context": "customer"
+      },
+      {
+        "name": "Alpha Rheintal Bank",
+        "context": "customer"
+      },
+      {
+        "name": "Swissregiobank",
+        "context": "customer"
+      },
+      {
+        "name": "Sparkasse Wiesendangen",
+        "context": "customer"
+      },
+      {
+        "name": "Acrevis Bank AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 16,
+  "content_chars": 12013
+}

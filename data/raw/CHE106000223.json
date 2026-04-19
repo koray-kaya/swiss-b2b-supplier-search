@@ -1,0 +1,121 @@
+{
+  "uid": "CHE-106.000.223",
+  "website": "https://www.hotel-one66.ch/en/",
+  "company": {
+    "uid": "CHE-106.000.223",
+    "name": "Hotel One66 AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Alte Bildstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führung und Beratung von Hotels und Gaststätten aller Art. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 120000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.hotel-one66.ch/en/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hotel Accommodation",
+        "description": "83 high-quality equipped rooms with 166 comfort beds",
+        "category": "product"
+      },
+      {
+        "name": "Breakfast Buffet",
+        "description": "Rich, carefully arranged breakfast buffet with various options",
+        "category": "product"
+      },
+      {
+        "name": "CaféBar",
+        "description": "Café and bar in one, open daily from 6:00 a.m.",
+        "category": "product"
+      },
+      {
+        "name": "Free Parking",
+        "description": "Free parking in the hotel's own underground car park",
+        "category": "service"
+      },
+      {
+        "name": "Mobility Ticket",
+        "description": "Free mobility ticket for exploring the city",
+        "category": "service"
+      },
+      {
+        "name": "24-hour Self Check-in",
+        "description": "Convenient self check-in for night owls",
+        "category": "service"
+      },
+      {
+        "name": "High-speed Internet",
+        "description": "Free high-speed internet access everywhere in the hotel",
+        "category": "service"
+      },
+      {
+        "name": "Event Planning",
+        "description": "Support for planning events, such as customer events or conferences",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Tourists",
+        "description": "Individual travelers and families"
+      },
+      {
+        "segment": "Business Travelers",
+        "description": "Companies and business people"
+      },
+      {
+        "segment": "Sports Teams",
+        "description": "Sports teams and athletes"
+      },
+      {
+        "segment": "Event Participants",
+        "description": "Attendees of trade fairs, sport, culture and music events"
+      }
+    ],
+    "technologies": [
+      "High-speed Internet",
+      "Self Check-in System",
+      "HD Quality Entertainment"
+    ],
+    "certifications": [
+      "GEGGO-certified"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Hotel",
+      "Accommodation",
+      "Breakfast Buffet",
+      "CaféBar",
+      "Free Parking",
+      "Mobility Ticket",
+      "Event Planning",
+      "High-speed Internet"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Expedia",
+        "context": "partner"
+      },
+      {
+        "name": "Tripadvisor",
+        "context": "partner"
+      },
+      {
+        "name": "Munz",
+        "context": "supplier"
+      },
+      {
+        "name": "Minor",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 17,
+  "content_chars": 11948
+}

@@ -1,0 +1,134 @@
+{
+  "uid": "CHE-103.626.490",
+  "website": "https://amivo-tr.ch/",
+  "company": {
+    "uid": "CHE-103.626.490",
+    "name": "Amivo AG Treuhand + Revision",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Davidstrasse 1",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Beratung in Wirtschaftsfragen, in der Unternehmensführung sowie in Verwaltungsangelegenheiten im In- und Ausland. Sie kann weitere Dienstleistungen, namentlich Treuhandfunktionen und Revisionsmandate ausüben. Zur Erreichung ihres Zwecks kann die Gesellschaft ferner alle Geschäfte tätigen, die direkt oder indirekt mit dem Zweck der Gesellschaft im Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten und Tochtergesellschaften gründen. Sie kann auch Beteiligungen erwerben und verwalten. Sie kann Liegenschaften erwerben, verwalten, belasten und veräussern.[Anpassung aufgrund geänderter Eintragungspraxis]",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://amivo-tr.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Wirtschaftsprüfung",
+        "description": "Prüfung von Jahresrechnungen und Konzernrechnungen nach OR, Swiss GAAP FER und IFRS",
+        "category": "service"
+      },
+      {
+        "name": "Steuern",
+        "description": "Massgeschneiderte Steuerberatung für Unternehmen und Privatpersonen",
+        "category": "service"
+      },
+      {
+        "name": "Wirtschaftsberatung",
+        "description": "Unternehmensberatung basierend auf Nachhaltigkeit, ökonomischem und rechtlichem Verständnis",
+        "category": "service"
+      },
+      {
+        "name": "Mergers & Acquisitions",
+        "description": "Begleitung von Kauf- und Verkaufsinteressenten bei Unternehmensübernahmen",
+        "category": "service"
+      },
+      {
+        "name": "Treuhand",
+        "description": "Verwaltung und Verwaltung von Vermögen und Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensbewertung",
+        "description": "Neutrale Bewertung von Unternehmen für Kauf- und Verkaufstransaktionen",
+        "category": "service"
+      },
+      {
+        "name": "Due Diligence",
+        "description": "Prüfung und Analyse von Unternehmen im Rahmen von Kauf- und Verkaufstransaktionen",
+        "category": "service"
+      },
+      {
+        "name": "Steuererklärungen",
+        "description": "Ausarbeitung von Steuererklärungen für Unternehmen und Privatpersonen",
+        "category": "service"
+      },
+      {
+        "name": "Tax Due Diligence",
+        "description": "Prüfung und Analyse von Steuerrisiken im Rahmen von Kauf- und Verkaufstransaktionen",
+        "category": "service"
+      },
+      {
+        "name": "Nachfolgeplanung",
+        "description": "Planung und Umsetzung von Nachfolgeregelungen für Unternehmen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Kleine und mittelständische Unternehmen"
+      },
+      {
+        "segment": "Großunternehmen",
+        "description": "Große Unternehmen und Konzerne"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Private Personen und Familien"
+      },
+      {
+        "segment": "Öffentliche Unternehmen",
+        "description": "Öffentliche Unternehmen und Institutionen"
+      },
+      {
+        "segment": "Personalvorsorgeeinrichtungen",
+        "description": "Personalvorsorgeeinrichtungen und Pensionskassen"
+      }
+    ],
+    "technologies": [
+      "OR",
+      "Swiss GAAP FER",
+      "IFRS",
+      "Tax Due Diligence"
+    ],
+    "certifications": [
+      "Zulassungsprüfung für Wirtschaftsprüfer des Fürstentums Liechtenstein"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Wirtschaftsprüfung",
+      "Steuern",
+      "Wirtschaftsberatung",
+      "Mergers & Acquisitions",
+      "Treuhand",
+      "Unternehmensbewertung",
+      "Due Diligence",
+      "Steuererklärungen",
+      "Tax Due Diligence",
+      "Nachfolgeplanung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "KPMG AG",
+        "context": "partner"
+      },
+      {
+        "name": "Ernst & Young AG",
+        "context": "partner"
+      },
+      {
+        "name": "Ostschweizerische Revisionsgesellschaft AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 8816
+}

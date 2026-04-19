@@ -1,0 +1,145 @@
+{
+  "uid": "CHE-219.120.305",
+  "website": "https://www.baudicht-ag.ch/",
+  "company": {
+    "uid": "CHE-219.120.305",
+    "name": "NL Baudicht GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Burgstrasse 14",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Ausführung von allgemeinen Dichtungsarbeiten, insbesondere Sanierungen und Beschichtungen von Boden- und Wandfläche sowie die Ausführung von Montagen und Konstruktionen in Glas und Metallen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.baudicht-ag.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Tiefbau- und Grundwasserabdichtung",
+        "description": "Abdichtung im Tiefbau mit System zur passenden Lösung",
+        "category": "product"
+      },
+      {
+        "name": "Hochbauabdichtung",
+        "description": "Abdichtung im Hochbau für höchste Qualität und professionelle Flexibilität",
+        "category": "product"
+      },
+      {
+        "name": "Instandsetzung/Sanierung",
+        "description": "Instandsetzung und Sanierung von bestehenden Bauten",
+        "category": "service"
+      },
+      {
+        "name": "Fugenabdichtungen",
+        "description": "Abdichtung von Fugen im Innen- und Aussenbereich",
+        "category": "product"
+      },
+      {
+        "name": "Systemabdichtungen nach SIA 272",
+        "description": "Abdichtungssysteme nach SIA 272 für höchste Qualität",
+        "category": "product"
+      },
+      {
+        "name": "Rissinjektionen",
+        "description": "Injektionen zur Sanierung von Rissen in Beton",
+        "category": "service"
+      },
+      {
+        "name": "Schwarzanstriche",
+        "description": "Anstriche zur Abdichtung von Oberflächen",
+        "category": "product"
+      },
+      {
+        "name": "Abdichtungskonzept erstellen",
+        "description": "Erstellung von Abdichtungskonzepten für individuelle Bauprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Projektplanung",
+        "description": "Planung und Beratung von Bauprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Beratung Bauherren",
+        "description": "Beratung von Bauherren und Architekten",
+        "category": "service"
+      },
+      {
+        "name": "Beratung Planer",
+        "description": "Beratung von Planern und Ingenieuren",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauunternehmen",
+        "description": "Bauunternehmen und Generalunternehmer"
+      },
+      {
+        "segment": "Architekten",
+        "description": "Architekten und Planer"
+      },
+      {
+        "segment": "private Bauherren",
+        "description": "Private Bauherren und Immobilienbesitzer"
+      },
+      {
+        "segment": "öffentliche Bauherren",
+        "description": "Öffentliche Bauherren und Institutionen"
+      }
+    ],
+    "technologies": [
+      "CNC milling",
+      "SAP ERP",
+      "Systemabdichtungen nach SIA 272",
+      "Rissinjektionen",
+      "Schwarzanstriche"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "SIA 272"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Abdichtung",
+      "Tiefbau",
+      "Hochbau",
+      "Instandsetzung",
+      "Sanierung",
+      "Fugenabdichtungen",
+      "Systemabdichtungen",
+      "Rissinjektionen",
+      "Schwarzanstriche"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "digam Bau GmbH",
+        "context": "customer"
+      },
+      {
+        "name": "Geilinger AG",
+        "context": "customer"
+      },
+      {
+        "name": "Aepli AG",
+        "context": "customer"
+      },
+      {
+        "name": "Allianz",
+        "context": "partner"
+      },
+      {
+        "name": "Helvetia Versicherungen AG",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 21,
+  "content_chars": 11199
+}

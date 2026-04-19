@@ -1,0 +1,88 @@
+{
+  "uid": "CHE-378.153.068",
+  "website": "https://hotelkrippe.ch/",
+  "company": {
+    "uid": "CHE-378.153.068",
+    "name": "Hotelkrippe GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Poststrasse 12",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt ein kinderfreundliches und zukunftsorientiertes Betreuungsangebot für Babies, Kleinkinder und Jugendliche sowie den Betrieb einer Kinderkrippe mit Übernachtungs- und Entlastungsangeboten und artverwandte Tätigkeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 50000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://hotelkrippe.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Tages- und Abendbetreuung",
+        "description": "Babys and children are cared for from 3 months to school age, Monday to Friday, between 06:00 and 21:00 hours",
+        "category": "service"
+      },
+      {
+        "name": "Übernachtung",
+        "description": "Overnight care for children, with individualized services and offers, bookable from Monday to Sunday",
+        "category": "service"
+      },
+      {
+        "name": "Zusatzleistungen",
+        "description": "Additional services such as hourly care, kindergarten escort, and meal services",
+        "category": "service"
+      },
+      {
+        "name": "Nanny-Services",
+        "description": "Nanny services for families, bookable by the hour, day, or long-term",
+        "category": "service"
+      },
+      {
+        "name": "Krankheitskompensation",
+        "description": "Compensation for missed days due to illness, with a doctor's note",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Families with children",
+        "description": "Parents with children from 3 months to school age, living in St.Gallen or surrounding areas"
+      },
+      {
+        "segment": "Working parents",
+        "description": "Parents with demanding careers, requiring flexible and reliable childcare solutions"
+      },
+      {
+        "segment": "Single parents",
+        "description": "Single parents requiring childcare support and flexibility"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Kinderbetreuung",
+      "Tagesbetreuung",
+      "Übernachtung",
+      "Nanny-Services",
+      "Zusatzleistungen",
+      "Familien",
+      "Eltern",
+      "Kinder"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Stadt St.Gallen",
+        "context": "partner"
+      },
+      {
+        "name": "Verso Versicherungstreuhand",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 17,
+  "content_chars": 9954
+}

@@ -1,0 +1,123 @@
+{
+  "uid": "CHE-105.210.841",
+  "website": "https://www.amiata.ch/",
+  "company": {
+    "uid": "CHE-105.210.841",
+    "name": "amiata gmbh",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Langgasse 16",
+    "address_city": "St. Gallen",
+    "address_zip": "9008",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Produktion von Tonaufnahmen, Organisation von Konzerten und Events, Handel mit Produkten wie Weinen, Tonträgern und weiteren passenden Artikeln, Beratung von Unternehmen in Markt-Strategien und Umsetzung von Produktentwicklungen. Die Gesellschaft kann sich in beliebiger Form an anderen Unternehmungen beteiligen, die Fusion mit ihnen eingehen oder andere Unternehmungen selbst gründen, erwerben oder pachten sowie Zweigniederlassungen im In- und Ausland errichten und Grundstücke erwerben, veräussern und verwalten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.amiata.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Weinverkauf",
+        "description": "Verkauf von Weinen aus verschiedenen Regionen",
+        "category": "product"
+      },
+      {
+        "name": "Weinberatung",
+        "description": "Beratung zu Wein auswahl und Weinpflege",
+        "category": "service"
+      },
+      {
+        "name": "Weinabonnement",
+        "description": "Monatliches Weinabonnement mit ausgewählten Weinen",
+        "category": "product"
+      },
+      {
+        "name": "Weingeschenke",
+        "description": "Weingeschenke und -präsente",
+        "category": "product"
+      },
+      {
+        "name": "Weinwissen",
+        "description": "Bildung und Information zu Wein",
+        "category": "service"
+      },
+      {
+        "name": "Weinproben",
+        "description": "Weinproben und -verkostungen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Weinliebhaber",
+        "description": "Personen, die Wein schätzen und trinken"
+      },
+      {
+        "segment": "Gaumenfreunde",
+        "description": "Personen, die gutes Essen und Trinken schätzen"
+      },
+      {
+        "segment": "Feinschmecker",
+        "description": "Personen, die sich für hochwertige Lebensmittel interessieren"
+      },
+      {
+        "segment": "Weinhändler",
+        "description": "Unternehmen, die Wein verkaufen oder importieren"
+      },
+      {
+        "segment": "Restaurants und Bars",
+        "description": "Gastronomiebetriebe, die Wein anbieten"
+      }
+    ],
+    "technologies": [
+      "Bioweinbau",
+      "Biodynamischer Anbau",
+      "Demeter-Richtlinien",
+      "Kontrollierter biologischer Anbau"
+    ],
+    "certifications": [
+      "Demeter-Zertifizierung",
+      "Bio-Siegel"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Wein",
+      "Biowein",
+      "Biodynamik",
+      "Demeter",
+      "Weinbau",
+      "Weinberatung",
+      "Weinabonnement",
+      "Weingeschenke",
+      "Weinwissen",
+      "Weinproben"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Antica Enotria",
+        "context": "Weingut"
+      },
+      {
+        "name": "La Jara",
+        "context": "Weingut"
+      },
+      {
+        "name": "Château Manissy",
+        "context": "Weingut"
+      },
+      {
+        "name": "Château Soucherie",
+        "context": "Weingut"
+      },
+      {
+        "name": "Tezza",
+        "context": "Weingut"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11855
+}

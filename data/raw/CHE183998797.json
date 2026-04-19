@@ -1,0 +1,129 @@
+{
+  "uid": "CHE-183.998.797",
+  "website": "https://dorfbeck.ch",
+  "company": {
+    "uid": "CHE-183.998.797",
+    "name": "Bäckerei Rohner AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "St. Georgenstrasse 58",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Betrieb einer Bäckerei-Konditorei mit Gastronomie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, Finanzierungen für eigene oder fremde Rechnung vornehmen, Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen, Marken, Patente, gewerbliche Schutzrechte und Know-how sowie andere Immaterialgüterrechte wie Erfindungspatente, gewerbliche Muster und Modelle, Fabrik- und Handelsmarken erwerben, halten, lizenzieren, verwerten und verkaufen, Liegenschaften erwerben, verwalten, belasten und verkaufen, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten sowie sich an anderen Unternehmen im In- und Ausland beteiligen und deren Geschäftsführung und Verwaltung übernehmen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://dorfbeck.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Brote und Kleinbrote",
+        "description": "Handgeformte Brote und Kleinbrote",
+        "category": "product"
+      },
+      {
+        "name": "Sandwiches",
+        "description": "Liebevoll gefüllte Sandwiches",
+        "category": "product"
+      },
+      {
+        "name": "Fladen",
+        "description": "Leckere Fladen süss und salzig",
+        "category": "product"
+      },
+      {
+        "name": "Präsente",
+        "description": "Stilvolle Präsente",
+        "category": "product"
+      },
+      {
+        "name": "Bäckerbrunch",
+        "description": "Sonntagsbrunch mit grossem Angebot",
+        "category": "service"
+      },
+      {
+        "name": "Catering",
+        "description": "Professioneller und herzlicher Service für Events",
+        "category": "service"
+      },
+      {
+        "name": "Take Away",
+        "description": "Zwischenverpflegungen wie Bircher-Müesli, Salate und Sandwiches",
+        "category": "product"
+      },
+      {
+        "name": "À la carte",
+        "description": "Angebot von Speisen und Getränken",
+        "category": "product"
+      },
+      {
+        "name": "Dessertkarte",
+        "description": "Angebot von Desserts",
+        "category": "product"
+      },
+      {
+        "name": "Mittagsmenüs",
+        "description": "Angebot von Mittagsmenüs",
+        "category": "product"
+      },
+      {
+        "name": "Monatsbrot",
+        "description": "Saisonales Monatsbrot",
+        "category": "product"
+      },
+      {
+        "name": "Coupekarte",
+        "description": "Angebot von Coupes",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Endverbraucher",
+        "description": "Privatpersonen, die Backwaren und Getränke kaufen"
+      },
+      {
+        "segment": "Gastronomie",
+        "description": "Restaurants, Cafes und Hotels, die Backwaren und Getränke für ihre Gäste kaufen"
+      },
+      {
+        "segment": "Event-Veranstalter",
+        "description": "Veranstalter von Events, die Catering-Dienstleistungen benötigen"
+      }
+    ],
+    "technologies": [
+      "Backöfen",
+      "Konditorei-Anlagen",
+      "CNC-Schneideanlagen"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "HACCP"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Bäckerei",
+      "Konditorei",
+      "Café",
+      "Backwaren",
+      "Getränke",
+      "Catering",
+      "Event"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Lindt & Sprüngli",
+        "context": "Lieferant von Couverturen"
+      },
+      {
+        "name": "Felchlin",
+        "context": "Lieferant von Couverturen"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 12083
+}

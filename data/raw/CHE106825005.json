@@ -1,0 +1,145 @@
+{
+  "uid": "CHE-106.825.005",
+  "website": "https://www.fsgeotechnik.ch/",
+  "company": {
+    "uid": "CHE-106.825.005",
+    "name": "FS Geotechnik AG Beratende Ingenieure ETH/SIA",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Föhrenstrasse 6a",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Untersuchungen, Expertisen und Ingenieurarbeiten der angewandten Erdwissenschaften, insbesondere Geotechnik, Geologie, Fundationstechnik, Bodenmechanik, Wasserbau, Umwelttechnik sowie EDV-Berechnungen in diesem Zusammenhang. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmen des In- und Auslandes beteiligen sowie gewerbliche Schutzrechte, Know-how und Grundstücke erwerben, verwerten und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.fsgeotechnik.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Geotechnik",
+        "description": "Beratung und Planung im Bereich Geotechnik",
+        "category": "service"
+      },
+      {
+        "name": "Geologie",
+        "description": "Geologische und hydrogeologische Abklärungen",
+        "category": "service"
+      },
+      {
+        "name": "Naturgefahren",
+        "description": "Beratung und Planung im Bereich Naturgefahren",
+        "category": "service"
+      },
+      {
+        "name": "Baugrunduntersuchungen",
+        "description": "Untersuchung und Analyse von Baugrund",
+        "category": "service"
+      },
+      {
+        "name": "Gutachtenerstellung",
+        "description": "Erstellung von Gutachten für Bauprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Projektierung",
+        "description": "Planung und Projektierung von Bauprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Berechnungen",
+        "description": "Berechnungen von Fundationen und Baugruben",
+        "category": "service"
+      },
+      {
+        "name": "Geotechnische Messungen",
+        "description": "Durchführung von geotechnischen Messungen",
+        "category": "service"
+      },
+      {
+        "name": "Fachbauleitungen",
+        "description": "Fachbauleitungen für Bauprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Beratungsaufgaben",
+        "description": "Beratung bei Bauprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Deponie- und Erd- und Dammbau",
+        "description": "Beratung und Planung im Bereich Deponie- und Erd- und Dammbau",
+        "category": "service"
+      },
+      {
+        "name": "Geo-IT",
+        "description": "Anwendung von Geo-IT-Tools für Bauprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Notfalleinsätze",
+        "description": "Schnell vor Ort bei Steinschlag, Rutschungen, Hangmuren, Gleitschnee oder Geländedeformationen",
+        "category": "service"
+      },
+      {
+        "name": "Arbeiten am hängenden Seil",
+        "description": "Arbeiten am hängenden Seil für die Abklärung von Stein- und Blockschlag",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauindustrie",
+        "description": "Bauunternehmen und -entwickler"
+      },
+      {
+        "segment": "Öffentliche Hand",
+        "description": "Staatliche und kommunale Behörden"
+      },
+      {
+        "segment": "Private",
+        "description": "Private Bauherren und -eigentümer"
+      }
+    ],
+    "technologies": [
+      "Plaxis Finite Elemente",
+      "BricsCAD Pro",
+      "QGIS (Open Source GIS)",
+      "EWS (thermische Simulation Erdwärmesonden)",
+      "Van Essen Instruments Diver-Office"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Geotechnik",
+      "Geologie",
+      "Naturgefahren",
+      "Baugrunduntersuchungen",
+      "Gutachtenerstellung",
+      "Projektierung",
+      "Berechnungen",
+      "Geotechnische Messungen",
+      "Fachbauleitungen",
+      "Beratungsaufgaben"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "SBB",
+        "context": "Kunde"
+      },
+      {
+        "name": "ASTRA",
+        "context": "Kunde"
+      },
+      {
+        "name": "Comunident",
+        "context": "Unterstützter Verein"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 38,
+  "content_chars": 12062
+}

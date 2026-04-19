@@ -1,0 +1,153 @@
+{
+  "uid": "CHE-115.288.170",
+  "website": "https://www.avara.ch",
+  "company": {
+    "uid": "CHE-115.288.170",
+    "name": "avara immobilien ag",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Zweibruggenmühlestrasse 18",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Kauf, Verkauf und Handel mit Liegenschaften, Vermittlung und Verwaltung von Liegenschaften sowie Erbringen von Dienstleistungen auf den Gebieten der Generalunternehmung, Bautreuhand und Architektur, jeweils im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Betriebsstätten im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 150000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.avara.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Strategische Planung",
+        "description": "Markt- und Machbarkeitsstudie, Nutzungskonzept, Nutzungsoptimierung, Kostenanalyse, GU-Ausschreibung",
+        "category": "service"
+      },
+      {
+        "name": "Projektentwicklung",
+        "description": "Baulandbeschaffung, Baurechtliche Beratung, Baubewilligungsprozess, Vermarktungskonzept, Investorenverpflichtung",
+        "category": "service"
+      },
+      {
+        "name": "Finanzierung",
+        "description": "Beratung, Finanzierung, Vorfinanzierung, Teilfinanzierung, Projektfinanzierung",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverwaltung",
+        "description": "Verwaltung und Pflege von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienentwicklung",
+        "description": "Entwicklung von Immobilien-Projekten",
+        "category": "service"
+      },
+      {
+        "name": "Investorenvermittlung",
+        "description": "Vermittlung von Investoren für Immobilien-Projekte",
+        "category": "service"
+      },
+      {
+        "name": "Finanz- und Investitionsberatung",
+        "description": "Beratung bei Finanz- und Investitionsentscheidungen",
+        "category": "service"
+      },
+      {
+        "name": "Totalsanierung",
+        "description": "Sanierung von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Baulandbeschaffung",
+        "description": "Beschaffung von Bauland für Immobilien-Projekte",
+        "category": "service"
+      },
+      {
+        "name": "Baurechtliche Beratung",
+        "description": "Beratung bei baurechtlichen Angelegenheiten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private Eigentümer",
+        "description": "Private Personen, die Immobilien besitzen oder entwickeln möchten"
+      },
+      {
+        "segment": "Investoren",
+        "description": "Personen oder Unternehmen, die in Immobilien investieren möchten"
+      },
+      {
+        "segment": "Unternehmen",
+        "description": "Unternehmen, die Immobilien für ihre Geschäftstätigkeit benötigen"
+      },
+      {
+        "segment": "Immobilienfonds",
+        "description": "Fonds, die in Immobilien investieren"
+      },
+      {
+        "segment": "Bauherren",
+        "description": "Personen oder Unternehmen, die Immobilien entwickeln oder sanieren möchten"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilien",
+      "Immobilienentwicklung",
+      "Immobilienverwaltung",
+      "Finanzierung",
+      " Investorenvermittlung",
+      "Baurechtliche Beratung",
+      "Totalsanierung",
+      "Baulandbeschaffung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Keos Immobilien AG",
+        "context": "Eigentümer"
+      },
+      {
+        "name": "Aveon AG",
+        "context": "Bauherr"
+      },
+      {
+        "name": "Bridgewater Property Investments Ltd",
+        "context": "Eigentümer"
+      },
+      {
+        "name": "Post Immobilien AG",
+        "context": "Nutzer"
+      },
+      {
+        "name": "BFW Immobilien Fonds",
+        "context": "Eigentümer"
+      },
+      {
+        "name": "FRIT Immobilien AG",
+        "context": "Eigentümer"
+      },
+      {
+        "name": "PMTS Immobilien AG",
+        "context": "Bauherr"
+      },
+      {
+        "name": "DIRECO AG",
+        "context": "Eigentümer"
+      },
+      {
+        "name": "Raumwerk AG",
+        "context": "Bauherr"
+      },
+      {
+        "name": "tecti ag",
+        "context": "Bauherr"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 7745
+}

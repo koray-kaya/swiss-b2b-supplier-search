@@ -1,0 +1,125 @@
+{
+  "uid": "CHE-108.618.865",
+  "website": "https://www.lawil.ch",
+  "company": {
+    "uid": "CHE-108.618.865",
+    "name": "Lawil Gerüstbau AG St. Gallen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Simonstrasse 7",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt Handel, An- und Verkauf, Montage und Verleih von Baugeräten und sonstige Geschäfte in der gleichen Fachrichtung. Die Gesellschaft kann Unternehmen gleicher oder ähnlicher Art erwerben, sich in jeder rechtlich möglichen Form an solchen Unternehmen beteiligen, Immobilien erwerben, belasten und veräussern und im Übrigen alle Geschäfte tätigen und Verträge abschliessen, welche der Förderung des Gesellschaftszweckes dienlich sind oder im Zusammenhang mit der Anlage ihrer Mittel stehen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+    "capital": 800000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.lawil.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Fassadengerüste",
+        "description": "Gerüste für Fassadenarbeiten",
+        "category": "product"
+      },
+      {
+        "name": "Hänge-/Konsolenkopfgerüste",
+        "description": "Gerüste für Arbeiten an hängenden Konstruktionen",
+        "category": "product"
+      },
+      {
+        "name": "Traggerüste",
+        "description": "Gerüste für die Unterstützung von Lasten",
+        "category": "product"
+      },
+      {
+        "name": "Flächengerüste",
+        "description": "Gerüste für die Erstellung von Arbeitsplattformen",
+        "category": "product"
+      },
+      {
+        "name": "Notdächer",
+        "description": "Temporäre Wetterschutzlösungen",
+        "category": "product"
+      },
+      {
+        "name": "Rollgerüste",
+        "description": "Modulare und mobile Gerüste",
+        "category": "product"
+      },
+      {
+        "name": "Spezialitäten",
+        "description": "Individuelle Gerüstlösungen für komplexe Anforderungen",
+        "category": "product"
+      },
+      {
+        "name": "Gerüstplanung",
+        "description": "Beratende Funktion bei der Planung von Bauprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Gerüstbau",
+        "description": "Errichtung von Gerüsten für Bauprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Gerüstvermietung",
+        "description": "Vermietung von Gerüsten an Kunden",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Bauindustrie",
+        "description": "Unternehmen und Privatpersonen aus der Bauindustrie"
+      },
+      {
+        "segment": "Architekten und Ingenieure",
+        "description": "Planer und Berater im Bauwesen"
+      },
+      {
+        "segment": "Immobilienbesitzer",
+        "description": "Eigentümer von Immobilien, die Renovierungen oder Umbauten durchführen"
+      },
+      {
+        "segment": "Generalunternehmer",
+        "description": "Unternehmen, die als Generalunternehmer für Bauprojekte tätig sind"
+      }
+    ],
+    "technologies": [
+      "Layher Gerüstsysteme",
+      "Layher TG60",
+      "Layher Allround-Gerüst"
+    ],
+    "certifications": [
+      "SUVA-Label «Vorbildliche Unternehmung im Gerüstbau»"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Gerüstbau",
+      "Fassadengerüste",
+      "Traggerüste",
+      "Flächengerüste",
+      "Notdächer",
+      "Rollgerüste",
+      "Spezialitäten",
+      "Gerüstplanung",
+      "Gerüstvermietung",
+      "Bauindustrie"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Layher",
+        "context": "Partner"
+      },
+      {
+        "name": "SUVA",
+        "context": "Zertifizierungsstelle"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 15,
+  "content_chars": 7481
+}

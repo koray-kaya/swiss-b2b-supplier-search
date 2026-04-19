@@ -1,0 +1,144 @@
+{
+  "uid": "CHE-297.970.593",
+  "website": "https://finwiwo.ch/",
+  "company": {
+    "uid": "CHE-297.970.593",
+    "name": "FINWIWO AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Oberstrasse 153",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Beratung, Vermittlung und Verwaltung im Versicherungsbereich sowie den Verkauf von Produkten im Bereich der Finanz- und Versicherungsdienstleistungen für Unternehmen und Privatpersonen nebst Erwerb, Halten, Verwalten und Veräusserung sowie Umbau und Renovation von Immobilien aller Art und die Erbringung von sämtlichen Dienstleistungen in diesen Bereichen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 150000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://finwiwo.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Steuererklärung",
+        "description": "FINWIWO offers tax declaration services to help clients save time and reduce stress.",
+        "category": "service"
+      },
+      {
+        "name": "Hypotheken",
+        "description": "FINWIWO provides mortgage services to help clients achieve their financial goals.",
+        "category": "service"
+      },
+      {
+        "name": "Vorsorge",
+        "description": "FINWIWO offers pension planning and retirement savings services to help clients secure their financial future.",
+        "category": "service"
+      },
+      {
+        "name": "Vermögen",
+        "description": "FINWIWO provides wealth management services to help clients build and protect their assets.",
+        "category": "service"
+      },
+      {
+        "name": "Versicherungen",
+        "description": "FINWIWO offers insurance services to help clients protect themselves and their loved ones from financial risks.",
+        "category": "service"
+      },
+      {
+        "name": "Betriebshaftpflicht",
+        "description": "FINWIWO provides liability insurance services to help businesses protect themselves from financial risks.",
+        "category": "service"
+      },
+      {
+        "name": "Sachversicherungen",
+        "description": "FINWIWO offers property insurance services to help clients protect their assets from damage or loss.",
+        "category": "service"
+      },
+      {
+        "name": "Betriebsrechtsschutz",
+        "description": "FINWIWO provides legal protection services to help businesses navigate complex legal issues.",
+        "category": "service"
+      },
+      {
+        "name": "Berufliche Vorsorge (BVG)",
+        "description": "FINWIWO offers occupational pension services to help clients save for retirement.",
+        "category": "service"
+      },
+      {
+        "name": "Unfall (UVG)",
+        "description": "FINWIWO provides accident insurance services to help clients protect themselves from financial risks in the event of an accident.",
+        "category": "service"
+      },
+      {
+        "name": "Krankentaggeld (KTG)",
+        "description": "FINWIWO offers daily sickness benefit insurance services to help clients protect themselves from financial risks in the event of illness.",
+        "category": "service"
+      },
+      {
+        "name": "Motorfahrzeugflotten",
+        "description": "FINWIWO provides fleet insurance services to help businesses protect their vehicles from damage or loss.",
+        "category": "service"
+      },
+      {
+        "name": "Transport",
+        "description": "FINWIWO offers transportation insurance services to help clients protect themselves from financial risks during transportation.",
+        "category": "service"
+      },
+      {
+        "name": "Cyber-Versicherung",
+        "description": "FINWIWO provides cyber insurance services to help clients protect themselves from financial risks related to cyber attacks.",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Individuals",
+        "description": "FINWIWO serves private individuals with financial planning and insurance needs."
+      },
+      {
+        "segment": "Families",
+        "description": "FINWIWO serves families with financial planning, insurance, and pension planning needs."
+      },
+      {
+        "segment": "Businesses",
+        "description": "FINWIWO serves businesses with financial planning, insurance, and risk management needs."
+      },
+      {
+        "segment": "Expats",
+        "description": "FINWIWO serves expatriates with financial planning, insurance, and pension planning needs."
+      },
+      {
+        "segment": "Entrepreneurs",
+        "description": "FINWIWO serves entrepreneurs with financial planning, insurance, and risk management needs."
+      }
+    ],
+    "technologies": [
+      "FormCraft - WordPress form builder"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Steuererklärung",
+      "Vorsorge",
+      "Vermögen",
+      "Versicherungen",
+      "Finanzplanung",
+      "Pension planning",
+      "Risk management",
+      "Insurance",
+      "Wealth management"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Zugerberg Finanz",
+        "context": "partner"
+      },
+      {
+        "name": "Everon",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11972
+}

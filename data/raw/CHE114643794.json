@@ -1,0 +1,100 @@
+{
+  "uid": "CHE-114.643.794",
+  "website": "https://acundis.com/",
+  "company": {
+    "uid": "CHE-114.643.794",
+    "name": "acundis AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Merkurstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Entwicklung, Design von und Handel mit Textilien aller Art, vor allem im Bereich Stickereien sowie Durchführung aller damit zusammenhängender Geschäfte. Die Gesellschaft kann Grundeigentum erwerben, belasten, veräussern, verwalten und alle mit diesen Immobilien im Zusammenhang stehenden Geschäfte tätigen und Verträge schliessen, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen, Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten sowie sich an anderen Unternehmen beteiligen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://acundis.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Embroidery services",
+        "description": "High-quality embroidery services for lingerie, prêt-à-porter, and haute couture fashion markets",
+        "category": "service"
+      },
+      {
+        "name": "Custom embroidery designs",
+        "description": "Creation of unique and exclusive embroidery designs for clients",
+        "category": "service"
+      },
+      {
+        "name": "Textile development",
+        "description": "Development of textiles for fashion and embroidery applications",
+        "category": "service"
+      },
+      {
+        "name": "Haute couture embroidery",
+        "description": "High-end embroidery services for haute couture fashion designs",
+        "category": "service"
+      },
+      {
+        "name": "Lingerie embroidery",
+        "description": "Embroidery services for lingerie and intimate apparel",
+        "category": "service"
+      },
+      {
+        "name": "Prêt-à-porter embroidery",
+        "description": "Embroidery services for ready-to-wear fashion designs",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Fashion designers",
+        "description": "Designers of haute couture, prêt-à-porter, and lingerie fashion"
+      },
+      {
+        "segment": "Fashion brands",
+        "description": "Brands in the fashion industry, including lingerie, prêt-à-porter, and haute couture"
+      },
+      {
+        "segment": "Textile manufacturers",
+        "description": "Companies that produce textiles for fashion and embroidery applications"
+      }
+    ],
+    "technologies": [
+      "Embroidery machines",
+      "Digital printing",
+      "Calendering",
+      "Overprinting",
+      "Transfer printing"
+    ],
+    "certifications": [
+      "Oekotex standard"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Embroidery",
+      "Haute couture",
+      "Prêt-à-porter",
+      "Lingerie",
+      "Textile development",
+      "Custom designs",
+      "Fashion"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Maison Lejaby",
+        "context": "customer"
+      },
+      {
+        "name": "Wacoal Salute",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 11,
+  "content_chars": 11762
+}

@@ -1,0 +1,161 @@
+{
+  "uid": "CHE-414.515.270",
+  "website": "https://www.heviitech.com/",
+  "company": {
+    "uid": "CHE-414.515.270",
+    "name": "hevii technologie GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Redingstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Entwicklung und Vertrieb von Erbringung von Dienstleistungen und Produkten sowie Projektabwicklungen für die Industrie. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen im In- und Ausland beteiligen, im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten, Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.heviitech.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Bolting Technology Services",
+        "description": "Providing expertise in bolting technology to ensure reliability and safety of equipment and structures",
+        "category": "service"
+      },
+      {
+        "name": "Ultrasonic Bolt Elongation Measurement Technology",
+        "description": "Measuring bolt elongation using ultrasonic technology",
+        "category": "product"
+      },
+      {
+        "name": "Comprehensive Interactive Personnel Training",
+        "description": "Developing bolting technology knowledge for personnel to enhance facility reliability",
+        "category": "service"
+      },
+      {
+        "name": "Technical Management Services",
+        "description": "Providing 3rd-party support and critical bolted-joint verification/inspections",
+        "category": "service"
+      },
+      {
+        "name": "Risk Analysis",
+        "description": "Analyzing risks associated with bolting processes",
+        "category": "service"
+      },
+      {
+        "name": "Forensic Analysis",
+        "description": "Conducting forensic analysis of bolt failures",
+        "category": "service"
+      },
+      {
+        "name": "Construction/Maintenance Third Party QA",
+        "description": "Providing third-party quality assurance for construction and maintenance projects",
+        "category": "service"
+      },
+      {
+        "name": "Liner Bolt Failures Analysis",
+        "description": "Analyzing liner bolt failures to prevent future occurrences",
+        "category": "service"
+      },
+      {
+        "name": "Bolt Stress Management",
+        "description": "Managing bolt stress to prevent failures",
+        "category": "service"
+      },
+      {
+        "name": "NDT - NDE",
+        "description": "Providing non-destructive testing and evaluation services",
+        "category": "service"
+      },
+      {
+        "name": "Advanced Bolting Equipment",
+        "description": "Providing equipment to optimize bolted joint assembly processes",
+        "category": "product"
+      },
+      {
+        "name": "Data Acquisition Hardware and Software",
+        "description": "Providing hardware and software solutions for data acquisition and management",
+        "category": "product"
+      },
+      {
+        "name": "Control and Verification Instrumentation",
+        "description": "Providing instrumentation for control and verification of bolting processes",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Oil and Gas",
+        "description": "Companies in the oil and gas industry requiring bolting technology services"
+      },
+      {
+        "segment": "Power Generation",
+        "description": "Companies in the power generation industry requiring bolting technology services"
+      },
+      {
+        "segment": "Chemical Processing",
+        "description": "Companies in the chemical processing industry requiring bolting technology services"
+      },
+      {
+        "segment": "Manufacturing",
+        "description": "Companies in the manufacturing industry requiring bolting technology services"
+      },
+      {
+        "segment": "Construction",
+        "description": "Companies in the construction industry requiring bolting technology services"
+      },
+      {
+        "segment": "Mechanical Contractors",
+        "description": "Mechanical contractors requiring bolting technology services"
+      },
+      {
+        "segment": "EPCs",
+        "description": "Engineering, procurement, and construction companies requiring bolting technology services"
+      }
+    ],
+    "technologies": [
+      "Ultrasonic Bolt Elongation Measurement",
+      "CNC Milling",
+      "High-Speed Digital Signal Processing",
+      "RS232 Interface",
+      "NDT - NDE",
+      "Linear Regression",
+      "Vector Optimization"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "NIST",
+      "MIL-STD-45662A"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Bolting Technology",
+      "Ultrasonic Measurement",
+      "Risk Analysis",
+      "Forensic Analysis",
+      "Technical Management",
+      "NDT - NDE",
+      "Advanced Bolting Equipment",
+      "Data Acquisition",
+      "Control and Verification"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "NASA",
+        "context": "customer"
+      },
+      {
+        "name": "WordPress",
+        "context": "technology provider"
+      },
+      {
+        "name": "aThemes",
+        "context": "technology provider"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 11865
+}

@@ -1,0 +1,95 @@
+{
+  "uid": "CHE-103.275.077",
+  "website": "https://interrevision.ch",
+  "company": {
+    "uid": "CHE-103.275.077",
+    "name": "Interrevision AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 302",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Bearbeitung aller in das Aufgabengebiet einer Revisions- und Treuhandgesellschaft fallenden Mandate wie Wirtschaftsprüfung, Revisionen, Bewertungen und Expertisen, Steuerberatung, Unternehmensberatung und Abwicklung von Treuhandmandaten und Liquidationen. Die Gesellschaft kann im Inland und im Ausland tätig sein, sich an anderen Gesellschaften und Unternehmungen beteiligen, Grundeigentum erwerben, verwalten und veräussern sowie im Inland und im Ausland Zweigniederlassungen, Filialen und Betriebsstätten errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://interrevision.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Ordentliche und eingeschränkte Revisionen",
+        "description": "Revisionen nach Obligationenrecht und Prüfung von Einzel- und Konzernabschlüssen nach Swiss GAAP FER",
+        "category": "service"
+      },
+      {
+        "name": "Prüfung von Personalvorsorgestiftungen und NPO",
+        "description": "Prüfung von Personalvorsorgestiftungen und NPO nach Swiss GAAP FER",
+        "category": "service"
+      },
+      {
+        "name": "Review und Full Audits",
+        "description": "Review und Full Audits von Einzelabschlüssen und Konzernreporting-Packages",
+        "category": "service"
+      },
+      {
+        "name": "Prüfung von öffentlich-rechtlichen Körperschaften und Institutionen",
+        "description": "Prüfung von öffentlich-rechtlichen Körperschaften und Institutionen wie Gemeinden und Schulgemeinden",
+        "category": "service"
+      },
+      {
+        "name": "Spezial- und Sonderprüfungen",
+        "description": "Spezial- und Sonderprüfungen wie qualifizierte Gründung und Kapitalerhöhung",
+        "category": "service"
+      },
+      {
+        "name": "Beratung und Einführung von internen Kontrollsystemen",
+        "description": "Beratung und Einführung von internen Kontrollsystemen und Swiss GAAP FER-Einführungen",
+        "category": "service"
+      },
+      {
+        "name": "Begleitung Umstellung Rechnungslegungsstandards",
+        "description": "Begleitung bei der Umstellung von Rechnungslegungsstandards",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Klein- und Mittelunternehmen",
+        "description": "Klein- und Mittelunternehmen in der Schweiz"
+      },
+      {
+        "segment": "Gemeinden und Schulgemeinden",
+        "description": "Öffentlich-rechtliche Körperschaften und Institutionen"
+      },
+      {
+        "segment": "NPO und Personalvorsorgestiftungen",
+        "description": "Non-Profit-Organisationen und Personalvorsorgestiftungen"
+      }
+    ],
+    "technologies": [
+      "Swiss GAAP FER"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Wirtschaftsprüfung",
+      "Revision",
+      "Treuhand",
+      "Steuerberatung",
+      "Swiss GAAP FER",
+      "Interne Kontrollsysteme",
+      "Rechnungslegungsstandards"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "altrimo treuhand group AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 3,
+  "content_chars": 2863
+}

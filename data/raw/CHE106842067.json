@@ -1,0 +1,139 @@
+{
+  "uid": "CHE-106.842.067",
+  "website": "https://www.gastroblitz.ch/",
+  "company": {
+    "uid": "CHE-106.842.067",
+    "name": "Gastroblitz AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Sittertalstrasse 34",
+    "address_city": "St. Gallen",
+    "address_zip": "9014",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Der Zweck der Gesellschaft ist der Handel mit Lebensmitteln, insbesondere mit Fleisch und Fleischwaren und weitere damit zusammenhängende Tätigkeiten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern, pachten, verpachten und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 300000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.gastroblitz.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Frischfleisch",
+        "description": "Frischfleisch vom Rind, Kalb, Schwein, Lamm, Pferd, Kaninchen, saionsales Wild, diverses Geflügel",
+        "category": "product"
+      },
+      {
+        "name": "Wurstwaren",
+        "description": "Olmabratwurst, Cervelats, Schüblig, Weisswürstli, Schweinswürstli, Wienerli, Schweinsbratwurst, Siedwurst, Cipollata, Saucisson",
+        "category": "product"
+      },
+      {
+        "name": "Charcuterie",
+        "description": "Fleischkäse, Hinter-/Vorderschinken, Buureschinken, Zigan Schinken, Mortadella, Gefüllte Kalbsbrust, Schwartenmagen, Mostbröckli, Bündnerfleisch, Rohschinken, Coppa, Buurespeck, Salami",
+        "category": "product"
+      },
+      {
+        "name": "Grilladen",
+        "description": "Schweinshuftsteak an diversen Marinaden, Mixed-Spiesse, Poulet-Teile, Pouletschenkelsteaks, Lammnierstücke, Rinds-Pfeffersteaks, Schweinssteak von der Huft, -Nierstück, -Hals",
+        "category": "product"
+      },
+      {
+        "name": "Nose to Tail",
+        "description": "Gnagi gekocht, Kalbsfüsse, Kalbskopf, Kalbsleber, Kalbsmilken, Kalbszüngli gesalzen, Ochsenmaul gekocht, Rindskutteln Plätz und geschnetzelt, Rindsoxtail, Schwartenmagen, Schweinsfüssli, Schweinshaxen, Schweinsleber, Siedfleisch gekocht, Wädli gekocht, Schweins Kesselfleisch gekocht, Schweins Wädli / Gnagi gekocht, Rind Siedfleisch",
+        "category": "product"
+      },
+      {
+        "name": "Convenience",
+        "description": "Rind-Fleischvögel, Geflügel-Fleischvögel, Kalb-Fleischvögel, Mixed-Spiesse, Brätkügeli, Geflügel-Brätkügeli, Schweden-Braten gespickt mit getrockneten Pflaumen, Walliser-Braten gespickt mit getrockneten Aprikosen, Gefüllte Kalbsbrust, fixfertig gebraten, Gefüllte Trutenbrust, fixfertig gebraten, Zigeuner-Gulasch mit Gemüse, Adrio paniert, Emmentaler-Schnitzel, Tessinerbraten, Cordon-bleu, Panierte Schweinsplätzli, Jägerschnitzel, Schweins-Saltimbocca, Truten-Saltimbocca, Kalbs-Saltimbocca, Appenzeller Braten, Appenzeller Brätschnitzel, Geflügel Adrio paniert, Adrio erwellt, Hackbeefsteak, Hamburger, Schweins Geschnetzeltes GYROS, Schweins Filet im Teig, Schweins Filet im Brät und Speckmantel, Thurgauer Braten, gespickt mit getrockneten Äpfeln, Zigeuner Geschnetzeltes, Cordonbleu paniert, Schweine oder Kalbfleisch, Diverse Cordonbleu Arten, Convenience Zum selber Backen (zsb), Hackbraten, Grossmutterart, Rinds Hackbraten, Geflügel Hackbraten, Kalbs Hackbraten, Geflügel Pariserbraten, Geflügel Fleischkäse, Geflügel Fleischkäse mit Mostbröckli, Pizza Fleischkäse, Emmentaler-Braten, Pariser-Braten",
+        "category": "product"
+      },
+      {
+        "name": "Fisch und Meeresfrüchte",
+        "description": "Tiefgekühlt, Diverse Crevetten, Lachs- / Salm-Portionen, Dorschfilet, Tilapiafilet, Zanderfilet, Pangasius, Rauchlachs geschnitten, Eglifilets im Teig, Zanderfilets im Teig, Pangasiusfilets im Teig, Fischstäbchen, Fischschnitten, Forellenfilets geräucht, Forellen Knusperli, Lachs Knusperli, Seehecht Knusperli, Zander Knusperli, Egli Knusperli",
+        "category": "product"
+      },
+      {
+        "name": "Käse",
+        "description": "Appenzeller Classic, Tilsiter, Emmentaler, Der scharfe Maxx, Säntiskäse, Raclette Käse, Reibkäse, Appenzeller Reibkäse grob (Röstiraffel), Bodensee-Käse, Müller Thurgau, Füürtüfel, Mozzarella, Innerschwyzer Hartkäse",
+        "category": "product"
+      },
+      {
+        "name": "Lieferdienst",
+        "description": "Lieferung von hochwertigen Fleischprodukten für die Gastronomie und Hotellerie",
+        "category": "service"
+      },
+      {
+        "name": "Beratung",
+        "description": "Beratung für Gastronomie und Hotellerie bei der Auswahl von Fleischprodukten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Gastronomie",
+        "description": "Restaurants, Hotels, Catering-Unternehmen"
+      },
+      {
+        "segment": "Hotellerie",
+        "description": "Hotels, Pensionen, Gasthöfe"
+      },
+      {
+        "segment": "Lebensmittelindustrie",
+        "description": "Hersteller von Lebensmitteln"
+      },
+      {
+        "segment": "Einzelhandel",
+        "description": "Supermärkte, Fachgeschäfte für Lebensmittel"
+      }
+    ],
+    "technologies": [
+      "Logistik- und Lieferkettenmanagement",
+      "Qualitätskontrollsysteme",
+      "Produktionsplanung und -steuerung",
+      "ERP-Systeme",
+      "Online-Shop- und Bestellplattformen"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 22000",
+      "Regio.garantie",
+      "CULINARIUM"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Fleischprodukte",
+      "Gastronomie",
+      "Hotellerie",
+      "Lebensmittelindustrie",
+      "Logistik",
+      "Qualitätskontrolle",
+      "Produktionsplanung",
+      "ERP-Systeme",
+      "Online-Shop",
+      "Regio.garantie",
+      "CULINARIUM"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Carna Gallo",
+        "context": "partner"
+      },
+      {
+        "name": "ENSOY",
+        "context": "partner"
+      },
+      {
+        "name": "Fredag",
+        "context": "partner"
+      },
+      {
+        "name": "Frifag",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12018
+}

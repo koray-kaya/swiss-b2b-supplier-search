@@ -1,0 +1,119 @@
+{
+  "uid": "CHE-110.576.087",
+  "website": "https://www.ats-automation.ch",
+  "company": {
+    "uid": "CHE-110.576.087",
+    "name": "ATS Automation GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Teufener Strasse 167",
+    "address_city": "St. Gallen",
+    "address_zip": "9012",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Entwicklung, Beratung und Produktion im Bereich Automation, Leittechnik und Sondermaschinenbau, den Verkauf von Hard- und Software sowie Unterhaltsarbeiten im elektromechanischen Bereich. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich bei anderen Unternehmungen des In- und Auslandes beteiligen, solche erwerben und errichten, den Betrieb verwandter Geschäftszweige aufnehmen, Grundstücke erwerben, verwerten und veräussern, Urheberrechte, Patente und Lizenzen aller Art erwerben, verwalten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ats-automation.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Automation",
+        "description": "ATS Automation GmbH offers automation solutions for industrial processes",
+        "category": "product"
+      },
+      {
+        "name": "Instandhaltung",
+        "description": "The company provides maintenance services for production plants and machines",
+        "category": "service"
+      },
+      {
+        "name": "Retrofit",
+        "description": "ATS Automation GmbH offers retrofitting services to update existing machines and systems",
+        "category": "service"
+      },
+      {
+        "name": "Mechanisches Engineering",
+        "description": "The company provides mechanical engineering services using Autodesk Inventor",
+        "category": "service"
+      },
+      {
+        "name": "Elektroplanung und Schemaerstellung",
+        "description": "ATS Automation GmbH offers electrical planning and schema creation services using ESPlan",
+        "category": "service"
+      },
+      {
+        "name": "Prüfzelle mit Delta-Roboter",
+        "description": "The company provides a testing cell with a delta robot for automated quality control",
+        "category": "product"
+      },
+      {
+        "name": "Steuerungs- und Antriebstechnik",
+        "description": "ATS Automation GmbH offers control and drive technology solutions using BECKHOFF products",
+        "category": "product"
+      },
+      {
+        "name": "Bildverarbeitungssysteme",
+        "description": "The company provides image processing systems using OMRON products",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industrial manufacturing",
+        "description": "Companies in the industrial manufacturing sector"
+      },
+      {
+        "segment": "Machine building",
+        "description": "Machine building companies that require automation and control solutions"
+      },
+      {
+        "segment": "Production plants",
+        "description": "Production plants that need maintenance and retrofitting services"
+      }
+    ],
+    "technologies": [
+      "Autodesk Inventor",
+      "BECKHOFF",
+      "OMRON",
+      "ESPlan",
+      "TwinCAT",
+      "Windows XP"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Automation",
+      "Instandhaltung",
+      "Retrofit",
+      "Mechanisches Engineering",
+      "Elektroplanung",
+      "Steuerungs- und Antriebstechnik",
+      "Bildverarbeitungssysteme",
+      "Delta-Roboter",
+      "Industrielle Fertigung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "OMRON Electronics AG",
+        "context": "partner"
+      },
+      {
+        "name": "BECKHOFF",
+        "context": "partner"
+      },
+      {
+        "name": "Autodesk",
+        "context": "technology partner"
+      },
+      {
+        "name": "Frei Fördertechnik AG",
+        "context": "supplier"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 27,
+  "content_chars": 7567
+}

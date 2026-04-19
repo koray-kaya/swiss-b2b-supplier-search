@@ -1,0 +1,132 @@
+{
+  "uid": "CHE-218.772.480",
+  "website": "https://fagetti.net/",
+  "company": {
+    "uid": "CHE-218.772.480",
+    "name": "Fagetti Kommunikation GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Schorenstrasse 76",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Führung einer Kommunikationsagentur mit der Erbringung von Dienstleistungen im Bereich der Beratung, Organisation sowie der digitalen und visuellen Konzeptionierung und Gestaltung integrierter Kommunikationslösungen und Kampagnen. Die Gesellschaft kann sich an anderen Unternehmen des In- und Auslandes beteiligen, Liegenschaften, Patente, Lizenzen etc. erwerben, veräussern und verwalten sowie Zweigniederlassungen errichten.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://fagetti.net/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Branding und Storytelling",
+        "description": "Development of visual and content-related appearance, including screen designs and SEO optimization",
+        "category": "service"
+      },
+      {
+        "name": "Corporate Identity und Design",
+        "description": "Creation of corporate identity and design concepts",
+        "category": "service"
+      },
+      {
+        "name": "Digitale Präsenz - Webseiten",
+        "description": "Development and maintenance of websites based on WordPress templates",
+        "category": "service"
+      },
+      {
+        "name": "Digitale Präsenz - Kurzfilme, Spots und Corporate Filme",
+        "description": "Production of short films, spots, and corporate films for social media and other channels",
+        "category": "service"
+      },
+      {
+        "name": "Kommunikationsstrategie",
+        "description": "Development of communication strategies for companies and organizations",
+        "category": "service"
+      },
+      {
+        "name": "Markensteuerrad",
+        "description": "Brand management and strategy development",
+        "category": "service"
+      },
+      {
+        "name": "Organisation + Umsetzung",
+        "description": "Project management and implementation of various marketing and communication projects",
+        "category": "service"
+      },
+      {
+        "name": "Politische Beratung",
+        "description": "Political consulting and strategy development for companies and organizations",
+        "category": "service"
+      },
+      {
+        "name": "Veränderungsprozesse analysieren und steuern",
+        "description": "Analysis and management of change processes in companies and organizations",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Unternehmen",
+        "description": "Companies of various sizes and industries"
+      },
+      {
+        "segment": "Organisationen",
+        "description": "Organizations, including non-profits and public institutions"
+      },
+      {
+        "segment": "Unternehmer",
+        "description": "Entrepreneurs and small business owners"
+      },
+      {
+        "segment": "Geschäftsleitungsmitglieder",
+        "description": "CEOs and members of executive boards"
+      }
+    ],
+    "technologies": [
+      "WordPress",
+      "Actioncam",
+      "SEO optimization"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Kommunikation",
+      "Marketing",
+      "Branding",
+      "Storytelling",
+      "Corporate Identity",
+      "Digitale Präsenz",
+      "Webseiten",
+      "Kurzfilme",
+      "Spots",
+      "Corporate Filme",
+      "Politische Beratung",
+      "Veränderungsprozesse"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FDP Frauen Schweiz",
+        "context": "customer"
+      },
+      {
+        "name": "Forel Klinik AG",
+        "context": "customer"
+      },
+      {
+        "name": "Spitalverbund AR",
+        "context": "customer"
+      },
+      {
+        "name": "Lässer Holding AG",
+        "context": "partner"
+      },
+      {
+        "name": "Kaesaro",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 41,
+  "content_chars": 12075
+}

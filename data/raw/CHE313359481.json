@@ -1,0 +1,116 @@
+{
+  "uid": "CHE-313.359.481",
+  "website": "https://www.helvetax.ch/",
+  "company": {
+    "uid": "CHE-313.359.481",
+    "name": "Helvetax GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Dreilindenhang 2",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen aller Art im Bereich eines Treuhandbüros, namentlich die Beratung und Betreuung von natürlichen und juristischen Personen im Bereich strategischer und operativer Fragestellungen sowie die Erbringung von Dienstleistungen aller Art in diesem Zusammenhang, insbesondere in den Bereichen Buchhaltung, Steuerberatung, Personaladministration und Unternehmensberatung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen, andere Unternehmen erwerben oder erworbene Unternehmen verkaufen sowie Liegenschaften und Wertschriften erwerben, verwalten und veräussern. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.helvetax.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Finanzbuchhaltung",
+        "description": "Digitalized financial accounting services",
+        "category": "service"
+      },
+      {
+        "name": "Lohnbuchhaltung",
+        "description": "Payroll accounting services",
+        "category": "service"
+      },
+      {
+        "name": "Steuern",
+        "description": "Tax services, including tax planning and optimization",
+        "category": "service"
+      },
+      {
+        "name": "Businesspläne",
+        "description": "Business plan development, including financial planning and modeling",
+        "category": "service"
+      },
+      {
+        "name": "Finanzberatung",
+        "description": "Financial consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Risk Management",
+        "description": "Risk management services",
+        "category": "service"
+      },
+      {
+        "name": "Investitions- und Risikoanalyse",
+        "description": "Investment and risk analysis services",
+        "category": "service"
+      },
+      {
+        "name": "Markt- und Konkurrenzanalyse",
+        "description": "Market and competitor analysis services",
+        "category": "service"
+      },
+      {
+        "name": "Debitoren- und Kreditorenmanagement",
+        "description": "Accounts receivable and payable management services",
+        "category": "service"
+      },
+      {
+        "name": "Zahlungsabwicklung",
+        "description": "Payment processing services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "AGs",
+        "description": "Publicly traded companies"
+      },
+      {
+        "segment": "GmbHs",
+        "description": "Private limited companies"
+      },
+      {
+        "segment": "Einzelunternehmer",
+        "description": "Sole proprietors"
+      },
+      {
+        "segment": "Start-ups",
+        "description": "Newly founded companies"
+      },
+      {
+        "segment": "KMUs",
+        "description": "Small and medium-sized enterprises"
+      }
+    ],
+    "technologies": [
+      "Digitalisierte Belege",
+      "Elektronische Kommunikationsmittel",
+      "Buchhaltungssoftware"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Finanzbuchhaltung",
+      "Lohnbuchhaltung",
+      "Steuern",
+      "Businesspläne",
+      "Finanzberatung",
+      "Risk Management",
+      "Digitalisierung",
+      "Buchhaltungssoftware"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 7,
+  "content_chars": 5543
+}

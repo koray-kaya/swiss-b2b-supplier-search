@@ -1,0 +1,129 @@
+{
+  "uid": "CHE-104.812.919",
+  "website": "https://www.igs-gmbh.ch/",
+  "company": {
+    "uid": "CHE-104.812.919",
+    "name": "IGS Informatikgesellschaft für Sozialversicherungen GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Geltenwilenstrasse 16",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft sind Konzeption, Entwicklung und Weiterentwicklung von informations- und kommunikationstechnischen Anwendungslösungen (IKT-Anwendungslösungen) sowie Anbieten von umfassenden Dienstleistungen der Informations-, Medien- und Kommunikationstechnologien im Bereich der Sozialversicherung, insbesondere die Neukonzeption von IKT-Anwendungslösungen für alle Tätigkeiten der Gesellschafterinnen zur Benutzung durch dieselben. Die Gesellschaft kann ihre Dienste auch Dritten aus dem gleichen Empfängerkreis, namentlich weiteren öffentlich-rechtlichen Anstalten aus dem Sozialversicherungsbereich, anbieten. Die Gesellschaft kann ferner alle gesetzlich zulässigen, mit Absatz 1 dieser Bestimmung in Zusammenhang stehenden Aufgaben, Ziele und Zwecke verfolgen. Die Gesellschaft beabsichtigt, im Grundsatz keine Gewinne zu erwirtschaften, soll aber dauernd in der Lage sein, unter Berücksichtigung der vollen Kosten ihre Ausgaben zu decken. Aus diesem Grund sind die Gesellschafterinnen verpflichtet, für die Leistungen der Gesellschaft zu ihren Gunsten dauernd finanzielle Beitragsleistungen zu erbringen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten. [Anpassung aufgrund geänderter Eintragungsvorschriften.]",
+    "capital": 2700000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.igs-gmbh.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Webbasierte Onlineportale",
+        "description": "Virtual portals for efficient interaction with social insurance companies",
+        "category": "product"
+      },
+      {
+        "name": "Fachapplikationen zu AHV/IV",
+        "description": "Specialized applications for old-age and disability insurance",
+        "category": "product"
+      },
+      {
+        "name": "Weitere Fachapplikationen",
+        "description": "Additional specialized applications for various social insurance services",
+        "category": "product"
+      },
+      {
+        "name": "Querschnitts-applikationen",
+        "description": "Cross-sectional applications for partner management, billing, and workflow management",
+        "category": "product"
+      },
+      {
+        "name": "AHVeasy-Plattform",
+        "description": "Platform for easy access to old-age and disability insurance services",
+        "category": "product"
+      },
+      {
+        "name": "Automatisierte Services",
+        "description": "Automated services for overnight processing and task assistance",
+        "category": "service"
+      },
+      {
+        "name": "Gestion de projet",
+        "description": "Project management services for social insurance companies",
+        "category": "service"
+      },
+      {
+        "name": "Gestion des exigences",
+        "description": "Requirements management services for social insurance companies",
+        "category": "service"
+      },
+      {
+        "name": "Testing de logiciels",
+        "description": "Software testing services for social insurance companies",
+        "category": "service"
+      },
+      {
+        "name": "Assistance de l'exploitation",
+        "description": "Operational support services for social insurance companies",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Social insurance companies",
+        "description": "Companies providing old-age, disability, and other social insurance services"
+      },
+      {
+        "segment": "Enterprises",
+        "description": "Private and public companies in various industries"
+      },
+      {
+        "segment": "Individuals",
+        "description": "Private individuals receiving social insurance services"
+      }
+    ],
+    "technologies": [
+      "uMarketingSuite",
+      "SAP",
+      "Cloud-Services"
+    ],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "Sozialversicherungen",
+      "AHV",
+      "IV",
+      "Software",
+      "IT-Dienstleistungen",
+      "Cloud-Services",
+      "Automatisierung",
+      "Prozessoptimierung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "SVA Grisons",
+        "context": "customer"
+      },
+      {
+        "name": "CC Obwald",
+        "context": "customer"
+      },
+      {
+        "name": "SVA Zurich",
+        "context": "customer"
+      },
+      {
+        "name": "SVA Saint-Gall",
+        "context": "customer"
+      },
+      {
+        "name": "OCAS Genève",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 30,
+  "content_chars": 11654
+}

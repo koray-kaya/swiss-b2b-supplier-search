@@ -1,0 +1,172 @@
+{
+  "uid": "CHE-107.091.814",
+  "website": "https://www.stutz.ch",
+  "company": {
+    "uid": "CHE-107.091.814",
+    "name": "STUTZ AG Bauunternehmung",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Romanshornerstrasse 261",
+    "address_city": "Hefenhofen",
+    "address_zip": "8580",
+    "address_canton": "TG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erstellung von Bauwerken und allen damit zusammenhängenden Vorkehrungen sowie die Erbringung von Baudienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+    "capital": 500000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.stutz.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hochbau",
+        "description": "Bau von Wohn- und Gewerbegebäuden",
+        "category": "product"
+      },
+      {
+        "name": "Tiefbau",
+        "description": "Bau von Straßen, Brücken und anderen Infrastrukturprojekten",
+        "category": "product"
+      },
+      {
+        "name": "Spezialtiefbau",
+        "description": "Bau von speziellen Tiefbauwerken wie Tunneln und Schächten",
+        "category": "product"
+      },
+      {
+        "name": "Schadstoffsanierung",
+        "description": "Sanierung von Gebäuden mit Schadstoffen wie Asbest",
+        "category": "service"
+      },
+      {
+        "name": "Bautenschutz",
+        "description": "Schutz von Bauwerken vor Schäden und Verfall",
+        "category": "service"
+      },
+      {
+        "name": "Umbau und Renovation",
+        "description": "Umbau und Renovation von bestehenden Gebäuden",
+        "category": "service"
+      },
+      {
+        "name": "Plattenarbeiten",
+        "description": "Herstellung und Verlegung von Platten für Fußböden und Wände",
+        "category": "product"
+      },
+      {
+        "name": "Holzbau",
+        "description": "Bau von Holzgebäuden und -konstruktionen",
+        "category": "product"
+      },
+      {
+        "name": "Projekte und Baumanagement",
+        "description": "Planung und Überwachung von Bauprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienverkauf",
+        "description": "Verkauf von Immobilien",
+        "category": "service"
+      },
+      {
+        "name": "Liegenschaftenverwaltung",
+        "description": "Verwaltung von Liegenschaften",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Industrie",
+        "description": "Industrieunternehmen"
+      },
+      {
+        "segment": "Gewerbe",
+        "description": "Gewerbeunternehmen"
+      },
+      {
+        "segment": "Dienstleistungen",
+        "description": "Dienstleistungsunternehmen"
+      },
+      {
+        "segment": "Öffentlicher Hochbau",
+        "description": "Öffentliche Einrichtungen und Gebäude"
+      },
+      {
+        "segment": "Wohnungsbau",
+        "description": "Wohnungsbauunternehmen und -eigentümer"
+      },
+      {
+        "segment": "Tiefbau",
+        "description": "Tiefbauunternehmen und -eigentümer"
+      },
+      {
+        "segment": "Rückbau",
+        "description": "Rückbauunternehmen und -eigentümer"
+      },
+      {
+        "segment": "Strassenbau",
+        "description": "Strassenbauunternehmen und -eigentümer"
+      },
+      {
+        "segment": "Ingenieurtiefbau",
+        "description": "Ingenieurtiefbauunternehmen und -eigentümer"
+      },
+      {
+        "segment": "Spezialtiefbau",
+        "description": "Spezialtiefbauunternehmen und -eigentümer"
+      }
+    ],
+    "technologies": [
+      "Konstruktionsspritzbeton",
+      "Beton- und Sichtbetonsanierung",
+      "Klebebewehrungen",
+      "Verstärkungen",
+      "Abdichtungen zementös",
+      "Abdichtungen Kunststoffe",
+      "Boden- Wandbeschichtungen dekorativ",
+      "Betonbohren / -trennen",
+      "Brandabschottungen",
+      "Bewehrungsortung"
+    ],
+    "certifications": [],
+    "employee_range": "250+",
+    "keywords": [
+      "Hochbau",
+      "Tiefbau",
+      "Spezialtiefbau",
+      "Schadstoffsanierung",
+      "Bautenschutz",
+      "Umbau und Renovation",
+      "Plattenarbeiten",
+      "Holzbau",
+      "Projekte und Baumanagement",
+      "Immobilienverkauf",
+      "Liegenschaftenverwaltung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Volley Amriswil",
+        "context": "Partner"
+      },
+      {
+        "name": "FC Tobel-Affeltrangen",
+        "context": "Partner"
+      },
+      {
+        "name": "FC Winterthur",
+        "context": "Partner"
+      },
+      {
+        "name": "ebTEC GmbH",
+        "context": "Partner"
+      },
+      {
+        "name": "STUTZ Liegenschaften AG",
+        "context": "Tochtergesellschaft"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12018
+}

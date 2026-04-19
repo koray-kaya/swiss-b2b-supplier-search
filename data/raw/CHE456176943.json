@@ -1,0 +1,165 @@
+{
+  "uid": "CHE-456.176.943",
+  "website": "https://avatarion.ch",
+  "company": {
+    "uid": "CHE-456.176.943",
+    "name": "Avatar Suisse GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Riethüslistrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9012",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Entwicklung und Bereitstellung digitaler Diagnostik-, Analyse- und Visualisierungslösungen für die Zahnmedizin und Orthopädie. Dies umfasst insbesondere die Erfassung, Verarbeitung und Analyse von 3D-Daten, die Erstellung digitaler Avatare, KI-gestutzte Diagnostik sowie virtuelle Behandlungsplanung. Weiterhin entwickelt, produziert und vertreibt die Gesellschaft Software- und Hardwareprodukte, betreibt digitale Plattformen und bietet Beratungs-, Schulungs- und Supportleistungen für medizinische Fachpersonen und Patienten an. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://avatarion.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "AVASUITE",
+        "description": "Ecosystem for managing and programming robots, avatars, and avatags",
+        "category": "product"
+      },
+      {
+        "name": "AVABOT",
+        "description": "Humanoid robot for various applications",
+        "category": "product"
+      },
+      {
+        "name": "AVATAG",
+        "description": "Sensor for monitoring environmental data",
+        "category": "product"
+      },
+      {
+        "name": "Bring Me Roboter",
+        "description": "Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "Pepper",
+        "description": "Humanoid robot for various applications",
+        "category": "product"
+      },
+      {
+        "name": "Buddy",
+        "description": "Social robot for companionship",
+        "category": "product"
+      },
+      {
+        "name": "Cruzr",
+        "description": "Humanoid robot for various applications",
+        "category": "product"
+      },
+      {
+        "name": "Alpha Mini",
+        "description": "Humanoid and social robot",
+        "category": "product"
+      },
+      {
+        "name": "NAO",
+        "description": "Humanoid and social robot",
+        "category": "product"
+      },
+      {
+        "name": "Orea",
+        "description": "Bring Me Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "PuduBot",
+        "description": "Bring Me Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "Plato",
+        "description": "Bring Me Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "Ketty",
+        "description": "Bring Me Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "Juno Lift",
+        "description": "Bring Me Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "HolaBot",
+        "description": "Bring Me Robot for transporting and guiding",
+        "category": "product"
+      },
+      {
+        "name": "Avatar",
+        "description": "Digital avatar for personal assistance",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Hotels",
+        "description": "Hotels and hospitality industry"
+      },
+      {
+        "segment": "Large buildings and complexes",
+        "description": "Owners and managers of large buildings and complexes"
+      },
+      {
+        "segment": "Healthcare",
+        "description": "Hospitals, clinics, and healthcare providers"
+      },
+      {
+        "segment": "Education",
+        "description": "Schools and educational institutions"
+      },
+      {
+        "segment": "Restaurants and cafes",
+        "description": "Restaurant and cafe owners and managers"
+      },
+      {
+        "segment": "Offices and corporations",
+        "description": "Office administrators and corporate managers"
+      }
+    ],
+    "technologies": [
+      "Humanoid robots",
+      "Digital avatars",
+      "ChatGPT",
+      "Sensor technology",
+      "Artificial intelligence",
+      "Machine learning",
+      "API integration",
+      "Web-based applications"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Humanoid robots",
+      "Digital avatars",
+      "Robotics",
+      "Artificial intelligence",
+      "Machine learning",
+      "Sensor technology",
+      "Automation",
+      "Innovation",
+      "Technology"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "OpenAI",
+        "context": "partner"
+      },
+      {
+        "name": "GIBB",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 32,
+  "content_chars": 12079
+}

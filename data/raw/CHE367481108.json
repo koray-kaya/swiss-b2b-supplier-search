@@ -1,0 +1,121 @@
+{
+  "uid": "CHE-367.481.108",
+  "website": "https://www.bre-ag.ch/bre-group.html",
+  "company": {
+    "uid": "CHE-367.481.108",
+    "name": "BRE AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Schönbüelpark 10",
+    "address_city": "St. Gallen",
+    "address_zip": "9016",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Überbauung von Grundstücken, Finanzierung, Erwerb, Verwaltung und Verkauf von Immobilien. Die Gesellschaft kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.bre-ag.ch/bre-group.html"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Immobilienfinanzierung",
+        "description": "Umfassende Finanzierungsberatung für Immobilienprojekte",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienentwicklung",
+        "description": "Entwicklung und Realisierung von Immobilienprojekten",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienmanagement",
+        "description": "Umfassende Lösungen für Immobilienmanagement",
+        "category": "service"
+      },
+      {
+        "name": "Financial Engineering",
+        "description": "Erarbeitung und Entwicklung von nachhaltigen Finanzierungsstrukturen",
+        "category": "service"
+      },
+      {
+        "name": "Immobilien Investmentbanking",
+        "description": "Professionelle Beratung und umfassende Begleitung von Investitionsprozessen",
+        "category": "service"
+      },
+      {
+        "name": "Strategieentwicklung",
+        "description": "Entwicklung von Strategien für Immobilienprojekte und -portfolios",
+        "category": "service"
+      },
+      {
+        "name": "Investments & Deals",
+        "description": "Vermittlung von Opportunitäten für Immobilieninvestitionen",
+        "category": "service"
+      },
+      {
+        "name": "Vertragsmanagement",
+        "description": "Finanzielle Beratung im Entwicklungsprozess",
+        "category": "service"
+      },
+      {
+        "name": "Immobilientransaktionen",
+        "description": "Durchführung von Immobilientransaktionen mit Fokus auf finanztechnische Fragen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Investoren",
+        "description": "Investoren in Immobilienprojekte"
+      },
+      {
+        "segment": "Bewohner",
+        "description": "Bewohner von Immobilien"
+      },
+      {
+        "segment": "Immobilienentwickler",
+        "description": "Entwickler von Immobilienprojekten"
+      },
+      {
+        "segment": "Finanzinstitute",
+        "description": "Finanzinstitute und Banken"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Immobilienfinanzierung",
+      "Immobilienentwicklung",
+      "Immobilienmanagement",
+      "Financial Engineering",
+      "Investmentbanking",
+      "Strategieentwicklung",
+      "Immobilieninvestitionen",
+      "Vertragsmanagement",
+      "Immobilientransaktionen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Petrus Real Estate AG",
+        "context": "partner"
+      },
+      {
+        "name": "Motan GmbH",
+        "context": "partner"
+      },
+      {
+        "name": "Raumpioniere AG",
+        "context": "partner"
+      },
+      {
+        "name": "Mettler Entwickler AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 4,
+  "content_chars": 2557
+}

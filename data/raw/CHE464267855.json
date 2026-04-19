@@ -1,0 +1,158 @@
+{
+  "uid": "CHE-464.267.855",
+  "website": "https://dr-med-maria-zormpa.com/",
+  "company": {
+    "uid": "CHE-464.267.855",
+    "name": "Gynäkologie Zormpa AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Multergasse 12",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Erbringen medizinischer Dienstleistungen im Bereich der Frauenheilkunde, insbesondere der operativen Gynäkologie, der Geburtshilfe sowie der Laserbehandlungen. Die Gesellschaft kann alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen sowie Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann im In- und Ausland Grundeigentum, Urheberrechte, Patente erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://dr-med-maria-zormpa.com/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Vaginallaser",
+        "description": "Treatment for vaginal dryness, pain during intercourse, and incontinence using the Mona Lisa Touch laser",
+        "category": "service"
+      },
+      {
+        "name": "Vitamininfusionen",
+        "description": "Vitamin infusions to support fertility, menstrual disorders, and immune system",
+        "category": "service"
+      },
+      {
+        "name": "Women’s Health",
+        "description": "Comprehensive women's health services, including gynecological exams and screenings",
+        "category": "service"
+      },
+      {
+        "name": "STI-Screening",
+        "description": "Screening for sexually transmitted infections",
+        "category": "service"
+      },
+      {
+        "name": "Kinderwunsch",
+        "description": "Counseling for couples trying to conceive",
+        "category": "service"
+      },
+      {
+        "name": "Tumornachsorge",
+        "description": "Follow-up care for patients with a history of cancer",
+        "category": "service"
+      },
+      {
+        "name": "Ultraschalluntersuchungen",
+        "description": "Ultrasound examinations for gynecological complaints and pregnancy",
+        "category": "service"
+      },
+      {
+        "name": "Notfallkonsultationen",
+        "description": "Emergency consultations for unclear abdominal pain or bleeding",
+        "category": "service"
+      },
+      {
+        "name": "Schwangerschaftsbetreuung",
+        "description": "Prenatal care from the beginning of pregnancy to birth",
+        "category": "service"
+      },
+      {
+        "name": "Inkontinenz",
+        "description": "Counseling for patients with incontinence",
+        "category": "service"
+      },
+      {
+        "name": "Menopause",
+        "description": "Counseling for perimenopausal and postmenopausal symptoms",
+        "category": "service"
+      },
+      {
+        "name": "Osteoporose",
+        "description": "Care for patients with osteoporosis",
+        "category": "service"
+      },
+      {
+        "name": "Risikogerechte Impfungen",
+        "description": "Vaccinations based on patient's age and risk profile",
+        "category": "service"
+      },
+      {
+        "name": "Mädchensprechstunde und HPV-Impfung",
+        "description": "Counseling and HPV vaccination for girls and teenagers",
+        "category": "service"
+      },
+      {
+        "name": "Hormonsprechstunde",
+        "description": "Hormone counseling for menstrual disorders and hormonal complaints",
+        "category": "service"
+      },
+      {
+        "name": "Brustbeschwerden",
+        "description": "Counseling for breast complaints and palpable findings",
+        "category": "service"
+      },
+      {
+        "name": "Vulva oder vaginale kleine Eingriffe",
+        "description": "Minor surgical procedures for vulvar or vaginal conditions",
+        "category": "service"
+      },
+      {
+        "name": "Vorsorge",
+        "description": "Regular check-ups and preventive care for breast, ovarian, and cervical cancer",
+        "category": "service"
+      },
+      {
+        "name": "Zweite Meinung",
+        "description": "Second opinion consultations for unclear or uncertain diagnoses",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Women",
+        "description": "Gynecological services for women of all ages"
+      },
+      {
+        "segment": "Couples",
+        "description": "Fertility counseling and services for couples trying to conceive"
+      },
+      {
+        "segment": "Teenagers",
+        "description": "HPV vaccination and counseling for girls and teenagers"
+      }
+    ],
+    "technologies": [
+      "CO2 Laser",
+      "Ultrasound",
+      "Vitamin infusion therapy"
+    ],
+    "certifications": [
+      "Fachärztin Gynäkologie und Geburtshilfe",
+      "Schwerpunkt operative Gynäkologie und Geburtshilfe",
+      "Fähigkeitsausweis für Laserbehandlungen im Genitalbereich"
+    ],
+    "employee_range": "1-9",
+    "keywords": [
+      "Gynäkologie",
+      "Frauenärztin",
+      "Vaginallaser",
+      "Vitamininfusionen",
+      "STI-Screening",
+      "Kinderwunsch",
+      "Schwangerschaftsbetreuung",
+      "Menopause",
+      "Osteoporose"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.9
+  },
+  "pages_scraped": 10,
+  "content_chars": 12009
+}

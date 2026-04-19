@@ -1,0 +1,128 @@
+{
+  "uid": "CHE-110.528.243",
+  "website": "https://www.kmufinanz.ch/",
+  "company": {
+    "uid": "CHE-110.528.243",
+    "name": "KMU Finanz AG St. Gallen",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Rorschacher Strasse 150",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Erbringen von Factoring- und Finanz-Dienstleistungen, insbesondere für kleine und mittlere Unternehmen (KMU). Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen. Die Gesellschaft kann Grundstücke erwerben, halten und veräussern. Die Gesellschaft kann alle kommerziellen, finanziellen und anderen Tätigkeiten ausüben, welche mit dem Zweck der Gesellschaft im Zusammenhang stehen.",
+    "capital": 220000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.kmufinanz.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Factoring",
+        "description": "Finanzierungsinstrument zur Verbesserung von Liquidität und Rentabilität",
+        "category": "product"
+      },
+      {
+        "name": "Treuhand",
+        "description": "Modulare Dienstleistungen für Buchhaltung, Steuern und Nachfolge",
+        "category": "service"
+      },
+      {
+        "name": "Debitoren-Verwaltung",
+        "description": "Outsourcing der Debitoren-Verwaltung für KMU",
+        "category": "service"
+      },
+      {
+        "name": "Debitoren-Finanzierung",
+        "description": "Finanzierung von Debitoren für KMU",
+        "category": "product"
+      },
+      {
+        "name": "Debitoren-Absicherung",
+        "description": "Absicherung von Debitoren für KMU",
+        "category": "product"
+      },
+      {
+        "name": "Steuerberatung",
+        "description": "Beratung und Planung für Steuerangelegenheiten",
+        "category": "service"
+      },
+      {
+        "name": "Lohnbuchhaltung",
+        "description": "Verwaltung von Mitarbeiterlöhnen",
+        "category": "service"
+      },
+      {
+        "name": "Finanzbuchhaltung",
+        "description": "Verwaltung von Finanzen und Buchhaltung",
+        "category": "service"
+      },
+      {
+        "name": "Immobilienbuchhaltung",
+        "description": "Verwaltung von Immobilien und Buchhaltung",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensgründung",
+        "description": "Beratung und Unterstützung bei der Gründung von Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Nachfolgeplanung",
+        "description": "Planung und Beratung für die Nachfolge von Unternehmen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "KMU",
+        "description": "Kleine und mittlere Unternehmen in der Schweiz"
+      },
+      {
+        "segment": "Einmannunternehmen",
+        "description": "Einmannunternehmen und Selbstständige in der Schweiz"
+      },
+      {
+        "segment": "Onlineshops",
+        "description": "Onlineshops und E-Commerce-Unternehmen in der Schweiz"
+      }
+    ],
+    "technologies": [
+      "Atlanto",
+      "bexio"
+    ],
+    "certifications": [
+      "Mitglied im Schweizerischen Factoringverband"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Factoring",
+      "Finanzierung",
+      "Liquidität",
+      "Rentabilität",
+      "Debitoren-Verwaltung",
+      "Steuerberatung",
+      "Buchhaltung",
+      "Unternehmensgründung",
+      "Nachfolgeplanung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "KMU Portal GmbH",
+        "context": "Partner"
+      },
+      {
+        "name": "Atlanto",
+        "context": "Partner"
+      },
+      {
+        "name": "bexio",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.9
+  },
+  "pages_scraped": 8,
+  "content_chars": 12047
+}

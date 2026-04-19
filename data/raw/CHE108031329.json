@@ -1,0 +1,162 @@
+{
+  "uid": "CHE-108.031.329",
+  "website": "https://www.brp-automation.ch",
+  "company": {
+    "uid": "CHE-108.031.329",
+    "name": "brp-Automation AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Gaiserwaldstrasse 6",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft betätigt sich im Bereich der Informationstechnologie mit Entwicklung, Anpassung und Pflege von Software, Planung und Entwurf von Computersystemen, die Hardware-, Software- und Kommunikationstechnologie umfassen, Verwaltung und Betrieb der Systeme und Datenverarbeitungsanlagen eines Kunden vor Ort. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.brp-automation.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Software-Engineering",
+        "description": "Programming and parameterization of control systems",
+        "category": "service"
+      },
+      {
+        "name": "Hardware-Engineering",
+        "description": "Creation of switch cabinet layouts and electrical schematics",
+        "category": "service"
+      },
+      {
+        "name": "Inbetriebsetzung",
+        "description": "Commissioning and testing of systems",
+        "category": "service"
+      },
+      {
+        "name": "Antriebstechnik",
+        "description": "Drive technology solutions",
+        "category": "product"
+      },
+      {
+        "name": "Safetysteuerungen",
+        "description": "Safety control systems",
+        "category": "product"
+      },
+      {
+        "name": "Frequenzumrichter",
+        "description": "Frequency converters",
+        "category": "product"
+      },
+      {
+        "name": "Thermographie",
+        "description": "Thermographic inspections and analysis",
+        "category": "service"
+      },
+      {
+        "name": "Gravuren",
+        "description": "Engraving services for signs and labels",
+        "category": "service"
+      },
+      {
+        "name": "Dienstleistungen",
+        "description": "Consulting and planning services for energy distribution and control systems",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Nahrungsmittel-Industrie",
+        "description": "Food industry"
+      },
+      {
+        "segment": "Wasserwirtschaft",
+        "description": "Water management"
+      },
+      {
+        "segment": "BHKW",
+        "description": "Combined heat and power plants"
+      },
+      {
+        "segment": "Biogasanlagen",
+        "description": "Biogas plants"
+      },
+      {
+        "segment": "Chemische Industrie",
+        "description": "Chemical industry"
+      },
+      {
+        "segment": "Galvanik",
+        "description": "Galvanizing industry"
+      },
+      {
+        "segment": "Robotik",
+        "description": "Robotics industry"
+      },
+      {
+        "segment": "Fernwirk- und Leittechnik",
+        "description": "Remote control and monitoring technology"
+      },
+      {
+        "segment": "Gebäudeleittechnik",
+        "description": "Building automation"
+      },
+      {
+        "segment": "Stanztechnik",
+        "description": "Punching technology"
+      },
+      {
+        "segment": "Textilindustrie",
+        "description": "Textile industry"
+      }
+    ],
+    "technologies": [
+      "Siemens S7-1500",
+      "TIA-Portal",
+      "WinCC",
+      "Acopos Multi",
+      "Acopos Micro",
+      "SPS",
+      "Microprozessoren",
+      "AC-Servo",
+      "ECSCAD",
+      "Ethernet",
+      "Feldbus",
+      "Antriebsbus"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Automation",
+      "Antriebstechnik",
+      "Safetysteuerungen",
+      "Software-Engineering",
+      "Hardware-Engineering",
+      "Thermographie",
+      "Gravuren",
+      "Industrielle Automation",
+      "Elektrische Schaltanlagen"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Siemens",
+        "context": "partner"
+      },
+      {
+        "name": "B&R Automation",
+        "context": "partner"
+      },
+      {
+        "name": "Beckhoff",
+        "context": "partner"
+      },
+      {
+        "name": "Schneider",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 8,
+  "content_chars": 8123
+}

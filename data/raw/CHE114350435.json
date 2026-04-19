@@ -1,0 +1,124 @@
+{
+  "uid": "CHE-114.350.435",
+  "website": "https://iep-ingenieure.ch",
+  "company": {
+    "uid": "CHE-114.350.435",
+    "name": "IEP Ingenieure AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Bionstrasse 4",
+    "address_city": "St. Gallen",
+    "address_zip": "9015",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Erbringung von Beratungs- und Ingenieursdienstleistungen. Die Gesellschaft kann sich an anderen Unternehmungen im In- und Ausland beteiligen und gleichartige oder bekannte Unternehmen erwerben oder errichten. Sie kann Liegenschaften erwerben, verkaufen oder belasten sowie gewerbliche Schutzrechte, Immaterialgüterrechte und Know-how erwerben und verwerten. Die Gesellschaft kann alle Massnahmen treffen und alle Geschäfte tätigen, welche geeignet sind, die Erreichung des Gesellschaftszweckes direkt oder indirekt zu fördern oder zu erleichtern. Die Gesellschaft kann weltweit tätig sein und Tochtergesellschaften, Zweigniederlassungen und Agenturen errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://iep-ingenieure.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Akustik",
+        "description": "Acoustic consulting services for buildings",
+        "category": "service"
+      },
+      {
+        "name": "Bauphysik",
+        "description": "Building physics consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Wärme/Kälte/Luft",
+        "description": "Heating, cooling, and ventilation consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Umwelt",
+        "description": "Environmental consulting services",
+        "category": "service"
+      },
+      {
+        "name": "Brandschutz",
+        "description": "Fire protection consulting services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Building owners",
+        "description": "Companies and individuals who own buildings"
+      },
+      {
+        "segment": "Architects",
+        "description": "Firms and individuals who design buildings"
+      },
+      {
+        "segment": "Construction companies",
+        "description": "Firms that build and renovate buildings"
+      },
+      {
+        "segment": "Real estate developers",
+        "description": "Companies that develop and manage real estate properties"
+      }
+    ],
+    "technologies": [
+      "Minergie",
+      "Erdwärmesonden",
+      "Lüftung",
+      "Heizung"
+    ],
+    "certifications": [
+      "Minergie"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Akustik",
+      "Bauphysik",
+      "Wärme/Kälte/Luft",
+      "Umwelt",
+      "Brandschutz",
+      "Minergie",
+      "Building physics",
+      "Acoustic consulting",
+      "Fire protection"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Guggach AG",
+        "context": "customer"
+      },
+      {
+        "name": "mépp ménhard partner projekt ag",
+        "context": "partner"
+      },
+      {
+        "name": "Klaiber Partnership AG",
+        "context": "partner"
+      },
+      {
+        "name": "Boschag AG",
+        "context": "customer"
+      },
+      {
+        "name": "Eisenhut + Partner",
+        "context": "partner"
+      },
+      {
+        "name": "Modularis",
+        "context": "customer"
+      },
+      {
+        "name": "Fitness Island AG",
+        "context": "customer"
+      },
+      {
+        "name": "Morant AG",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 11,
+  "content_chars": 3771
+}

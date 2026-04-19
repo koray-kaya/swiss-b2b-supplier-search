@@ -1,0 +1,144 @@
+{
+  "uid": "CHE-105.927.241",
+  "website": "https://www.fatzer.com",
+  "company": {
+    "uid": "CHE-105.927.241",
+    "name": "Fatzer AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Hofstrasse 44",
+    "address_city": "Romanshorn",
+    "address_zip": "8590",
+    "address_canton": "TG",
+    "registration_date": null,
+    "purpose": "Zweck der Gesellschaft ist die Entwicklung und Herstellung von sowie der Handel mit Drahtseilen, Drahtseilprodukten und Zubehör, Steinschlag-, Lawinenverbauungs- und Erosionsschutzsystemen sowie verwandten Erzeugnissen, und die Wahrung des Interesses der mit ihr im Konzern verbundenen Gesellschaften (Schwester- und Muttergesellschaften), auch ohne angemessene Gegenleistung. Die Gesellschaft kann ausserdem Grundstücke, Lizenzen und Patente erwerben, sich an anderen Unternehmen beteiligen, Tochtergesellschaften und Zweigniederlassungen im In-und Ausland errichten, Darlehen oder Sicherheiten an die mit ihr im Konzern verbundenen Gesellschaften gewähren und überhaupt alle Geschäfte tätigen und alle Rechtshandlungen vornehmen, die geeignet sind, die Entwicklung des Unternehmens und die Erreichung des Gesellschaftszweckes zu fördern.",
+    "capital": 1000000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.fatzer.com"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Hochleistungsseile",
+        "description": "Stahlseile für Seilbahnen und andere Anwendungen",
+        "category": "product"
+      },
+      {
+        "name": "TRUscan",
+        "description": "Monitoring-System für Seilbahnen",
+        "category": "service"
+      },
+      {
+        "name": "TRUpin",
+        "description": "Sensoren für Seilbahnen",
+        "category": "product"
+      },
+      {
+        "name": "TRUcockpit",
+        "description": "Steuerungssystem für Seilbahnen",
+        "category": "product"
+      },
+      {
+        "name": "Seilbau",
+        "description": "Planung und Montage von Seilbahnen",
+        "category": "service"
+      },
+      {
+        "name": "Logistik",
+        "description": "Transport und Lagerung von Seilen",
+        "category": "service"
+      },
+      {
+        "name": "Montage",
+        "description": "Installation von Seilbahnen",
+        "category": "service"
+      },
+      {
+        "name": "Wartung",
+        "description": "Instandhaltung und Reparatur von Seilbahnen",
+        "category": "service"
+      },
+      {
+        "name": "Engineering",
+        "description": "Planung und Entwicklung von Seilbahnen",
+        "category": "service"
+      },
+      {
+        "name": "INTEGRA-HV (HLCGR)",
+        "description": "Führungsseile für Schachtanlagen",
+        "category": "product"
+      },
+      {
+        "name": "Performa-DT",
+        "description": "Stahlseile für Seilbahnen",
+        "category": "product"
+      },
+      {
+        "name": "COMPACTA",
+        "description": "Stahlseile für Seilbahnen",
+        "category": "product"
+      },
+      {
+        "name": "Stabilo",
+        "description": "Stahlseile für Seilbahnen",
+        "category": "product"
+      },
+      {
+        "name": "BRUtelecom / BRUtelecom Energy",
+        "description": "Stahlseile für Seilbahnen",
+        "category": "product"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Seilbahn-Betreiber",
+        "description": "Betreiber von Seilbahnen in verschiedenen Branchen"
+      },
+      {
+        "segment": "Bergbauer",
+        "description": "Bergbau-Unternehmen, die Seilbahnen für den Transport von Materialien verwenden"
+      },
+      {
+        "segment": "Städte und Gemeinden",
+        "description": "Städte und Gemeinden, die Seilbahnen für den öffentlichen Verkehr betreiben"
+      },
+      {
+        "segment": "Tourismus-Unternehmen",
+        "description": "Tourismus-Unternehmen, die Seilbahnen für den Transport von Touristen verwenden"
+      }
+    ],
+    "technologies": [
+      "TRUscan",
+      "TRUpin",
+      "TRUcockpit",
+      "CNC-Drahtziehen",
+      "Drallfrei und spannungsarm durch getwistete Ausführung"
+    ],
+    "certifications": [
+      "CE-Zeichen",
+      "AVCP-System 2+",
+      "ISO 9001"
+    ],
+    "employee_range": "50-249",
+    "keywords": [
+      "Seilbahnen",
+      "Stahlseile",
+      "Hochleistungsseile",
+      "TRUscan",
+      "Seilbau",
+      "Logistik",
+      "Montage",
+      "Wartung",
+      "Engineering"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "FATZER AG",
+        "context": "group_member"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 20,
+  "content_chars": 9486
+}

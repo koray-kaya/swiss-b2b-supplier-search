@@ -1,0 +1,119 @@
+{
+  "uid": "CHE-343.190.235",
+  "website": "https://august.ch",
+  "company": {
+    "uid": "CHE-343.190.235",
+    "name": "AUGUST AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Oberer Graben 3",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt die Führung gastronomischer Einrichtungen, insbesondere der August Bar in St. Gallen, sowie den Handel mit Produkten aus dem Gastronomiebereich. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 200000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://august.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Medaillen und Münzen",
+        "description": "Sales of medals and coins",
+        "category": "product"
+      },
+      {
+        "name": "Numis-Briefe",
+        "description": "Numismatic letters with talers and commemorative coins",
+        "category": "product"
+      },
+      {
+        "name": "Memorabilien",
+        "description": "Rarities and specialities for collectors",
+        "category": "product"
+      },
+      {
+        "name": "Bundesfeier-Plakate",
+        "description": "Official posters for the Swiss Federal Celebration",
+        "category": "product"
+      },
+      {
+        "name": "ProPatria Taxcards",
+        "description": "PTT tax cards from ProPatria",
+        "category": "product"
+      },
+      {
+        "name": "ProPatria Briefmarken",
+        "description": "Stamp booklets, first day covers, etc. from ProPatria",
+        "category": "product"
+      },
+      {
+        "name": "Bundesfeier Postkarten",
+        "description": "Official postcards for the Swiss Federal Celebration",
+        "category": "product"
+      },
+      {
+        "name": "Sammelgüter",
+        "description": "Collector's items",
+        "category": "product"
+      },
+      {
+        "name": "Ankauf von Sammlungen",
+        "description": "Purchase of collections",
+        "category": "service"
+      },
+      {
+        "name": "Verkauf von Einzelstücken",
+        "description": "Sale of individual items",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Sammelgüter",
+        "description": "Collectors of numismatic items, medals, and memorabilia"
+      },
+      {
+        "segment": "Philatelie",
+        "description": "Stamp collectors"
+      },
+      {
+        "segment": "Münzsammler",
+        "description": "Coin collectors"
+      },
+      {
+        "segment": "Kulturgüter",
+        "description": "Cultural asset collectors"
+      }
+    ],
+    "technologies": [],
+    "certifications": [],
+    "employee_range": "1-9",
+    "keywords": [
+      "Medaillen",
+      "Münzen",
+      "Numis-Briefe",
+      "Memorabilien",
+      "Bundesfeier-Plakate",
+      "ProPatria",
+      "Sammelgüter",
+      "Philatelie",
+      "Münzsammler",
+      "Kulturgüter"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Johannes Müller & Söhne AG",
+        "context": "group_member"
+      },
+      {
+        "name": "ProPatria",
+        "context": "partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 3,
+  "content_chars": 2275
+}

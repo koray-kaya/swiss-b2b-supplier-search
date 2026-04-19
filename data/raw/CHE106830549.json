@@ -1,0 +1,229 @@
+{
+  "uid": "CHE-106.830.549",
+  "website": "https://www.ghisleni.ch/",
+  "company": {
+    "uid": "CHE-106.830.549",
+    "name": "Ghisleni Planen Bauen GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Rosenbergstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Planung und Ausführung von Bauten. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen errichten, sich an anderen Unternehmungen im In- und Ausland beteiligen, Grundstücke erwerben, verwalten und veräussern sowie Urheberrechte, Patente und Lizenzen aller Art erwerben, verwalten und veräussern.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.ghisleni.ch/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Generalplanung",
+        "description": "Comprehensive planning services for construction projects",
+        "category": "service"
+      },
+      {
+        "name": "BIM Management",
+        "description": "Management of digital building information modeling",
+        "category": "service"
+      },
+      {
+        "name": "Projektmanagement",
+        "description": "Project management services for construction projects",
+        "category": "service"
+      },
+      {
+        "name": "Baumanagement",
+        "description": "Construction management services",
+        "category": "service"
+      },
+      {
+        "name": "Realisation",
+        "description": "Realization of construction projects",
+        "category": "service"
+      },
+      {
+        "name": "Bauleitung",
+        "description": "Construction supervision services",
+        "category": "service"
+      },
+      {
+        "name": "Bauökonomie",
+        "description": "Construction economics services",
+        "category": "service"
+      },
+      {
+        "name": "Planung und Konstruktion",
+        "description": "Planning and design services for construction projects",
+        "category": "service"
+      },
+      {
+        "name": "GU/TU-Submission",
+        "description": "Submission services for construction projects",
+        "category": "service"
+      },
+      {
+        "name": "Allgemeine Teilaufträge",
+        "description": "General subcontracting services for construction projects",
+        "category": "service"
+      },
+      {
+        "name": "Bauherrenberatung und –vertretung",
+        "description": "Client consulting and representation services",
+        "category": "service"
+      },
+      {
+        "name": "Bedürfnis- und Zustandsanalyse",
+        "description": "Needs and condition analysis services",
+        "category": "service"
+      },
+      {
+        "name": "Unterhalts- und Erneuerungsplanung",
+        "description": "Maintenance and renovation planning services",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Private clients",
+        "description": "Individuals and families"
+      },
+      {
+        "segment": "Public institutions",
+        "description": "Government agencies and public organizations"
+      },
+      {
+        "segment": "Companies",
+        "description": "Businesses and corporations"
+      },
+      {
+        "segment": "Architects and engineers",
+        "description": "Design and engineering firms"
+      },
+      {
+        "segment": "Construction companies",
+        "description": "Building contractors and construction firms"
+      }
+    ],
+    "technologies": [
+      "BIM",
+      "Building Information Modeling",
+      "Digital Management-Plattformen",
+      "3D-Modellierung"
+    ],
+    "certifications": [],
+    "employee_range": "50-249",
+    "keywords": [
+      "Architektur",
+      "Planung",
+      "Bau",
+      "Construction",
+      "Project management",
+      "BIM",
+      "Digitalisierung",
+      "Building Information Modeling"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Accum AG",
+        "context": "customer"
+      },
+      {
+        "name": "Avenir Suisse",
+        "context": "customer"
+      },
+      {
+        "name": "BELIMO Automation AG",
+        "context": "customer"
+      },
+      {
+        "name": "Bracher und Partner AG",
+        "context": "customer"
+      },
+      {
+        "name": "BVK",
+        "context": "customer"
+      },
+      {
+        "name": "by Fassbind",
+        "context": "customer"
+      },
+      {
+        "name": "Cinema Leuzinger GmbH",
+        "context": "customer"
+      },
+      {
+        "name": "Circus Knie",
+        "context": "customer"
+      },
+      {
+        "name": "Clouds",
+        "context": "customer"
+      },
+      {
+        "name": "Deutsche Bank",
+        "context": "customer"
+      },
+      {
+        "name": "Enea GmbH",
+        "context": "customer"
+      },
+      {
+        "name": "ERNE Immobilien AG",
+        "context": "customer"
+      },
+      {
+        "name": "Ernst&Young",
+        "context": "customer"
+      },
+      {
+        "name": "ETH Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Genossenschaft Halde Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Genossenschaft Migros Ostschweiz",
+        "context": "customer"
+      },
+      {
+        "name": "Genossenschaft Migros Zürich",
+        "context": "customer"
+      },
+      {
+        "name": "Hapimag AG",
+        "context": "customer"
+      },
+      {
+        "name": "Hinderer Liegenschaften AG",
+        "context": "customer"
+      },
+      {
+        "name": "Homburger AG",
+        "context": "customer"
+      },
+      {
+        "name": "Internationale Balzanstiftung",
+        "context": "customer"
+      },
+      {
+        "name": "Landis Bau AG",
+        "context": "customer"
+      },
+      {
+        "name": "Leutschenbach AG",
+        "context": "customer"
+      },
+      {
+        "name": "Kanton St. Gallen",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 6,
+  "content_chars": 12047
+}

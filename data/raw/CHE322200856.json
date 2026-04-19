@@ -1,0 +1,68 @@
+{
+  "uid": "CHE-322.200.856",
+  "website": "https://itxengineering.ch",
+  "company": {
+    "uid": "CHE-322.200.856",
+    "name": "ITX Engineering GmbH",
+    "legal_form": "GmbH",
+    "status": "ACTIVE",
+    "address_street": "Speicherstrasse 29",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Die Gesellschaft bezweckt das Erbringen von Beratungs- und Supportleistungen sowie Entwicklung und Vertrieb der erzeugten Produkte im Bereich Informatik und Digitalisierung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+    "capital": 20000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://itxengineering.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Cyber Security",
+        "description": "Absicherung von Infrastrukturen, Security SIEM/SOAR Automatisierung, Incident Response und der Aufbau robuster Security-Architekturen",
+        "category": "service"
+      },
+      {
+        "name": "Plattform Engineering",
+        "description": "Planung, Aufbau und Betrieb moderner IT-Plattformen, On-Premise wie in der Cloud",
+        "category": "service"
+      },
+      {
+        "name": "Individualprojekte",
+        "description": "Unterstützung bei komplexe Sonderlösungen, unkonventionelle Architekturen oder anspruchsvollen Individualprojekten",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "IT-Unternehmen",
+        "description": "Unternehmen, die IT-Dienstleistungen und -Lösungen benötigen"
+      },
+      {
+        "segment": "Unternehmen mit komplexen IT-Anforderungen",
+        "description": "Unternehmen, die individuelle IT-Lösungen und -Dienstleistungen benötigen"
+      }
+    ],
+    "technologies": [
+      "SIEM",
+      "SOAR",
+      "Cloud-Computing",
+      "On-Premise-Infrastruktur"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "IT-Sicherheit",
+      "Plattform-Engineering",
+      "Individualprojekte",
+      "IT-Dienstleistungen",
+      "Cloud-Computing",
+      "On-Premise-Infrastruktur"
+    ],
+    "mentioned_companies": [],
+    "confidence": 0.8
+  },
+  "pages_scraped": 2,
+  "content_chars": 10480
+}

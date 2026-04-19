@@ -1,0 +1,134 @@
+{
+  "uid": "CHE-216.321.238",
+  "website": "https://at-ag.ch",
+  "company": {
+    "uid": "CHE-216.321.238",
+    "name": "at ag rechtsanwälte",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Gartenstrasse 8",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Rechts- und Steuerberatungsdienstleistungen im In- und Ausland durch in der Schweiz registrierte Anwältinnen und Anwälte sowie damit verbundene Tätigkeiten. Die Gesellschaft kann alle kommerziellen und finanziellen Geschäfte durchführen, die ihrem Hauptzweck dienen. Sie kann Zweigniederlassungen errichten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://at-ag.ch"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Steuerberatung",
+        "description": "Steuerberatung für nationale und internationale Unternehmen und Unternehmer in sämtlichen Gebieten des Steuer- und weiteren Abgaberechts",
+        "category": "service"
+      },
+      {
+        "name": "Rechtsberatung",
+        "description": "Beratung von Unternehmungen und Unternehmern in sämtlichen Gebieten des Gesellschaftsrechts",
+        "category": "service"
+      },
+      {
+        "name": "Ehe- und Erbrechtliche Regelungen",
+        "description": "Ehe- und Erbrechtliche Regelungen, sowie Willensvollstreckungen und Nachlassverwaltung",
+        "category": "service"
+      },
+      {
+        "name": "Gesellschafts- und Vertragsrecht",
+        "description": "Beratung und Erstellung von Verträgen aller Art",
+        "category": "service"
+      },
+      {
+        "name": "Notariat und Beurkundungen",
+        "description": "Notariat und Beurkundungen",
+        "category": "service"
+      },
+      {
+        "name": "Steuerstrafrecht",
+        "description": "Steuerstrafrecht, Selbstanzeigen",
+        "category": "service"
+      },
+      {
+        "name": "Restrukturierung von Unternehmen",
+        "description": "Restrukturierung von nationalen und internationalen Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Tax Due Diligence / Mergers & Acquisitions",
+        "description": "Tax Due Diligence / Mergers & Acquisitions",
+        "category": "service"
+      },
+      {
+        "name": "Unternehmensnachfolgeplanung",
+        "description": "Unternehmensnachfolgeplanung",
+        "category": "service"
+      },
+      {
+        "name": "Mehrwertsteuer und Zollabgaben",
+        "description": "Mehrwertsteuer und Zollabgaben bei nationalen und internationalen Unternehmen",
+        "category": "service"
+      },
+      {
+        "name": "Verfahrensrecht",
+        "description": "Unterstützung und Vertretung vor kantonalen und eidgenössischen Steuerbehörden sowie Rechtsmittelinstanzen",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Unternehmen",
+        "description": "Nationale und internationale Unternehmen"
+      },
+      {
+        "segment": "Unternehmer",
+        "description": "Nationale und internationale Unternehmer"
+      },
+      {
+        "segment": "Privatpersonen",
+        "description": "Nationale und internationale Privatpersonen"
+      },
+      {
+        "segment": "KMU",
+        "description": "Kleine und mittelständische Unternehmen"
+      }
+    ],
+    "technologies": [],
+    "certifications": [
+      "EXPERTsuisse - Schweizer Expertenverband für Wirtschaftsprüfung, Steuern und Treuhand"
+    ],
+    "employee_range": "10-49",
+    "keywords": [
+      "Steuerberatung",
+      "Rechtsberatung",
+      "Gesellschaftsrecht",
+      "Ehe- und Erbrecht",
+      "Vertragsrecht",
+      "Notariat",
+      "Steuerstrafrecht",
+      "Restrukturierung",
+      "Mergers & Acquisitions",
+      "Unternehmensnachfolgeplanung"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Brauerei Schützengarten AG",
+        "context": "Kunden"
+      },
+      {
+        "name": "EXPERTsuisse",
+        "context": "Partner"
+      },
+      {
+        "name": "Schweizerische Steuerkonferenz",
+        "context": "Partner"
+      },
+      {
+        "name": "International Fiscal Association",
+        "context": "Partner"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 14,
+  "content_chars": 8539
+}

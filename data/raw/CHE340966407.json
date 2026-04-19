@@ -1,0 +1,192 @@
+{
+  "uid": "CHE-340.966.407",
+  "website": "https://www.forb.swiss/",
+  "company": {
+    "uid": "CHE-340.966.407",
+    "name": "FORB Kommunikation AG",
+    "legal_form": "AG",
+    "status": "ACTIVE",
+    "address_street": "Multergasse 2a",
+    "address_city": "St. Gallen",
+    "address_zip": "9000",
+    "address_canton": "SG",
+    "registration_date": null,
+    "purpose": "Erbringung von Dienstleistungen in den Bereichen Marketing, Branding, Kommunikation, Werbung, Medien- und Öffentlichkeitsarbeit, Marktforschung sowie Training und Ausbildung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, Beteiligungen an anderen Unternehmen im In- und Ausland erwerben, verwalten und veräussern sowie Grundstücke erwerben, belehnen, veräussern und verwalten.",
+    "capital": 100000.0,
+    "capital_currency": "CHF",
+    "website_url": "https://www.forb.swiss/"
+  },
+  "extraction": {
+    "products_services": [
+      {
+        "name": "Branding",
+        "description": "Development of brand identity and strategy",
+        "category": "service"
+      },
+      {
+        "name": "Design",
+        "description": "Creation of visual design elements for brands",
+        "category": "service"
+      },
+      {
+        "name": "Kommunikation",
+        "description": "Development of communication strategies and campaigns",
+        "category": "service"
+      },
+      {
+        "name": "Digital",
+        "description": "Digital marketing and online presence development",
+        "category": "service"
+      },
+      {
+        "name": "Agentur",
+        "description": "Full-service agency for marketing and communication",
+        "category": "service"
+      },
+      {
+        "name": "Corporate Design",
+        "description": "Development of corporate design and visual identity",
+        "category": "service"
+      },
+      {
+        "name": "Website Development",
+        "description": "Creation of websites for clients",
+        "category": "service"
+      },
+      {
+        "name": "Rebranding",
+        "description": "Rebranding and repositioning of existing brands",
+        "category": "service"
+      },
+      {
+        "name": "Employer Branding",
+        "description": "Development of employer brand and recruitment campaigns",
+        "category": "service"
+      },
+      {
+        "name": "Marketing Strategy",
+        "description": "Development of marketing strategies and plans",
+        "category": "service"
+      }
+    ],
+    "target_customers": [
+      {
+        "segment": "Small and medium-sized enterprises",
+        "description": "SMEs in various industries"
+      },
+      {
+        "segment": "Large corporations",
+        "description": "Big companies in different sectors"
+      },
+      {
+        "segment": "Public institutions",
+        "description": "Government agencies and public organizations"
+      },
+      {
+        "segment": "Non-profit organizations",
+        "description": "Charities and foundations"
+      },
+      {
+        "segment": "Financial institutions",
+        "description": "Banks and financial services companies"
+      }
+    ],
+    "technologies": [
+      "CMS",
+      "Digital marketing tools",
+      "Graphic design software",
+      "Web development frameworks",
+      "Social media management tools"
+    ],
+    "certifications": [],
+    "employee_range": "10-49",
+    "keywords": [
+      "Branding",
+      "Design",
+      "Kommunikation",
+      "Digital",
+      "Agentur",
+      "Marketing",
+      "Rebranding",
+      "Employer Branding",
+      "Corporate Design"
+    ],
+    "mentioned_companies": [
+      {
+        "name": "Frontify",
+        "context": "customer"
+      },
+      {
+        "name": "Null-Stern-Hotel",
+        "context": "customer"
+      },
+      {
+        "name": "IHK Berufslehre",
+        "context": "customer"
+      },
+      {
+        "name": "Justizvollzug",
+        "context": "customer"
+      },
+      {
+        "name": "Olma",
+        "context": "customer"
+      },
+      {
+        "name": "Ryser",
+        "context": "customer"
+      },
+      {
+        "name": "Ersparniskasse",
+        "context": "customer"
+      },
+      {
+        "name": "meteomatics",
+        "context": "customer"
+      },
+      {
+        "name": "Immanuel & Ilse Straub Stiftung",
+        "context": "customer"
+      },
+      {
+        "name": "Gemeinde Teufen",
+        "context": "customer"
+      },
+      {
+        "name": "Sankt Gallen",
+        "context": "customer"
+      },
+      {
+        "name": "Nobel Biocare",
+        "context": "customer"
+      },
+      {
+        "name": "Zähringer Privatbank",
+        "context": "customer"
+      },
+      {
+        "name": "Auenland",
+        "context": "customer"
+      },
+      {
+        "name": "Vadea",
+        "context": "customer"
+      },
+      {
+        "name": "ASG Technik",
+        "context": "customer"
+      },
+      {
+        "name": "Ostpol",
+        "context": "customer"
+      },
+      {
+        "name": "Zukunft Teufen",
+        "context": "customer"
+      }
+    ],
+    "confidence": 0.8
+  },
+  "pages_scraped": 19,
+  "content_chars": 12013
+}
