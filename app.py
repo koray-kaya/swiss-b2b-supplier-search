@@ -76,6 +76,14 @@ EXAMPLES = [
     "Laser cutting and sheet metal fabrication for custom industrial parts",
 ]
 
+# Hide Gradio's built-in footer ("Built with Gradio · Use via API · Settings")
+# which renders in the browser's system locale and would otherwise appear in
+# German/Turkish for local users. The app's own ATTRIBUTION block remains
+# and provides the ZEFIX credit in English.
+CUSTOM_CSS = """
+footer { display: none !important; }
+"""
+
 CORPUS_CAVEAT_SHORT = (
     "The corpus is a 247-company sample from the Swiss Commercial Registry, "
     "concentrated in the St. Gallen industrial belt (metal, automation, "
@@ -379,7 +387,7 @@ def _on_company_change(uid: str | None) -> tuple[str, list[dict]]:
     return _selected_company_card(uid), []
 
 
-with gr.Blocks(title="Swiss B2B Supplier Search") as demo:
+with gr.Blocks(title="Swiss B2B Supplier Search", css=CUSTOM_CSS) as demo:
     gr.Markdown("# Swiss B2B Supplier Search")
     gr.Markdown(
         "Describe the Swiss supplier you're looking for. The system asks up "
