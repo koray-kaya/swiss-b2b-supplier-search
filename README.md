@@ -25,7 +25,7 @@ The pipeline has three parts:
 ## Demo
 
 ```bash
-git clone https://github.com/koraykaya/swiss-b2b-supplier-search
+git clone https://github.com/koray-kaya/swiss-b2b-supplier-search
 cd swiss-b2b-supplier-search
 pip install -e .
 cp .env.example .env           # add LLM + embedding API keys
