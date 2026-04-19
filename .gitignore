@@ -52,6 +52,12 @@ CLAUDE.md
 Thumbs.db
 *.code-workspace
 
+# ── iCloud conflict copies ──
+* 2.*
+* 3.*
+* 2
+* 3
+
 # ── Jupyter ──
 .ipynb_checkpoints/
 
