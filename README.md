@@ -1,87 +1,160 @@
-# B2B Text Generation for Embeddings
+# Swiss B2B Supplier Search
 
-**Part 1 of 3** in the *B2B Matching as Search* series.
+Dense retrieval over 247 Swiss B2B companies, with HyDE-generated queries and filter triage by field provenance. On a 21-query / 278-judgment evaluation, nDCG@10 reaches **0.804**.
 
-## Series Vision
+> **Full write-up:** [Rewriting the Text Your Embedder Sees](https://workstudybuild.substack.com/p/rewriting-the-text-your-embedder)
 
-B2B company matching is fundamentally a search problem. If you're looking for suppliers for company A, you take A's demand description and search it against other companies' supply descriptions — just like a search engine.
+---
 
-This series builds toward that vision, one project at a time:
+## What it does
 
-1. **Text Generation for Embeddings** (this project) — How to convert structured company data into text that embeddings can search effectively
-2. **Fine-tuned vs API Embeddings** — Do small fine-tuned models beat large API models on B2B matching?
-3. **B2B Supplier Discovery Pipeline** — Full multi-signal retrieval pipeline combining text, sector, and region signals
+B2B supplier matching is, fundamentally, a search problem. Given a buyer's sourcing need, the task is to retrieve the right supplier from a corpus — the same shape as a search engine.
 
-Each project is standalone, but together they form the retrieval backbone of a B2B supplier discovery platform.
+Treating it this way surfaces a specific challenge: the two sides are asymmetric. A company profile is ~120 words of rich description; a buyer intent is 10–20 words. They have to meet in the same embedding space, so both need to be rewritten.
 
-## What We Learned Before
+The pipeline has three parts:
 
-In [Hybrid Retrieval for Text+Tables](https://github.com/koraykaya/hybrid-retrieval-text-tables), we discovered that:
+1. **Corpus text.** Each company's structured record is rewritten by an LLM into two natural-language paragraphs — a `supply_text` (what they sell) and a `demand_text` (what they buy). Each becomes a 1024-dim vector.
+2. **Query text (HyDE).** A short buyer intent is expanded into a hypothetical 120-word supplier profile, then embedded as a **passage** (not a query). Document-to-document similarity replaces document-to-query similarity.
+3. **Filter triage.** Only ZEFIX-verified fields (city, canton, legal form, capital) are used as hard filters. LLM-extracted fields (certifications, technologies, products) flow through the semantic text, where missing values don't eliminate a company outright.
 
-- **Pipeline architecture matters more than parameter tuning** — a funnel cutoff before re-ranking changed everything
-- **Text quality drives retrieval quality** — embedding models are only as good as the text you feed them
-- **Hybrid search (BM25 + dense) can match or beat pure embedding search** when the pipeline is designed correctly
+![Pipeline overview](docs/assets/pipeline.png)
 
-This project applies those lessons to B2B company matching.
+---
 
-## Problem
+## Demo
 
-Finding B2B partners is a retrieval problem. A packaging company and a juice producer are a natural match — but only if your embedding model can see the connection between *"corrugated cardboard for transit protection"* and *"organic juice requiring protective packaging"*.
+```bash
+git clone https://github.com/koraykaya/swiss-b2b-supplier-search
+cd swiss-b2b-supplier-search
+pip install -e .
+cp .env.example .env           # add LLM + embedding API keys
+python app.py                  # http://localhost:7860
+```
 
-Two decisions determine whether the model sees that connection:
+A Gradio UI opens. Type a sourcing need in free text; the system extracts intent, asks up to one clarifying question, generates a HyDE profile, and returns the top matches with a confidence band (Strong / Possible / hidden).
 
-**1. What you write** — how you describe each company in text  
-**2. How many texts you write** — one combined text, or separate texts per intent
+![Demo](docs/assets/demo.gif)
 
-Writing a single text per company — mixing what a company produces with what it needs to buy — collapses supply and demand signals into noise. The model cannot distinguish whether a company is a potential supplier or a potential customer. Matching quality degrades.
+*Higher quality: [`docs/assets/demo.mp4`](docs/assets/demo.mp4).*
 
-The correct approach is to generate **separate texts per semantic role**:
+### API endpoints
 
-| Text | Captures |
-|------|----------|
-| `supply_text` | What the company produces and sells |
-| `demand_text` | What the company needs to procure to operate |
+Two endpoints are needed at runtime:
 
-Matching then becomes directional: A's `supply_text` is searched against B's `demand_text` — and vice versa.
+- **LLM** (intent extraction + HyDE generation) — any OpenAI-compatible endpoint: OpenAI, DeepSeek, Together, Groq, Swiss AI, etc. See [`.env.example`](.env.example) for the exact variables.
+- **Embeddings** (query-side) — any OpenAI-compatible endpoint serving the model `Snowflake/snowflake-arctic-embed-l-v2.0`. Self-hosting with HuggingFace TEI is the simplest key-free option; hosted providers like HuggingFace Inference Endpoints, Snowflake Cortex, or Swiss AI also work.
 
-This project systematically tests text generation strategies for both roles and measures the retrieval impact of each.
+The corpus embeddings are pre-computed and committed to the repo, so no embedding cost is incurred unless you issue new queries.
 
-## Research Questions
+---
 
-1. **Single vs. multi-text:** Does separating supply and demand into distinct texts improve matching quality?
-2. **Format:** For each role, which text format performs best — key-value, natural language, or structured template?
-3. **Specificity:** How much detail is needed? Does adding sector, region, or product-level specificity help or hurt?
+## Three things you can do
 
-## Approach
+**Run the demo.** The web UI above. Try the provided examples or pick a buyer company from the dropdown for richer HyDE context.
 
-- Generate supply and demand texts for each company using 3–4 serialization strategies
-- Measure retrieval quality (precision, nDCG, MRR) per strategy and per text role
-- Use real Swiss company data enriched from multiple sources (see below)
-- Test with both BM25 and dense embedding search
+**Reproduce the evaluation.** The scored query set and judgments are committed to the repo:
 
-## Status
+```bash
+python -m b2b_text_gen.evaluate
+```
 
-Planning phase — project definition and research.
+This runs the 21-query evaluation against the 247-company corpus with a fixed judgment set and reports nDCG@10, recall@10, and MRR. The numbers match the ablation table below.
 
-## Tech Stack
+**Rebuild the corpus from scratch (optional).** If you want to regenerate embeddings from the raw ZEFIX + website data, you need a ZEFIX account and an LLM key. See [`scripts/build/`](scripts/build/) for the pipeline order: `run_collection.py` → `generate_corpus.py` → `build_embeddings.py`.
 
-TBD — will be defined during research phase.
+---
 
-## Data Sources
+## Design notes
 
-Company profiles are built from two complementary sources:
+Four decisions did most of the work. Each has a longer write-up in [`docs/learnings/`](docs/learnings/).
 
-| Source | What it provides |
-|--------|-----------------|
-| **ZEFIX** | UID, legal address, statutory purpose text — the structural skeleton |
-| **Crawl4AI** (web scraping) | Products, customers, technologies extracted from company websites |
+| Decision | Why | Reference |
+|---|---|---|
+| Two texts per company, not one | A single text averages supply and demand vectors; neither side matches well | [corpus_embedding](docs/learnings/01_corpus_embedding.md) |
+| HyDE output embedded as passage, not query | Asymmetric encoders (E5, Arctic) treat `query:` and `passage:` prefixes differently; a wrong prefix erases the HyDE gain | [intent_extraction_hyde](docs/learnings/03_intent_extraction_hyde.md) |
+| Filter by field provenance, not importance | Official records are verified; LLM extractions are estimates — filtering on estimates silently eliminates correct answers | [search_engine](docs/learnings/04_search_engine.md) |
+| Per-type specificity gates for clarification | A single targeted follow-up question helps; open-ended "tell me more" hurts. Max two turns, then commit | [intent_interview](docs/learnings/02_intent_interview.md) |
 
-ZEFIX alone is too sparse — purpose texts like *"Herstellung von Verpackungen"* carry almost no semantic signal for embedding models. Web scraping fills the gap with richer, more specific language.
+The largest single improvement came from moving certifications out of the hard filter into the HyDE text: nDCG@10 rose from 0.444 to 0.794. The remaining filter contributes +0.010 on top.
 
-Raw scraping output is processed by an LLM extraction step that normalises and structures the data before text generation.
+---
 
-**ZEFIX attribution:** Data source: ZEFIX — Federal Commercial Registry Office (FCRO). Open use, must provide the source. https://register.ld.admin.ch/.well-known/dataset/foj-zefix
+## Evaluation
+
+Setup: 21 fixed queries (7 query types × 3 examples each), each candidate judged by Claude Opus 4.6 on a 0–3 graded relevance scale. 278 judgments total.
+
+| Configuration | nDCG@10 | Recall@10 | MRR |
+|---|---|---|---|
+| HyDE only (no metadata filter) | 0.794 | **0.718** | **0.490** |
+| HyDE + ZEFIX filter | **0.804** | 0.587 | 0.425 |
+
+The ZEFIX filter improves ranking quality by a small margin at a recall cost — the expected trade-off. Full breakdown by query type, including the cases where filtering over-eliminates, is in [`docs/evaluation.md`](docs/evaluation.md).
+
+---
+
+## Data
+
+This project uses data from **ZEFIX — the Central Business Name Index**, operated by the Swiss Federal Office of Justice (FOJ).
+
+Terms of use: **Open use. Must provide the source.**
+
+- Source: https://www.zefix.ch
+- Dataset: https://register.ld.admin.ch/.well-known/dataset/foj-zefix
+
+Only the following fields come from the official ZEFIX record:
+
+| Field | Source | Verified |
+|---|---|---|
+| `uid`, `name`, `legal_form`, `address_city`, `address_canton`, `purpose`, `capital` | ZEFIX | Yes |
+| `products`, `target_customers`, `technologies`, `certifications`, `keywords`, `employee_range` | LLM extraction from company websites | No |
+| `supply_text`, `demand_text` | LLM rewriting of the above | No |
+
+Derived fields are **not** part of the official ZEFIX record. See [`DATA_LICENSE.md`](DATA_LICENSE.md) for the full attribution.
+
+---
+
+## Tech stack
+
+- **Embedding model:** Snowflake Arctic Embed L v2.0 (1024-dim). E5-large is supported as a local alternative in [`b2b_text_gen/embed.py`](b2b_text_gen/embed.py).
+- **LLM:** Any OpenAI-compatible chat endpoint (OpenAI, DeepSeek, Together, Groq, Swiss AI, self-hosted, etc.).
+- **Judge model:** Claude Opus 4.6 via the Anthropic API for the evaluation set.
+- **Search:** brute-force cosine similarity over 494 vectors (supply + demand). No FAISS — not needed at this scale.
+- **UI:** Gradio.
+
+---
+
+## Repository layout
+
+```
+b2b_text_gen/     # Runtime package
+  embed.py        # Embedding models (Arctic, E5)
+  interview.py    # Intent extraction + HyDE generation
+  search.py       # Metadata filter + dense retrieval
+  evaluate.py     # Offline evaluation with LLM-as-judge
+scripts/build/    # One-time corpus build pipeline (optional)
+data/
+  corpus/         # 247 companies, supply/demand texts, embeddings
+  eval/           # Query set + judgments
+docs/
+  learnings/      # Design notes per module
+  evaluation.md   # Detailed ablation results
+  assets/         # Diagrams and screenshots
+app.py            # Gradio demo
+```
+
+---
 
 ## License
 
-MIT
+Code: [MIT](LICENSE).
+
+Data: see [`DATA_LICENSE.md`](DATA_LICENSE.md). Redistribution is permitted under the ZEFIX terms of use, with source attribution.
+
+---
+
+## Further reading
+
+- [HyDE: Precise Zero-Shot Dense Retrieval without Relevance Labels](https://arxiv.org/abs/2212.10496) — Gao, Ma, Lin & Callan (2022).
+- [Snowflake Arctic Embed v2](https://www.snowflake.com/en/blog/arctic-embed-2-multilingual/) — model used for both corpus and HyDE vectors.
+- [ZEFIX dataset on opendata.swiss](https://opendata.swiss/en/dataset/zefix-zentraler-firmenindex).

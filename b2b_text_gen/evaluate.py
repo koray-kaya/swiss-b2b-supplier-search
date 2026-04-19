@@ -52,9 +52,9 @@ TOP_K = 10
 K_VALUES = [5, 10]
 RELEVANCE_THRESHOLD = 2  # score >= 2 counts as "relevant" for P/R/F1/MRR
 
-# LLM for HyDE generation (reused from interview.py via generate_hyde)
-LLM_BASE_URL = os.getenv("CSCS_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/")
-LLM_API_KEY = os.getenv("CSCS_API_KEY", "")
+# LLM for HyDE generation (reused from interview.py via generate_hyde).
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "")
 
 
 # ─── Data Loading ────────────────────────────────────────────────────────────

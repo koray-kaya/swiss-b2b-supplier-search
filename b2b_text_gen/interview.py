@@ -37,10 +37,11 @@ load_dotenv()
 # Where pre-crawled company JSONs live
 DATA_DIR = Path(__file__).parent.parent / "data" / "raw"
 
-# LLM for intent extraction + HyDE generation (same CSCS API as collect.py)
-LLM_BASE_URL = os.getenv("CSCS_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/")
-LLM_API_KEY = os.getenv("CSCS_API_KEY", "")
-LLM_MODEL = os.getenv("CSCS_MODEL", "meta-llama/Llama-3.3-70B-Instruct")
+# LLM for intent extraction + HyDE generation.
+# Any OpenAI-compatible endpoint works (OpenAI, DeepSeek, Together, CSCS, ...).
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "meta-llama/Llama-3.3-70B-Instruct")
 
 # Intent extraction constraints
 MAX_INTENT_TURNS = 2

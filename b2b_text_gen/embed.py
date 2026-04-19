@@ -125,8 +125,10 @@ class ArcticModel(EmbeddingModel):
         from openai import OpenAI
 
         self._client = OpenAI(
-            base_url=os.getenv("CSCS_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/"),
-            api_key=os.getenv("CSCS_API_KEY", ""),
+            base_url=os.getenv(
+                "EMBEDDING_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/"
+            ),
+            api_key=os.getenv("EMBEDDING_API_KEY", ""),
         )
 
     def _call_api(self, texts: list[str]) -> np.ndarray:

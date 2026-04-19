@@ -12,16 +12,32 @@ build/
 .venv/
 venv/
 
-# ── Data (large files) ──
-data/
+# ── Data (selective — allowlist inside data/) ──
+data/*
+!data/raw/
+!data/embeddings/
+!data/eval/
+!data/corpus_texts.json
+# Intermediate eval runs are not published
+data/eval/judgments_001.json
+data/eval/judgments_002.json
+data/eval/result_001.json
+data/eval/result_002.json
+data/eval/run_001.json
+data/eval/run_002.json
+data/eval/run_003.json
+# Legacy raw scrape
 st_gallen_101_raw_data/
 
-# ── Experiments (large JSON logs) ──
+# ── Experiments (pre-publication scratchwork) ──
 experiments/runs/
 
-# ── Internal files (not for GitHub) ──
-CLAUDE.md
+# ── Internal working files (never on GitHub) ──
+.archive/
+sessions/
+recordings/
 substack/
+CLAUDE.md
 
 # ── IDE ──
 .vscode/

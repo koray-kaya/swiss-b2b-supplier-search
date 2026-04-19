@@ -30,9 +30,9 @@ ZEFIX_BASE_URL = os.getenv(
     "https://www.zefix.admin.ch/ZefixPublicREST/api/v1",
 )
 
-LLM_BASE_URL = os.getenv("CSCS_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/")
-LLM_API_KEY = os.getenv("CSCS_API_KEY", "")
-LLM_MODEL = os.getenv("CSCS_MODEL", "meta-llama/Llama-3.3-70B-Instruct")
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.swissai.svc.cscs.ch/v1/")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "meta-llama/Llama-3.3-70B-Instruct")
 
 MAX_PAGES = 20
 MAX_CHARS = 12_000
