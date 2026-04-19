@@ -45,7 +45,7 @@ Two endpoints are needed at runtime:
 - **LLM** (intent extraction + HyDE generation) — any OpenAI-compatible endpoint: OpenAI, DeepSeek, Together, Groq, Swiss AI, etc. See [`.env.example`](.env.example) for the exact variables.
 - **Embeddings** (query-side) — any OpenAI-compatible endpoint serving the model `Snowflake/snowflake-arctic-embed-l-v2.0`. Self-hosting with HuggingFace TEI is the simplest key-free option; hosted providers like HuggingFace Inference Endpoints, Snowflake Cortex, or Swiss AI also work.
 
-The corpus embeddings are pre-computed and committed to the repo, so no embedding cost is incurred unless you issue new queries.
+Corpus embeddings are pre-computed and committed to the repo. Only the HyDE-generated query text is embedded at runtime — one embedding call per search.
 
 ---
 
@@ -86,7 +86,7 @@ Setup: 21 fixed queries (7 query types × 3 examples each), each candidate judge
 
 | Configuration | nDCG@10 | Recall@10 | MRR |
 |---|---|---|---|
-| HyDE only (no metadata filter) | 0.794 | **0.718** | **0.490** |
+| HyDE only | 0.794 | **0.718** | **0.490** |
 | HyDE + ZEFIX filter | **0.804** | 0.587 | 0.425 |
 
 The ZEFIX filter improves ranking quality by a small margin at a recall cost — the expected trade-off. Full breakdown by query type, including the cases where filtering over-eliminates, is in [`docs/evaluation.md`](docs/evaluation.md).
@@ -127,20 +127,25 @@ Derived fields are **not** part of the official ZEFIX record. See [`DATA_LICENSE
 ## Repository layout
 
 ```
-b2b_text_gen/     # Runtime package
-  embed.py        # Embedding models (Arctic, E5)
-  interview.py    # Intent extraction + HyDE generation
-  search.py       # Metadata filter + dense retrieval
-  evaluate.py     # Offline evaluation with LLM-as-judge
-scripts/build/    # One-time corpus build pipeline (optional)
+b2b_text_gen/          # Runtime package
+  embed.py             # Embedding models (Arctic, E5)
+  interview.py         # Intent extraction + HyDE generation
+  search.py            # Metadata filter + dense retrieval
+  evaluate.py          # Offline evaluation with LLM-as-judge
+  collect.py           # ZEFIX + LLM extraction (used by scripts/build/)
+scripts/
+  build/               # One-time corpus build pipeline (optional)
+  smoke_test.py
 data/
-  corpus/         # 247 companies, supply/demand texts, embeddings
-  eval/           # Query set + judgments
+  corpus_texts.json    # 247 × (supply_text, demand_text)
+  embeddings/          # Pre-computed corpus vectors (.npz)
+  raw/                 # 247 ZEFIX + LLM-extracted company JSONs
+  eval/                # Query set + judgments
 docs/
-  learnings/      # Design notes per module
-  evaluation.md   # Detailed ablation results
-  assets/         # Diagrams and screenshots
-app.py            # Gradio demo
+  learnings/           # Design notes per module
+  evaluation.md        # Detailed ablation results
+  assets/              # Diagrams and screenshots
+app.py                 # Gradio demo
 ```
 
 ---
@@ -158,3 +163,7 @@ Data: see [`DATA_LICENSE.md`](DATA_LICENSE.md). Redistribution is permitted unde
 - [HyDE: Precise Zero-Shot Dense Retrieval without Relevance Labels](https://arxiv.org/abs/2212.10496) — Gao, Ma, Lin & Callan (2022).
 - [Snowflake Arctic Embed v2](https://www.snowflake.com/en/blog/arctic-embed-2-multilingual/) — model used for both corpus and HyDE vectors.
 - [ZEFIX dataset on opendata.swiss](https://opendata.swiss/en/dataset/zefix-zentraler-firmenindex).
+
+---
+
+Built by [Koray Kaya](https://workstudybuild.substack.com). I build AI retrieval systems for industrial applications in Switzerland.
